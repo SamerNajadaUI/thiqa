@@ -1797,8 +1797,8 @@
     "sharp_prob": 0.8085,
     "prob": 0.8081,
     "books": 22,
-    "result": "pending",
-    "score": null,
+    "result": "hit",
+    "score": "4-1",
     "model_prob": 0.8113,
     "support": 5,
     "signals": 5,
@@ -1882,8 +1882,8 @@
      "sw": false
     },
     "live": {
-     "state": "in",
-     "detail": "73'",
+     "state": "post",
+     "detail": "FT",
      "score": "4-1"
     }
    },
@@ -2773,8 +2773,19 @@
       "score": 0.306
      }
     },
-    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png"
+    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+    "espn": {
+     "s": "basketball",
+     "l": "nba",
+     "id": "401910049",
+     "sw": false
+    },
+    "live": {
+     "state": "in",
+     "detail": "4:36 - 3rd",
+     "score": "80-79"
+    }
    },
    {
     "id": "d3d47b94324eb7cde85bd93993437d1c|double_chance|No Draw|None|None",
