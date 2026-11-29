@@ -2391,8 +2391,8 @@
     "sharp_prob": 0.7442,
     "prob": 0.7458,
     "books": 23,
-    "result": "pending",
-    "score": null,
+    "result": "hit",
+    "score": "5-0",
     "movement": -0.0023,
     "model_prob": 0.7359,
     "support": 3,
@@ -2699,8 +2699,8 @@
     "sharp_prob": 0.8238,
     "prob": 0.7977,
     "books": 20,
-    "result": "pending",
-    "score": null,
+    "result": "miss",
+    "score": "119-111",
     "model_prob": null,
     "support": 1,
     "signals": 1,
@@ -2782,9 +2782,9 @@
      "sw": false
     },
     "live": {
-     "state": "in",
-     "detail": "4:36 - 3rd",
-     "score": "80-79"
+     "state": "post",
+     "detail": "Final",
+     "score": "119-111"
     }
    },
    {
@@ -4868,7 +4868,7 @@
   "prob": 0.001,
   "fair_odds": 1000.1,
   "reached": true,
-  "result": "pending"
+  "result": "lost"
  },
  "past": [
   {
