@@ -26138,9 +26138,9 @@
        "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
        "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
        "live": {
-        "state": "pre",
-        "detail": "Scheduled",
-        "score": null
+        "state": "in",
+        "detail": "18'",
+        "score": "1-0"
        }
       },
       {
