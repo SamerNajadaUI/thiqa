@@ -3585,8 +3585,8 @@
     "sharp_prob": 0.7536,
     "prob": 0.7544,
     "books": 25,
-    "result": "pending",
-    "score": null,
+    "result": "hit",
+    "score": "1-2",
     "model_prob": 0.7609,
     "support": 3,
     "signals": 3,
@@ -3660,7 +3660,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+    "espn": {
+     "s": "soccer",
+     "l": "ita.1",
+     "id": "401875095",
+     "sw": false
+    },
+    "live": {
+     "state": "post",
+     "detail": "FT",
+     "score": "1-2"
+    }
    },
    {
     "id": "c7aff6bfea3ca1c4b177694977831b85|double_chance|No Draw|None|None",
