@@ -23919,8 +23919,8 @@
      "sharp_prob": 0.7899,
      "prob": 0.7678,
      "books": 23,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "112-109",
      "model_prob": null,
      "support": 1,
      "signals": 1,
@@ -24003,9 +24003,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
      "live": {
-      "state": "in",
-      "detail": "2:23 - 4th",
-      "score": "100-106"
+      "state": "post",
+      "detail": "Final",
+      "score": "112-109"
      }
     },
     {
@@ -24796,8 +24796,8 @@
        "sharp_prob": 0.7899,
        "prob": 0.7678,
        "books": 23,
-       "result": "pending",
-       "score": null,
+       "result": "hit",
+       "score": "112-109",
        "model_prob": null,
        "support": 1,
        "signals": 1,
@@ -24879,15 +24879,15 @@
        "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
        "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
        "live": {
-        "state": "in",
-        "detail": "2:23 - 4th",
-        "score": "100-106"
+        "state": "post",
+        "detail": "Final",
+        "score": "112-109"
        }
       }
      ],
      "prob": 0.4128,
      "fair_odds": 2.42,
-     "result": "pending"
+     "result": "won"
     },
     {
      "kind": "risky",
@@ -25339,8 +25339,8 @@
        "sharp_prob": 0.7367,
        "prob": 0.7139,
        "books": 23,
-       "result": "pending",
-       "score": null,
+       "result": "hit",
+       "score": "98-116",
        "model_prob": null,
        "support": 1,
        "signals": 1,
@@ -25422,15 +25422,1129 @@
        "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
        "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
        "live": {
-        "state": "pre",
-        "detail": "11/29 - 9:00 PM EST",
-        "score": null
+        "state": "post",
+        "detail": "Final",
+        "score": "98-116"
        }
       }
      ],
      "prob": 0.1781,
      "fair_odds": 5.62,
      "result": "lost"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "top": [
+    {
+     "id": "8d7d3f1801bfae92801ef12a01683623|h2h|San Antonio Spurs|None|None",
+     "event_id": "8d7d3f1801bfae92801ef12a01683623",
+     "sport_key": "basketball_nba",
+     "group": "basketball",
+     "league": "NBA",
+     "home": "Milwaukee Bucks",
+     "away": "San Antonio Spurs",
+     "commence_time": "2026-12-01T01:10:00Z",
+     "market": "h2h",
+     "name": "San Antonio Spurs",
+     "point": null,
+     "description": null,
+     "market_prob": 0.8392,
+     "sharp_prob": 0.8623,
+     "prob": 0.8291,
+     "books": 24,
+     "result": "pending",
+     "score": null,
+     "model_prob": null,
+     "support": 1,
+     "signals": 1,
+     "reasons": [
+      "24 شركة أودز بتعطيه بالمتوسط 84% بعد ما شلنا هامشها",
+      "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 86%"
+     ],
+     "warnings": [
+      "سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.5%"
+     ],
+     "eligible": true,
+     "prob_raw": 0.8508,
+     "panel": {
+      "p": [
+       {
+        "k": "fan",
+        "v": 1,
+        "c": 0.949,
+        "t": "⁨San Antonio Spurs⁩ ما في منه! 24 شركة أودز بتعطيه بالمتوسط 84% بعد ما شلنا هامشها. يا عمي فوز ⁨San Antonio Spurs⁩ مضمونة، أنا بعطيها 95%."
+       },
+       {
+        "k": "pessimist",
+        "v": -1,
+        "c": 0.171,
+        "t": "دايماً في مشكلة: سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.5%. وفوق هيك، احتمال إنها تخيب 17%، يعني تقريباً مرة من كل 6."
+       },
+       {
+        "k": "dreamer",
+        "v": -1,
+        "c": 0.171,
+        "t": "شو بدي بـ«فوز ⁨San Antonio Spurs⁩» وأودزها 1.21؟ أنا رايح على «فوز ⁨Milwaukee Bucks⁩» بأودز 5.85. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+       },
+       {
+        "k": "careful",
+        "v": 1,
+        "c": 0.829,
+        "t": "83% وكل الإشارات متفقة. هاي من النوع اللي بنام عليه وأنا مرتاح."
+       },
+       {
+        "k": "logic",
+        "v": 0,
+        "c": 0.829,
+        "t": "بالأرقام: 1 من 1 إشارات معه. السوق بيعطيه 84%، والشركات الأدق 86%."
+       }
+      ],
+      "j": [
+       {
+        "k": "evidence",
+        "v": 0,
+        "best": "logic",
+        "t": "الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة."
+       },
+       {
+        "k": "risk",
+        "v": 0,
+        "best": "careful",
+        "t": "المخاطرة متوسطة: احتمال الخيبة 17%. المتحفظ والمتشائم معهم حق يحذّروا."
+       },
+       {
+        "k": "market",
+        "v": 1,
+        "best": "logic",
+        "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+       }
+      ],
+      "q": {
+       "v": 0,
+       "best": "logic",
+       "t": "الصافي: بحذر. فوز ⁨San Antonio Spurs⁩ باحتمال 83%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
+       "score": 0.306
+      }
+     },
+     "rank": 1,
+     "espn": {
+      "s": "basketball",
+      "l": "nba",
+      "id": "401910066",
+      "sw": false
+     },
+     "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+     "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+     "live": {
+      "state": "pre",
+      "detail": "11/30 - 8:00 PM EST",
+      "score": null
+     }
+    },
+    {
+     "id": "3d57da6bdb20b65145bc2479ee5f2ae7|double_chance|AC Milan|None|None",
+     "event_id": "3d57da6bdb20b65145bc2479ee5f2ae7",
+     "sport_key": "soccer_italy_serie_a",
+     "group": "soccer",
+     "league": "Serie A - Italy",
+     "home": "Cagliari",
+     "away": "AC Milan",
+     "commence_time": "2026-11-30T19:45:00Z",
+     "market": "double_chance",
+     "name": "AC Milan",
+     "point": null,
+     "description": null,
+     "market_prob": 0.7925,
+     "sharp_prob": 0.8012,
+     "prob": 0.7929,
+     "books": 25,
+     "result": "pending",
+     "score": null,
+     "movement": -0.0119,
+     "model_prob": 0.7694,
+     "support": 5,
+     "signals": 8,
+     "reasons": [
+      "25 شركة أودز بتعطيه بالمتوسط 79% بعد ما شلنا هامشها",
+      "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 80%",
+      "نموذجنا الإحصائي بيعطيه 77% (متوقع 0.8 أهداف لـ⁨Cagliari⁩ و1.3 لـ⁨AC Milan⁩)",
+      "فورمة ⁨AC Milan⁩ بآخر 5: 4 فوز و0 تعادل و0.6 خسارة، مقابل 1 فوز لـ⁨Cagliari⁩",
+      "⁨AC Milan⁩ برّا أرضه هالموسم: فاز 3 من 6 وخسر 0",
+      "⁨AC Milan⁩ بالمركز 5 (27 نقطة)، و⁨Cagliari⁩ بالمركز 11 (16 نقطة)"
+     ],
+     "warnings": [
+      "احتماله نزل 1.2 نقطة خلال آخر 24 ساعة، والسوق بيتحرك ضده",
+      "⁨Cagliari⁩ نتائجه الأخيرة (0.6 نقطة بالمباراة) أقل من مستواه الحقيقي (1.3)، وممكن يرجع لمستواه بهالمباراة",
+      "⁨Cagliari⁩ قوي على أرضه: فاز 2 من 5"
+     ],
+     "eligible": true,
+     "prob_raw": 0.7929,
+     "panel": {
+      "p": [
+       {
+        "k": "fan",
+        "v": 1,
+        "c": 0.913,
+        "t": "⁨AC Milan⁩ ما في منه! فورمة ⁨AC Milan⁩ بآخر 5: 4 فوز و0 تعادل و0.6 خسارة، مقابل 1 فوز لـ⁨Cagliari⁩. يا عمي ⁨AC Milan⁩ ما بيخسر مضمونة، أنا بعطيها 91%."
+       },
+       {
+        "k": "pessimist",
+        "v": -1,
+        "c": 0.207,
+        "t": "دايماً في مشكلة: احتماله نزل 1.2 نقطة خلال آخر 24 ساعة، والسوق بيتحرك ضده. وفوق هيك، احتمال إنها تخيب 21%، يعني تقريباً مرة من كل 5."
+       },
+       {
+        "k": "dreamer",
+        "v": -1,
+        "c": 0.207,
+        "t": "شو بدي بـ«⁨AC Milan⁩ ما بيخسر» وأودزها 1.26؟ أنا رايح على «فوز ⁨Cagliari⁩» بأودز 4.83. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+       },
+       {
+        "k": "careful",
+        "v": 0,
+        "c": 0.793,
+        "t": "احتمالها 79%، مش سيئة بس مش مريحة. وكمان في إشارة ضدها. بحطها بس بقسيمة صغيرة."
+       },
+       {
+        "k": "logic",
+        "v": 1,
+        "c": 0.793,
+        "t": "بالأرقام: 5 من 8 إشارات معه. نموذج الأهداف بيعطيه 77% والسوق 79%. فورمة ⁨AC Milan⁩ بآخر 5: 4 فوز و0 تعادل و0.6 خسارة، مقابل 1 فوز لـ⁨Cagliari⁩. والخصم نتائجه الأخيرة أقل من مستواه، وممكن يرجع."
+       }
+      ],
+      "j": [
+       {
+        "k": "evidence",
+        "v": 1,
+        "best": "logic",
+        "t": "الأرقام بتدعم التوقع، وأقوى كلام كان كلام المنطقي لأنه مبني على إحصائيات مش على عواطف."
+       },
+       {
+        "k": "risk",
+        "v": -1,
+        "best": "careful",
+        "t": "المخاطرة عالية: احتمال الخيبة 21% وفي 3 تحذيرات."
+       },
+       {
+        "k": "market",
+        "v": 0,
+        "best": "logic",
+        "t": "الفلوس مقسومة: 1 من 2 مع التوقع."
+       }
+      ],
+      "q": {
+       "v": 0,
+       "best": "logic",
+       "t": "الصافي: بحذر. ⁨AC Milan⁩ ما بيخسر باحتمال 79%، بس مش للقسيمة الآمنة. المخاطرة عالية: احتمال الخيبة 21% وفي 3 تحذيرات.",
+       "score": 0.106
+      }
+     },
+     "rank": 2,
+     "espn": {
+      "s": "soccer",
+      "l": "ita.1",
+      "id": "401875019",
+      "sw": false
+     },
+     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+     "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+     "live": {
+      "state": "pre",
+      "detail": "Scheduled",
+      "score": null
+     }
+    },
+    {
+     "id": "b648a7246af1d3a839b0fcd212849a7c|double_chance|Espanyol|None|None",
+     "event_id": "b648a7246af1d3a839b0fcd212849a7c",
+     "sport_key": "soccer_spain_la_liga",
+     "group": "soccer",
+     "league": "La Liga - Spain",
+     "home": "Espanyol",
+     "away": "Getafe",
+     "commence_time": "2026-11-30T20:00:00Z",
+     "market": "double_chance",
+     "name": "Espanyol",
+     "point": null,
+     "description": null,
+     "market_prob": 0.7644,
+     "sharp_prob": 0.773,
+     "prob": 0.791,
+     "books": 21,
+     "result": "pending",
+     "score": null,
+     "movement": 0.0006,
+     "model_prob": 0.8879,
+     "support": 5,
+     "signals": 6,
+     "reasons": [
+      "21 شركة أودز بتعطيه بالمتوسط 76% بعد ما شلنا هامشها",
+      "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 77%",
+      "نموذجنا الإحصائي بيعطيه 89% (متوقع 1.6 أهداف لـ⁨Espanyol⁩ و0.5 لـ⁨Getafe⁩)",
+      "فورمة ⁨Espanyol⁩ بآخر 5: 2 فوز و1 تعادل و0.8 خسارة، مقابل 1 فوز لـ⁨Getafe⁩",
+      "⁨Getafe⁩ برّا أرضه: فاز 0 من 6 بس",
+      "⁨Espanyol⁩ بالمركز 12 (15 نقطة)، و⁨Getafe⁩ بالمركز 18 (12 نقطة)"
+     ],
+     "warnings": [
+      "⁨Espanyol⁩ خسر 3 من 6 على أرضه هالموسم"
+     ],
+     "eligible": true,
+     "prob_raw": 0.791,
+     "panel": {
+      "p": [
+       {
+        "k": "fan",
+        "v": 1,
+        "c": 0.911,
+        "t": "⁨Espanyol⁩ ما في منه! فورمة ⁨Espanyol⁩ بآخر 5: 2 فوز و1 تعادل و0.8 خسارة، مقابل 1 فوز لـ⁨Getafe⁩. يا عمي ⁨Espanyol⁩ ما بيخسر مضمونة، أنا بعطيها 91%."
+       },
+       {
+        "k": "pessimist",
+        "v": -1,
+        "c": 0.209,
+        "t": "دايماً في مشكلة: ⁨Espanyol⁩ خسر 3 من 6 على أرضه هالموسم. وفوق هيك، احتمال إنها تخيب 21%، يعني تقريباً مرة من كل 5."
+       },
+       {
+        "k": "dreamer",
+        "v": -1,
+        "c": 0.209,
+        "t": "شو بدي بـ«⁨Espanyol⁩ ما بيخسر» وأودزها 1.26؟ أنا رايح على «فوز ⁨Getafe⁩» بأودز 4.78. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+       },
+       {
+        "k": "careful",
+        "v": 1,
+        "c": 0.791,
+        "t": "79% وكل الإشارات متفقة. هاي من النوع اللي بنام عليه وأنا مرتاح."
+       },
+       {
+        "k": "logic",
+        "v": 1,
+        "c": 0.791,
+        "t": "بالأرقام: 5 من 6 إشارات معه. نموذج الأهداف بيعطيه 89% والسوق 76%. فورمة ⁨Espanyol⁩ بآخر 5: 2 فوز و1 تعادل و0.8 خسارة، مقابل 1 فوز لـ⁨Getafe⁩."
+       }
+      ],
+      "j": [
+       {
+        "k": "evidence",
+        "v": 1,
+        "best": "logic",
+        "t": "الأرقام بتدعم التوقع، وأقوى كلام كان كلام المنطقي لأنه مبني على إحصائيات مش على عواطف."
+       },
+       {
+        "k": "risk",
+        "v": 0,
+        "best": "careful",
+        "t": "المخاطرة متوسطة: احتمال الخيبة 21%. المتحفظ والمتشائم معهم حق يحذّروا."
+       },
+       {
+        "k": "market",
+        "v": 1,
+        "best": "logic",
+        "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+       }
+      ],
+      "q": {
+       "v": 1,
+       "best": "logic",
+       "t": "الصافي: مع. ⁨Espanyol⁩ ما بيخسر باحتمال 79%. أقنعني كلام المنطقي، والحكام متفقين إنه التوقع مسنود.",
+       "score": 0.751
+      }
+     },
+     "rank": 3,
+     "espn": {
+      "s": "soccer",
+      "l": "esp.1",
+      "id": "401882792",
+      "sw": false
+     },
+     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+     "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+     "live": {
+      "state": "pre",
+      "detail": "Scheduled",
+      "score": null
+     }
+    },
+    {
+     "id": "f1d2a6064d1452074570bbc656d36a20|double_chance|Atalanta BC|None|None",
+     "event_id": "f1d2a6064d1452074570bbc656d36a20",
+     "sport_key": "soccer_italy_serie_a",
+     "group": "soccer",
+     "league": "Serie A - Italy",
+     "home": "Lecce",
+     "away": "Atalanta BC",
+     "commence_time": "2026-11-30T17:30:00Z",
+     "market": "double_chance",
+     "name": "Atalanta BC",
+     "point": null,
+     "description": null,
+     "market_prob": 0.7555,
+     "sharp_prob": 0.7627,
+     "prob": 0.755,
+     "books": 25,
+     "result": "pending",
+     "score": null,
+     "movement": -0.0061,
+     "model_prob": 0.7308,
+     "support": 5,
+     "signals": 6,
+     "reasons": [
+      "25 شركة أودز بتعطيه بالمتوسط 76% بعد ما شلنا هامشها",
+      "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 76%",
+      "نموذجنا الإحصائي بيعطيه 73% (متوقع 1.4 أهداف لـ⁨Lecce⁩ و1.9 لـ⁨Atalanta BC⁩)",
+      "فورمة ⁨Atalanta BC⁩ بآخر 5: 1 فوز و3 تعادل و0.2 خسارة، مقابل 0 فوز لـ⁨Lecce⁩",
+      "⁨Lecce⁩ على أرضه: فاز 1 من 5 بس",
+      "⁨Atalanta BC⁩ بالمركز 12 (15 نقطة)، و⁨Lecce⁩ بالمركز 15 (10 نقطة)"
+     ],
+     "warnings": [
+      "⁨Atalanta BC⁩ خسر 3 من 5 برّا أرضه"
+     ],
+     "eligible": true,
+     "prob_raw": 0.755,
+     "panel": {
+      "p": [
+       {
+        "k": "fan",
+        "v": 1,
+        "c": 0.875,
+        "t": "⁨Atalanta BC⁩ ما في منه! فورمة ⁨Atalanta BC⁩ بآخر 5: 1 فوز و3 تعادل و0.2 خسارة، مقابل 0 فوز لـ⁨Lecce⁩. يا عمي ⁨Atalanta BC⁩ ما بيخسر مضمونة، أنا بعطيها 88%."
+       },
+       {
+        "k": "pessimist",
+        "v": -1,
+        "c": 0.245,
+        "t": "دايماً في مشكلة: ⁨Atalanta BC⁩ خسر 3 من 5 برّا أرضه. وفوق هيك، احتمال إنها تخيب 24%، يعني تقريباً مرة من كل 4."
+       },
+       {
+        "k": "dreamer",
+        "v": -1,
+        "c": 0.245,
+        "t": "شو بدي بـ«⁨Atalanta BC⁩ ما بيخسر» وأودزها 1.32؟ أنا رايح على «فوز ⁨Lecce⁩» بأودز 4.08. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+       },
+       {
+        "k": "careful",
+        "v": 0,
+        "c": 0.755,
+        "t": "احتمالها 76%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
+       },
+       {
+        "k": "logic",
+        "v": 1,
+        "c": 0.755,
+        "t": "بالأرقام: 5 من 6 إشارات معه. نموذج الأهداف بيعطيه 73% والسوق 76%. فورمة ⁨Atalanta BC⁩ بآخر 5: 1 فوز و3 تعادل و0.2 خسارة، مقابل 0 فوز لـ⁨Lecce⁩."
+       }
+      ],
+      "j": [
+       {
+        "k": "evidence",
+        "v": 1,
+        "best": "logic",
+        "t": "الأرقام بتدعم التوقع، وأقوى كلام كان كلام المنطقي لأنه مبني على إحصائيات مش على عواطف."
+       },
+       {
+        "k": "risk",
+        "v": 0,
+        "best": "careful",
+        "t": "المخاطرة متوسطة: احتمال الخيبة 24%. المتحفظ والمتشائم معهم حق يحذّروا."
+       },
+       {
+        "k": "market",
+        "v": 1,
+        "best": "logic",
+        "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+       }
+      ],
+      "q": {
+       "v": 1,
+       "best": "logic",
+       "t": "الصافي: مع. ⁨Atalanta BC⁩ ما بيخسر باحتمال 76%. أقنعني كلام المنطقي، والحكام متفقين إنه التوقع مسنود.",
+       "score": 0.714
+      }
+     },
+     "rank": 4,
+     "espn": {
+      "s": "soccer",
+      "l": "ita.1",
+      "id": "401875095",
+      "sw": false
+     },
+     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+     "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+     "live": {
+      "state": "pre",
+      "detail": "Scheduled",
+      "score": null
+     }
+    },
+    {
+     "id": "c0731b6c03ea0b01b78ee4293d1f0b9c|h2h|Oklahoma City Thunder|None|None",
+     "event_id": "c0731b6c03ea0b01b78ee4293d1f0b9c",
+     "sport_key": "basketball_nba",
+     "group": "basketball",
+     "league": "NBA",
+     "home": "Brooklyn Nets",
+     "away": "Oklahoma City Thunder",
+     "commence_time": "2026-12-01T00:40:00Z",
+     "market": "h2h",
+     "name": "Oklahoma City Thunder",
+     "point": null,
+     "description": null,
+     "market_prob": 0.7368,
+     "sharp_prob": 0.7432,
+     "prob": 0.7211,
+     "books": 24,
+     "result": "pending",
+     "score": null,
+     "model_prob": null,
+     "support": 1,
+     "signals": 1,
+     "reasons": [
+      "24 شركة أودز بتعطيه بالمتوسط 74% بعد ما شلنا هامشها",
+      "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 74%"
+     ],
+     "warnings": [
+      "سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.5%"
+     ],
+     "eligible": true,
+     "prob_raw": 0.74,
+     "panel": {
+      "p": [
+       {
+        "k": "fan",
+        "v": 1,
+        "c": 0.841,
+        "t": "⁨Oklahoma City Thunder⁩ ما في منه! 24 شركة أودز بتعطيه بالمتوسط 74% بعد ما شلنا هامشها. يا عمي فوز ⁨Oklahoma City Thunder⁩ مضمونة، أنا بعطيها 84%."
+       },
+       {
+        "k": "pessimist",
+        "v": -1,
+        "c": 0.279,
+        "t": "دايماً في مشكلة: سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.5%. وفوق هيك، احتمال إنها تخيب 28%، يعني تقريباً مرة من كل 4."
+       },
+       {
+        "k": "dreamer",
+        "v": -1,
+        "c": 0.279,
+        "t": "شو بدي بـ«فوز ⁨Oklahoma City Thunder⁩» وأودزها 1.39؟ أنا رايح على «فوز ⁨Brooklyn Nets⁩» بأودز 3.59. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+       },
+       {
+        "k": "careful",
+        "v": 0,
+        "c": 0.721,
+        "t": "احتمالها 72%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
+       },
+       {
+        "k": "logic",
+        "v": 0,
+        "c": 0.721,
+        "t": "بالأرقام: 1 من 1 إشارات معه. السوق بيعطيه 74%، والشركات الأدق 74%."
+       }
+      ],
+      "j": [
+       {
+        "k": "evidence",
+        "v": 0,
+        "best": "logic",
+        "t": "الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة."
+       },
+       {
+        "k": "risk",
+        "v": 0,
+        "best": "careful",
+        "t": "المخاطرة متوسطة: احتمال الخيبة 28%. المتحفظ والمتشائم معهم حق يحذّروا."
+       },
+       {
+        "k": "market",
+        "v": 1,
+        "best": "logic",
+        "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+       }
+      ],
+      "q": {
+       "v": 0,
+       "best": "logic",
+       "t": "الصافي: بحذر. فوز ⁨Oklahoma City Thunder⁩ باحتمال 72%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
+       "score": 0.268
+      }
+     },
+     "rank": 5,
+     "espn": {
+      "s": "basketball",
+      "l": "nba",
+      "id": "401910063",
+      "sw": false
+     },
+     "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+     "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+     "live": {
+      "state": "pre",
+      "detail": "11/30 - 7:30 PM EST",
+      "score": null
+     }
+    },
+    {
+     "id": "d9f21ab3a43255f67dd938ca8cb7fed9|h2h|Houston Rockets|None|None",
+     "event_id": "d9f21ab3a43255f67dd938ca8cb7fed9",
+     "sport_key": "basketball_nba",
+     "group": "basketball",
+     "league": "NBA",
+     "home": "Houston Rockets",
+     "away": "Los Angeles Lakers",
+     "commence_time": "2026-12-01T00:40:00Z",
+     "market": "h2h",
+     "name": "Houston Rockets",
+     "point": null,
+     "description": null,
+     "market_prob": 0.6825,
+     "sharp_prob": 0.6848,
+     "prob": 0.6662,
+     "books": 24,
+     "result": "pending",
+     "score": null,
+     "model_prob": null,
+     "support": 1,
+     "signals": 1,
+     "reasons": [
+      "24 شركة أودز بتعطيه بالمتوسط 68% بعد ما شلنا هامشها",
+      "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 68%"
+     ],
+     "warnings": [
+      "سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.5%"
+     ],
+     "eligible": true,
+     "prob_raw": 0.6836,
+     "panel": {
+      "p": [
+       {
+        "k": "fan",
+        "v": 1,
+        "c": 0.786,
+        "t": "⁨Houston Rockets⁩ ما في منه! 24 شركة أودز بتعطيه بالمتوسط 68% بعد ما شلنا هامشها. يا عمي فوز ⁨Houston Rockets⁩ مضمونة، أنا بعطيها 79%."
+       },
+       {
+        "k": "pessimist",
+        "v": -1,
+        "c": 0.334,
+        "t": "دايماً في مشكلة: سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.5%. وفوق هيك، احتمال إنها تخيب 33%، يعني تقريباً مرة من كل 3."
+       },
+       {
+        "k": "dreamer",
+        "v": -1,
+        "c": 0.334,
+        "t": "شو بدي بـ«فوز ⁨Houston Rockets⁩» وأودزها 1.50؟ أنا رايح على «فوز ⁨Los Angeles Lakers⁩» بأودز 3.00. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+       },
+       {
+        "k": "careful",
+        "v": 0,
+        "c": 0.666,
+        "t": "احتمالها 67%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
+       },
+       {
+        "k": "logic",
+        "v": 0,
+        "c": 0.666,
+        "t": "بالأرقام: 1 من 1 إشارات معه. السوق بيعطيه 68%، والشركات الأدق 68%."
+       }
+      ],
+      "j": [
+       {
+        "k": "evidence",
+        "v": 0,
+        "best": "logic",
+        "t": "الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة."
+       },
+       {
+        "k": "risk",
+        "v": 0,
+        "best": "careful",
+        "t": "المخاطرة متوسطة: احتمال الخيبة 33%. المتحفظ والمتشائم معهم حق يحذّروا."
+       },
+       {
+        "k": "market",
+        "v": 0,
+        "best": "logic",
+        "t": "الفلوس مقسومة: 1 من 1 مع التوقع."
+       }
+      ],
+      "q": {
+       "v": 0,
+       "best": "logic",
+       "t": "الصافي: بحذر. فوز ⁨Houston Rockets⁩ باحتمال 67%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
+       "score": -0.032
+      }
+     },
+     "rank": 6,
+     "espn": {
+      "s": "basketball",
+      "l": "nba",
+      "id": "401910064",
+      "sw": false
+     },
+     "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+     "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+     "live": {
+      "state": "pre",
+      "detail": "11/30 - 7:30 PM EST",
+      "score": null
+     }
+    }
+   ],
+   "coupons": [
+    {
+     "kind": "safe",
+     "legs": [],
+     "prob": null,
+     "fair_odds": null,
+     "result": "none"
+    },
+    {
+     "kind": "medium",
+     "legs": [
+      {
+       "id": "3d57da6bdb20b65145bc2479ee5f2ae7|double_chance|AC Milan|None|None",
+       "event_id": "3d57da6bdb20b65145bc2479ee5f2ae7",
+       "sport_key": "soccer_italy_serie_a",
+       "group": "soccer",
+       "league": "Serie A - Italy",
+       "home": "Cagliari",
+       "away": "AC Milan",
+       "commence_time": "2026-11-30T19:45:00Z",
+       "market": "double_chance",
+       "name": "AC Milan",
+       "point": null,
+       "description": null,
+       "market_prob": 0.7925,
+       "sharp_prob": 0.8012,
+       "prob": 0.7929,
+       "books": 25,
+       "result": "pending",
+       "score": null,
+       "movement": -0.0119,
+       "model_prob": 0.7694,
+       "support": 5,
+       "signals": 8,
+       "reasons": [
+        "25 شركة أودز بتعطيه بالمتوسط 79% بعد ما شلنا هامشها",
+        "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 80%",
+        "نموذجنا الإحصائي بيعطيه 77% (متوقع 0.8 أهداف لـ⁨Cagliari⁩ و1.3 لـ⁨AC Milan⁩)",
+        "فورمة ⁨AC Milan⁩ بآخر 5: 4 فوز و0 تعادل و0.6 خسارة، مقابل 1 فوز لـ⁨Cagliari⁩",
+        "⁨AC Milan⁩ برّا أرضه هالموسم: فاز 3 من 6 وخسر 0",
+        "⁨AC Milan⁩ بالمركز 5 (27 نقطة)، و⁨Cagliari⁩ بالمركز 11 (16 نقطة)"
+       ],
+       "warnings": [
+        "احتماله نزل 1.2 نقطة خلال آخر 24 ساعة، والسوق بيتحرك ضده",
+        "⁨Cagliari⁩ نتائجه الأخيرة (0.6 نقطة بالمباراة) أقل من مستواه الحقيقي (1.3)، وممكن يرجع لمستواه بهالمباراة",
+        "⁨Cagliari⁩ قوي على أرضه: فاز 2 من 5"
+       ],
+       "eligible": true,
+       "prob_raw": 0.7929,
+       "panel": {
+        "p": [
+         {
+          "k": "fan",
+          "v": 1,
+          "c": 0.913,
+          "t": "⁨AC Milan⁩ ما في منه! فورمة ⁨AC Milan⁩ بآخر 5: 4 فوز و0 تعادل و0.6 خسارة، مقابل 1 فوز لـ⁨Cagliari⁩. يا عمي ⁨AC Milan⁩ ما بيخسر مضمونة، أنا بعطيها 91%."
+         },
+         {
+          "k": "pessimist",
+          "v": -1,
+          "c": 0.207,
+          "t": "دايماً في مشكلة: احتماله نزل 1.2 نقطة خلال آخر 24 ساعة، والسوق بيتحرك ضده. وفوق هيك، احتمال إنها تخيب 21%، يعني تقريباً مرة من كل 5."
+         },
+         {
+          "k": "dreamer",
+          "v": -1,
+          "c": 0.207,
+          "t": "شو بدي بـ«⁨AC Milan⁩ ما بيخسر» وأودزها 1.26؟ أنا رايح على «فوز ⁨Cagliari⁩» بأودز 4.83. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+         },
+         {
+          "k": "careful",
+          "v": 0,
+          "c": 0.793,
+          "t": "احتمالها 79%، مش سيئة بس مش مريحة. وكمان في إشارة ضدها. بحطها بس بقسيمة صغيرة."
+         },
+         {
+          "k": "logic",
+          "v": 1,
+          "c": 0.793,
+          "t": "بالأرقام: 5 من 8 إشارات معه. نموذج الأهداف بيعطيه 77% والسوق 79%. فورمة ⁨AC Milan⁩ بآخر 5: 4 فوز و0 تعادل و0.6 خسارة، مقابل 1 فوز لـ⁨Cagliari⁩. والخصم نتائجه الأخيرة أقل من مستواه، وممكن يرجع."
+         }
+        ],
+        "j": [
+         {
+          "k": "evidence",
+          "v": 1,
+          "best": "logic",
+          "t": "الأرقام بتدعم التوقع، وأقوى كلام كان كلام المنطقي لأنه مبني على إحصائيات مش على عواطف."
+         },
+         {
+          "k": "risk",
+          "v": -1,
+          "best": "careful",
+          "t": "المخاطرة عالية: احتمال الخيبة 21% وفي 3 تحذيرات."
+         },
+         {
+          "k": "market",
+          "v": 0,
+          "best": "logic",
+          "t": "الفلوس مقسومة: 1 من 2 مع التوقع."
+         }
+        ],
+        "q": {
+         "v": 0,
+         "best": "logic",
+         "t": "الصافي: بحذر. ⁨AC Milan⁩ ما بيخسر باحتمال 79%، بس مش للقسيمة الآمنة. المخاطرة عالية: احتمال الخيبة 21% وفي 3 تحذيرات.",
+         "score": 0.106
+        }
+       },
+       "espn": {
+        "s": "soccer",
+        "l": "ita.1",
+        "id": "401875019",
+        "sw": false
+       },
+       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+       "live": {
+        "state": "pre",
+        "detail": "Scheduled",
+        "score": null
+       }
+      },
+      {
+       "id": "b648a7246af1d3a839b0fcd212849a7c|double_chance|Espanyol|None|None",
+       "event_id": "b648a7246af1d3a839b0fcd212849a7c",
+       "sport_key": "soccer_spain_la_liga",
+       "group": "soccer",
+       "league": "La Liga - Spain",
+       "home": "Espanyol",
+       "away": "Getafe",
+       "commence_time": "2026-11-30T20:00:00Z",
+       "market": "double_chance",
+       "name": "Espanyol",
+       "point": null,
+       "description": null,
+       "market_prob": 0.7644,
+       "sharp_prob": 0.773,
+       "prob": 0.791,
+       "books": 21,
+       "result": "pending",
+       "score": null,
+       "movement": 0.0006,
+       "model_prob": 0.8879,
+       "support": 5,
+       "signals": 6,
+       "reasons": [
+        "21 شركة أودز بتعطيه بالمتوسط 76% بعد ما شلنا هامشها",
+        "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 77%",
+        "نموذجنا الإحصائي بيعطيه 89% (متوقع 1.6 أهداف لـ⁨Espanyol⁩ و0.5 لـ⁨Getafe⁩)",
+        "فورمة ⁨Espanyol⁩ بآخر 5: 2 فوز و1 تعادل و0.8 خسارة، مقابل 1 فوز لـ⁨Getafe⁩",
+        "⁨Getafe⁩ برّا أرضه: فاز 0 من 6 بس",
+        "⁨Espanyol⁩ بالمركز 12 (15 نقطة)، و⁨Getafe⁩ بالمركز 18 (12 نقطة)"
+       ],
+       "warnings": [
+        "⁨Espanyol⁩ خسر 3 من 6 على أرضه هالموسم"
+       ],
+       "eligible": true,
+       "prob_raw": 0.791,
+       "panel": {
+        "p": [
+         {
+          "k": "fan",
+          "v": 1,
+          "c": 0.911,
+          "t": "⁨Espanyol⁩ ما في منه! فورمة ⁨Espanyol⁩ بآخر 5: 2 فوز و1 تعادل و0.8 خسارة، مقابل 1 فوز لـ⁨Getafe⁩. يا عمي ⁨Espanyol⁩ ما بيخسر مضمونة، أنا بعطيها 91%."
+         },
+         {
+          "k": "pessimist",
+          "v": -1,
+          "c": 0.209,
+          "t": "دايماً في مشكلة: ⁨Espanyol⁩ خسر 3 من 6 على أرضه هالموسم. وفوق هيك، احتمال إنها تخيب 21%، يعني تقريباً مرة من كل 5."
+         },
+         {
+          "k": "dreamer",
+          "v": -1,
+          "c": 0.209,
+          "t": "شو بدي بـ«⁨Espanyol⁩ ما بيخسر» وأودزها 1.26؟ أنا رايح على «فوز ⁨Getafe⁩» بأودز 4.78. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+         },
+         {
+          "k": "careful",
+          "v": 1,
+          "c": 0.791,
+          "t": "79% وكل الإشارات متفقة. هاي من النوع اللي بنام عليه وأنا مرتاح."
+         },
+         {
+          "k": "logic",
+          "v": 1,
+          "c": 0.791,
+          "t": "بالأرقام: 5 من 6 إشارات معه. نموذج الأهداف بيعطيه 89% والسوق 76%. فورمة ⁨Espanyol⁩ بآخر 5: 2 فوز و1 تعادل و0.8 خسارة، مقابل 1 فوز لـ⁨Getafe⁩."
+         }
+        ],
+        "j": [
+         {
+          "k": "evidence",
+          "v": 1,
+          "best": "logic",
+          "t": "الأرقام بتدعم التوقع، وأقوى كلام كان كلام المنطقي لأنه مبني على إحصائيات مش على عواطف."
+         },
+         {
+          "k": "risk",
+          "v": 0,
+          "best": "careful",
+          "t": "المخاطرة متوسطة: احتمال الخيبة 21%. المتحفظ والمتشائم معهم حق يحذّروا."
+         },
+         {
+          "k": "market",
+          "v": 1,
+          "best": "logic",
+          "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+         }
+        ],
+        "q": {
+         "v": 1,
+         "best": "logic",
+         "t": "الصافي: مع. ⁨Espanyol⁩ ما بيخسر باحتمال 79%. أقنعني كلام المنطقي، والحكام متفقين إنه التوقع مسنود.",
+         "score": 0.751
+        }
+       },
+       "espn": {
+        "s": "soccer",
+        "l": "esp.1",
+        "id": "401882792",
+        "sw": false
+       },
+       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+       "live": {
+        "state": "pre",
+        "detail": "Scheduled",
+        "score": null
+       }
+      },
+      {
+       "id": "c0731b6c03ea0b01b78ee4293d1f0b9c|h2h|Oklahoma City Thunder|None|None",
+       "event_id": "c0731b6c03ea0b01b78ee4293d1f0b9c",
+       "sport_key": "basketball_nba",
+       "group": "basketball",
+       "league": "NBA",
+       "home": "Brooklyn Nets",
+       "away": "Oklahoma City Thunder",
+       "commence_time": "2026-12-01T00:40:00Z",
+       "market": "h2h",
+       "name": "Oklahoma City Thunder",
+       "point": null,
+       "description": null,
+       "market_prob": 0.7368,
+       "sharp_prob": 0.7432,
+       "prob": 0.7211,
+       "books": 24,
+       "result": "pending",
+       "score": null,
+       "model_prob": null,
+       "support": 1,
+       "signals": 1,
+       "reasons": [
+        "24 شركة أودز بتعطيه بالمتوسط 74% بعد ما شلنا هامشها",
+        "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 74%"
+       ],
+       "warnings": [
+        "سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.5%"
+       ],
+       "eligible": true,
+       "prob_raw": 0.74,
+       "panel": {
+        "p": [
+         {
+          "k": "fan",
+          "v": 1,
+          "c": 0.841,
+          "t": "⁨Oklahoma City Thunder⁩ ما في منه! 24 شركة أودز بتعطيه بالمتوسط 74% بعد ما شلنا هامشها. يا عمي فوز ⁨Oklahoma City Thunder⁩ مضمونة، أنا بعطيها 84%."
+         },
+         {
+          "k": "pessimist",
+          "v": -1,
+          "c": 0.279,
+          "t": "دايماً في مشكلة: سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.5%. وفوق هيك، احتمال إنها تخيب 28%، يعني تقريباً مرة من كل 4."
+         },
+         {
+          "k": "dreamer",
+          "v": -1,
+          "c": 0.279,
+          "t": "شو بدي بـ«فوز ⁨Oklahoma City Thunder⁩» وأودزها 1.39؟ أنا رايح على «فوز ⁨Brooklyn Nets⁩» بأودز 3.59. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+         },
+         {
+          "k": "careful",
+          "v": 0,
+          "c": 0.721,
+          "t": "احتمالها 72%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
+         },
+         {
+          "k": "logic",
+          "v": 0,
+          "c": 0.721,
+          "t": "بالأرقام: 1 من 1 إشارات معه. السوق بيعطيه 74%، والشركات الأدق 74%."
+         }
+        ],
+        "j": [
+         {
+          "k": "evidence",
+          "v": 0,
+          "best": "logic",
+          "t": "الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة."
+         },
+         {
+          "k": "risk",
+          "v": 0,
+          "best": "careful",
+          "t": "المخاطرة متوسطة: احتمال الخيبة 28%. المتحفظ والمتشائم معهم حق يحذّروا."
+         },
+         {
+          "k": "market",
+          "v": 1,
+          "best": "logic",
+          "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+         }
+        ],
+        "q": {
+         "v": 0,
+         "best": "logic",
+         "t": "الصافي: بحذر. فوز ⁨Oklahoma City Thunder⁩ باحتمال 72%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
+         "score": 0.268
+        }
+       },
+       "espn": {
+        "s": "basketball",
+        "l": "nba",
+        "id": "401910063",
+        "sw": false
+       },
+       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+       "live": {
+        "state": "pre",
+        "detail": "11/30 - 7:30 PM EST",
+        "score": null
+       }
+      },
+      {
+       "id": "8d7d3f1801bfae92801ef12a01683623|h2h|San Antonio Spurs|None|None",
+       "event_id": "8d7d3f1801bfae92801ef12a01683623",
+       "sport_key": "basketball_nba",
+       "group": "basketball",
+       "league": "NBA",
+       "home": "Milwaukee Bucks",
+       "away": "San Antonio Spurs",
+       "commence_time": "2026-12-01T01:10:00Z",
+       "market": "h2h",
+       "name": "San Antonio Spurs",
+       "point": null,
+       "description": null,
+       "market_prob": 0.8392,
+       "sharp_prob": 0.8623,
+       "prob": 0.8291,
+       "books": 24,
+       "result": "pending",
+       "score": null,
+       "model_prob": null,
+       "support": 1,
+       "signals": 1,
+       "reasons": [
+        "24 شركة أودز بتعطيه بالمتوسط 84% بعد ما شلنا هامشها",
+        "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 86%"
+       ],
+       "warnings": [
+        "سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.5%"
+       ],
+       "eligible": true,
+       "prob_raw": 0.8508,
+       "panel": {
+        "p": [
+         {
+          "k": "fan",
+          "v": 1,
+          "c": 0.949,
+          "t": "⁨San Antonio Spurs⁩ ما في منه! 24 شركة أودز بتعطيه بالمتوسط 84% بعد ما شلنا هامشها. يا عمي فوز ⁨San Antonio Spurs⁩ مضمونة، أنا بعطيها 95%."
+         },
+         {
+          "k": "pessimist",
+          "v": -1,
+          "c": 0.171,
+          "t": "دايماً في مشكلة: سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.5%. وفوق هيك، احتمال إنها تخيب 17%، يعني تقريباً مرة من كل 6."
+         },
+         {
+          "k": "dreamer",
+          "v": -1,
+          "c": 0.171,
+          "t": "شو بدي بـ«فوز ⁨San Antonio Spurs⁩» وأودزها 1.21؟ أنا رايح على «فوز ⁨Milwaukee Bucks⁩» بأودز 5.85. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+         },
+         {
+          "k": "careful",
+          "v": 1,
+          "c": 0.829,
+          "t": "83% وكل الإشارات متفقة. هاي من النوع اللي بنام عليه وأنا مرتاح."
+         },
+         {
+          "k": "logic",
+          "v": 0,
+          "c": 0.829,
+          "t": "بالأرقام: 1 من 1 إشارات معه. السوق بيعطيه 84%، والشركات الأدق 86%."
+         }
+        ],
+        "j": [
+         {
+          "k": "evidence",
+          "v": 0,
+          "best": "logic",
+          "t": "الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة."
+         },
+         {
+          "k": "risk",
+          "v": 0,
+          "best": "careful",
+          "t": "المخاطرة متوسطة: احتمال الخيبة 17%. المتحفظ والمتشائم معهم حق يحذّروا."
+         },
+         {
+          "k": "market",
+          "v": 1,
+          "best": "logic",
+          "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+         }
+        ],
+        "q": {
+         "v": 0,
+         "best": "logic",
+         "t": "الصافي: بحذر. فوز ⁨San Antonio Spurs⁩ باحتمال 83%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
+         "score": 0.306
+        }
+       },
+       "espn": {
+        "s": "basketball",
+        "l": "nba",
+        "id": "401910066",
+        "sw": false
+       },
+       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+       "live": {
+        "state": "pre",
+        "detail": "11/30 - 8:00 PM EST",
+        "score": null
+       }
+      }
+     ],
+     "prob": 0.375,
+     "fair_odds": 2.67,
+     "result": "pending"
+    },
+    {
+     "kind": "risky",
+     "legs": [],
+     "prob": null,
+     "fair_odds": null,
+     "result": "none"
     }
    ]
   }
