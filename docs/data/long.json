@@ -3268,8 +3268,8 @@
     "sharp_prob": 0.7596,
     "prob": 0.7627,
     "books": 23,
-    "result": "pending",
-    "score": null,
+    "result": "hit",
+    "score": "1-2",
     "model_prob": 0.7849,
     "support": 3,
     "signals": 3,
@@ -3351,9 +3351,9 @@
      "sw": false
     },
     "live": {
-     "state": "in",
-     "detail": "HT",
-     "score": "1-0"
+     "state": "post",
+     "detail": "FT",
+     "score": "1-2"
     }
    },
    {
@@ -3373,8 +3373,8 @@
     "sharp_prob": 0.7581,
     "prob": 0.7586,
     "books": 25,
-    "result": "pending",
-    "score": null,
+    "result": "hit",
+    "score": "3-0",
     "model_prob": 0.7945,
     "support": 5,
     "signals": 5,
@@ -3458,9 +3458,9 @@
      "sw": false
     },
     "live": {
-     "state": "pre",
-     "detail": "Scheduled",
-     "score": null
+     "state": "post",
+     "detail": "FT",
+     "score": "3-0"
     }
    },
    {
@@ -3480,8 +3480,8 @@
     "sharp_prob": 0.7384,
     "prob": 0.7395,
     "books": 21,
-    "result": "pending",
-    "score": null,
+    "result": "hit",
+    "score": "2-4",
     "model_prob": 0.7493,
     "support": 3,
     "signals": 3,
@@ -3563,9 +3563,9 @@
      "sw": false
     },
     "live": {
-     "state": "pre",
-     "detail": "Scheduled",
-     "score": null
+     "state": "post",
+     "detail": "FT",
+     "score": "2-4"
     }
    },
    {
