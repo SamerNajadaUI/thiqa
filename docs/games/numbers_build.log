@@ -2,20 +2,20 @@
   دول: 215
 بجيب: geo_features
   محاولة 1: IncompleteRead(0 bytes read)
-  محاولة 2: IncompleteRead(0 bytes read)
+  محاولة 2: Expecting property name enclosed in double quotes: line 6362 column 27 (char 160951)
   ما زبط استعلام، بنكمل
   Q8502: 0
+  محاولة 1: Expecting property name enclosed in double quotes: line 7642 column 27 (char 193609)
   Q4022: 180
   Q23442: 90
   Q23397: 80
 بجيب: events
-  Q178561: 265
-  محاولة 1: HTTP Error 502: Bad Gateway
-  Q198: 155
-  Q131569: 114
-  Q10931: 41
-  محاولة 1: HTTP Error 429: Too Many Requests
+  Q178561: 266
+  Q198: 156
+  Q131569: 115
+  Q10931: 42
   Q2133344: 1
+  محاولة 1: HTTP Error 429: Too Many Requests
   Q7944: 36
   Q168983: 2
 بجيب: history_extra
@@ -46,9 +46,11 @@
   Q11607585: 27
   Q13474373: 41
 بجيب: science
-  اختراعات: 200
+  محاولة 1: HTTP Error 502: Bad Gateway
+  اختراعات: 201
 بجيب: animals_fixed
 بجيب: animals
+  محاولة 1: HTTP Error 502: Bad Gateway
   حيوانات P2067: 160
   حيوانات P2048: 15
   حيوانات P2043: 18
@@ -59,17 +61,17 @@
   أرجل Q1390: 3
   أرجل Q1358: 4
 بجيب: culture
+  محاولة 1: Invalid control character at: line 32917 column 169 (char 864590)
   Q11424: 260
   Q7889: 111
   Q5398426: 120
   Q581714: 0
-  Q35127: 46
+  Q35127: 47
   Q166142: 9
-  Q4830453: 115
-  محاولة 1: HTTP Error 429: Too Many Requests
-  Q891723: 109
+  Q4830453: 116
+  Q891723: 110
   Q6881511: 67
-  Q786820: 81
+  Q786820: 83
   Q431289: 42
   Q167270: 38
   إسلامية: 621
