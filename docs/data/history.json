@@ -24134,8 +24134,8 @@
      "sharp_prob": 0.8623,
      "prob": 0.8291,
      "books": 24,
-     "result": "pending",
-     "score": null,
+     "result": "miss",
+     "score": "132-125",
      "model_prob": null,
      "support": 1,
      "signals": 1,
@@ -24218,9 +24218,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
      "live": {
-      "state": "pre",
-      "detail": "11/30 - 8:00 PM EST",
-      "score": null
+      "state": "post",
+      "detail": "Final",
+      "score": "132-125"
      }
     },
     {
@@ -24575,8 +24575,8 @@
      "sharp_prob": 0.7432,
      "prob": 0.7211,
      "books": 24,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "101-109",
      "model_prob": null,
      "support": 1,
      "signals": 1,
@@ -24659,9 +24659,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
      "live": {
-      "state": "pre",
-      "detail": "11/30 - 7:30 PM EST",
-      "score": null
+      "state": "post",
+      "detail": "Final",
+      "score": "101-109"
      }
     },
     {
@@ -24681,8 +24681,8 @@
      "sharp_prob": 0.6848,
      "prob": 0.6662,
      "books": 24,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "110-105",
      "model_prob": null,
      "support": 1,
      "signals": 1,
@@ -24765,9 +24765,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
      "live": {
-      "state": "pre",
-      "detail": "11/30 - 7:30 PM EST",
-      "score": null
+      "state": "post",
+      "detail": "Final",
+      "score": "110-105"
      }
     }
    ],
@@ -25021,8 +25021,8 @@
        "sharp_prob": 0.7432,
        "prob": 0.7211,
        "books": 24,
-       "result": "pending",
-       "score": null,
+       "result": "hit",
+       "score": "101-109",
        "model_prob": null,
        "support": 1,
        "signals": 1,
@@ -25104,9 +25104,9 @@
        "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
        "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
        "live": {
-        "state": "pre",
-        "detail": "11/30 - 7:30 PM EST",
-        "score": null
+        "state": "post",
+        "detail": "Final",
+        "score": "101-109"
        }
       },
       {
@@ -25126,8 +25126,8 @@
        "sharp_prob": 0.8623,
        "prob": 0.8291,
        "books": 24,
-       "result": "pending",
-       "score": null,
+       "result": "miss",
+       "score": "132-125",
        "model_prob": null,
        "support": 1,
        "signals": 1,
@@ -25209,15 +25209,362 @@
        "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
        "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
        "live": {
-        "state": "pre",
-        "detail": "11/30 - 8:00 PM EST",
-        "score": null
+        "state": "post",
+        "detail": "Final",
+        "score": "132-125"
        }
       }
      ],
      "prob": 0.375,
      "fair_odds": 2.67,
-     "result": "pending"
+     "result": "lost"
+    },
+    {
+     "kind": "risky",
+     "legs": [],
+     "prob": null,
+     "fair_odds": null,
+     "result": "none"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "top": [
+    {
+     "id": "c7aff6bfea3ca1c4b177694977831b85|double_chance|No Draw|None|None",
+     "event_id": "c7aff6bfea3ca1c4b177694977831b85",
+     "sport_key": "soccer_epl",
+     "group": "soccer",
+     "league": "EPL",
+     "home": "Coventry City",
+     "away": "Ipswich Town",
+     "commence_time": "2026-12-01T20:00:00Z",
+     "market": "double_chance",
+     "name": "No Draw",
+     "point": null,
+     "description": null,
+     "market_prob": 0.7239,
+     "sharp_prob": 0.7231,
+     "prob": 0.7333,
+     "books": 25,
+     "result": "pending",
+     "score": null,
+     "movement": -0.0049,
+     "model_prob": 0.7846,
+     "support": 3,
+     "signals": 3,
+     "reasons": [
+      "25 شركة أودز بتعطيه بالمتوسط 72% بعد ما شلنا هامشها",
+      "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 72%",
+      "نموذجنا الإحصائي بيعطيه 78% (متوقع 2.2 أهداف لـ⁨Coventry City⁩ و1.8 لـ⁨Ipswich Town⁩)",
+      "التعادل قليل عند الفريقين: 3 تعادلات من 24 مباراة"
+     ],
+     "warnings": [],
+     "eligible": true,
+     "prob_raw": 0.7333,
+     "panel": {
+      "p": [
+       {
+        "k": "fan",
+        "v": 1,
+        "c": 0.853,
+        "t": "هاي المباراة رح تولّع! ما في تعادل أكيد. التعادل قليل عند الفريقين: 3 تعادلات من 24 مباراة."
+       },
+       {
+        "k": "pessimist",
+        "v": 0,
+        "c": 0.267,
+        "t": "ماشي، كل شي شكله تمام. بس احتمال إنها تخيب 27%، يعني مرة من كل 4، وأنا دايماً بطلع بهديك المرة."
+       },
+       {
+        "k": "dreamer",
+        "v": -1,
+        "c": 0.267,
+        "t": "شو بدي بـ«ما في تعادل» وأودزها 1.36؟ أنا رايح على «تعادل» بأودز 3.75. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+       },
+       {
+        "k": "careful",
+        "v": 0,
+        "c": 0.733,
+        "t": "احتمالها 73%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
+       },
+       {
+        "k": "logic",
+        "v": 1,
+        "c": 0.733,
+        "t": "بالأرقام: 3 من 3 إشارات معه. نموذج الأهداف بيعطيه 78% والسوق 72%. التعادل قليل عند الفريقين: 3 تعادلات من 24 مباراة."
+       }
+      ],
+      "j": [
+       {
+        "k": "evidence",
+        "v": 1,
+        "best": "logic",
+        "t": "الأرقام بتدعم التوقع، وأقوى كلام كان كلام المنطقي لأنه مبني على إحصائيات مش على عواطف."
+       },
+       {
+        "k": "risk",
+        "v": 0,
+        "best": "careful",
+        "t": "المخاطرة متوسطة: احتمال الخيبة 27%. المتحفظ والمتشائم معهم حق يحذّروا."
+       },
+       {
+        "k": "market",
+        "v": 1,
+        "best": "logic",
+        "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+       }
+      ],
+      "q": {
+       "v": 1,
+       "best": "logic",
+       "t": "الصافي: مع. ما في تعادل باحتمال 73%. أقنعني كلام المنطقي، والحكام متفقين إنه التوقع مسنود.",
+       "score": 0.758
+      }
+     },
+     "rank": 1,
+     "espn": {
+      "s": "soccer",
+      "l": "eng.1",
+      "id": "401879221",
+      "sw": false
+     },
+     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+     "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+     "live": {
+      "state": "pre",
+      "detail": "Scheduled",
+      "score": null
+     }
+    },
+    {
+     "id": "0afc051c7af2551d2155356da71536b6|h2h|New York Knicks|None|None",
+     "event_id": "0afc051c7af2551d2155356da71536b6",
+     "sport_key": "basketball_nba",
+     "group": "basketball",
+     "league": "NBA",
+     "home": "Chicago Bulls",
+     "away": "New York Knicks",
+     "commence_time": "2026-12-02T01:10:00Z",
+     "market": "h2h",
+     "name": "New York Knicks",
+     "point": null,
+     "description": null,
+     "market_prob": 0.7317,
+     "sharp_prob": 0.7418,
+     "prob": 0.717,
+     "books": 25,
+     "result": "pending",
+     "score": null,
+     "model_prob": null,
+     "support": 1,
+     "signals": 1,
+     "reasons": [
+      "25 شركة أودز بتعطيه بالمتوسط 73% بعد ما شلنا هامشها",
+      "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 74%"
+     ],
+     "warnings": [
+      "سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.7%"
+     ],
+     "eligible": true,
+     "prob_raw": 0.7367,
+     "panel": {
+      "p": [
+       {
+        "k": "fan",
+        "v": 1,
+        "c": 0.837,
+        "t": "⁨New York Knicks⁩ ما في منه! 25 شركة أودز بتعطيه بالمتوسط 73% بعد ما شلنا هامشها. يا عمي فوز ⁨New York Knicks⁩ مضمونة، أنا بعطيها 84%."
+       },
+       {
+        "k": "pessimist",
+        "v": -1,
+        "c": 0.283,
+        "t": "دايماً في مشكلة: سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.7%. وفوق هيك، احتمال إنها تخيب 28%، يعني تقريباً مرة من كل 4."
+       },
+       {
+        "k": "dreamer",
+        "v": -1,
+        "c": 0.283,
+        "t": "شو بدي بـ«فوز ⁨New York Knicks⁩» وأودزها 1.39؟ أنا رايح على «فوز ⁨Chicago Bulls⁩» بأودز 3.53. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+       },
+       {
+        "k": "careful",
+        "v": 0,
+        "c": 0.717,
+        "t": "احتمالها 72%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
+       },
+       {
+        "k": "logic",
+        "v": 0,
+        "c": 0.717,
+        "t": "بالأرقام: 1 من 1 إشارات معه. السوق بيعطيه 73%، والشركات الأدق 74%."
+       }
+      ],
+      "j": [
+       {
+        "k": "evidence",
+        "v": 0,
+        "best": "logic",
+        "t": "الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة."
+       },
+       {
+        "k": "risk",
+        "v": 0,
+        "best": "careful",
+        "t": "المخاطرة متوسطة: احتمال الخيبة 28%. المتحفظ والمتشائم معهم حق يحذّروا."
+       },
+       {
+        "k": "market",
+        "v": 1,
+        "best": "logic",
+        "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+       }
+      ],
+      "q": {
+       "v": 0,
+       "best": "logic",
+       "t": "الصافي: بحذر. فوز ⁨New York Knicks⁩ باحتمال 72%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
+       "score": 0.268
+      }
+     },
+     "rank": 2,
+     "espn": {
+      "s": "basketball",
+      "l": "nba",
+      "id": "401910071",
+      "sw": false
+     },
+     "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+     "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+     "live": {
+      "state": "pre",
+      "detail": "12/1 - 8:00 PM EST",
+      "score": null
+     }
+    },
+    {
+     "id": "2dbdfa1ac3e7b7800f68b2f5467dfe76|h2h|Phoenix Suns|None|None",
+     "event_id": "2dbdfa1ac3e7b7800f68b2f5467dfe76",
+     "sport_key": "basketball_nba",
+     "group": "basketball",
+     "league": "NBA",
+     "home": "Phoenix Suns",
+     "away": "Los Angeles Clippers",
+     "commence_time": "2026-12-02T02:10:00Z",
+     "market": "h2h",
+     "name": "Phoenix Suns",
+     "point": null,
+     "description": null,
+     "market_prob": 0.6854,
+     "sharp_prob": 0.6944,
+     "prob": 0.6714,
+     "books": 25,
+     "result": "pending",
+     "score": null,
+     "model_prob": null,
+     "support": 1,
+     "signals": 1,
+     "reasons": [
+      "25 شركة أودز بتعطيه بالمتوسط 69% بعد ما شلنا هامشها",
+      "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 69%"
+     ],
+     "warnings": [
+      "سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.7%"
+     ],
+     "eligible": true,
+     "prob_raw": 0.6899,
+     "panel": {
+      "p": [
+       {
+        "k": "fan",
+        "v": 1,
+        "c": 0.791,
+        "t": "⁨Phoenix Suns⁩ ما في منه! 25 شركة أودز بتعطيه بالمتوسط 69% بعد ما شلنا هامشها. يا عمي فوز ⁨Phoenix Suns⁩ مضمونة، أنا بعطيها 79%."
+       },
+       {
+        "k": "pessimist",
+        "v": -1,
+        "c": 0.329,
+        "t": "دايماً في مشكلة: سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.7%. وفوق هيك، احتمال إنها تخيب 33%، يعني تقريباً مرة من كل 3."
+       },
+       {
+        "k": "dreamer",
+        "v": -1,
+        "c": 0.329,
+        "t": "شو بدي بـ«فوز ⁨Phoenix Suns⁩» وأودزها 1.49؟ أنا رايح على «فوز ⁨Los Angeles Clippers⁩» بأودز 3.04. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+       },
+       {
+        "k": "careful",
+        "v": 0,
+        "c": 0.671,
+        "t": "احتمالها 67%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
+       },
+       {
+        "k": "logic",
+        "v": 0,
+        "c": 0.671,
+        "t": "بالأرقام: 1 من 1 إشارات معه. السوق بيعطيه 69%، والشركات الأدق 69%."
+       }
+      ],
+      "j": [
+       {
+        "k": "evidence",
+        "v": 0,
+        "best": "logic",
+        "t": "الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة."
+       },
+       {
+        "k": "risk",
+        "v": 0,
+        "best": "careful",
+        "t": "المخاطرة متوسطة: احتمال الخيبة 33%. المتحفظ والمتشائم معهم حق يحذّروا."
+       },
+       {
+        "k": "market",
+        "v": 0,
+        "best": "logic",
+        "t": "الفلوس مقسومة: 1 من 1 مع التوقع."
+       }
+      ],
+      "q": {
+       "v": 0,
+       "best": "logic",
+       "t": "الصافي: بحذر. فوز ⁨Phoenix Suns⁩ باحتمال 67%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
+       "score": -0.032
+      }
+     },
+     "rank": 3,
+     "espn": {
+      "s": "basketball",
+      "l": "nba",
+      "id": "401910073",
+      "sw": false
+     },
+     "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+     "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+     "live": {
+      "state": "pre",
+      "detail": "12/1 - 9:00 PM EST",
+      "score": null
+     }
+    }
+   ],
+   "coupons": [
+    {
+     "kind": "safe",
+     "legs": [],
+     "prob": null,
+     "fair_odds": null,
+     "result": "none"
+    },
+    {
+     "kind": "medium",
+     "legs": [],
+     "prob": null,
+     "fair_odds": null,
+     "result": "none"
     },
     {
      "kind": "risky",
