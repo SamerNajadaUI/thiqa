@@ -3690,8 +3690,8 @@
     "sharp_prob": 0.7386,
     "prob": 0.7449,
     "books": 21,
-    "result": "pending",
-    "score": null,
+    "result": "hit",
+    "score": "2-0",
     "model_prob": 0.7869,
     "support": 3,
     "signals": 3,
@@ -3773,9 +3773,9 @@
      "sw": false
     },
     "live": {
-     "state": "in",
-     "detail": "HT",
-     "score": "1-0"
+     "state": "post",
+     "detail": "FT",
+     "score": "2-0"
     }
    },
    {
