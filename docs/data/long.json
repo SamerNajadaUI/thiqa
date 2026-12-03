@@ -2329,8 +2329,8 @@
     "sharp_prob": 0.7822,
     "prob": 0.7878,
     "books": 20,
-    "result": "pending",
-    "score": null,
+    "result": "hit",
+    "score": "2-1",
     "model_prob": 0.8185,
     "support": 3,
     "signals": 3,
@@ -2404,7 +2404,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+    "espn": {
+     "s": "soccer",
+     "l": "eng.1",
+     "id": "401879222",
+     "sw": false
+    },
+    "live": {
+     "state": "post",
+     "detail": "FT",
+     "score": "2-1"
+    }
    }
   ],
   "prob": 0.004993,
@@ -3795,8 +3806,8 @@
     "sharp_prob": 0.7307,
     "prob": 0.7297,
     "books": 21,
-    "result": "pending",
-    "score": null,
+    "result": "miss",
+    "score": "0-0",
     "model_prob": 0.7141,
     "support": 3,
     "signals": 3,
@@ -3870,7 +3881,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+    "espn": {
+     "s": "soccer",
+     "l": "eng.1",
+     "id": "401879223",
+     "sw": false
+    },
+    "live": {
+     "state": "post",
+     "detail": "FT",
+     "score": "0-0"
+    }
    },
    {
     "id": "b8a455b28ca30fd95640228161c7c5c5|totals|Over|2.5|None",
@@ -3889,8 +3911,8 @@
     "sharp_prob": null,
     "prob": 0.7458,
     "books": 3,
-    "result": "pending",
-    "score": null,
+    "result": "hit",
+    "score": "2-1",
     "model_prob": 0.7214,
     "support": 3,
     "signals": 3,
@@ -3966,7 +3988,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+    "espn": {
+     "s": "soccer",
+     "l": "esp.1",
+     "id": "401882700",
+     "sw": false
+    },
+    "live": {
+     "state": "post",
+     "detail": "FT",
+     "score": "2-1"
+    }
    },
    {
     "id": "7a3763ed676aa657abff78f841bb851c|double_chance|AS Roma|None|None",
