@@ -234,8 +234,8 @@
     "sharp_prob": 0.752,
     "prob": 0.7565,
     "books": 24,
-    "result": "pending",
-    "score": null,
+    "result": "hit",
+    "score": "3-0",
     "model_prob": 0.7796,
     "support": 3,
     "signals": 3,
@@ -309,7 +309,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+    "espn": {
+     "s": "soccer",
+     "l": "eng.1",
+     "id": "401879213",
+     "sw": false
+    },
+    "live": {
+     "state": "post",
+     "detail": "FT",
+     "score": "3-0"
+    }
    },
    {
     "id": "48c892928774ec33befa04f76c52cb4a|double_chance|Real Racing Club de Santander|None|None",
@@ -328,8 +339,8 @@
     "sharp_prob": 0.6605,
     "prob": 0.6705,
     "books": 20,
-    "result": "pending",
-    "score": null,
+    "result": "miss",
+    "score": "1-2",
     "model_prob": 0.7157,
     "support": 6,
     "signals": 7,
@@ -408,7 +419,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+    "espn": {
+     "s": "soccer",
+     "l": "esp.1",
+     "id": "401882780",
+     "sw": false
+    },
+    "live": {
+     "state": "post",
+     "detail": "FT",
+     "score": "1-2"
+    }
    },
    {
     "id": "a57d8cacc423d2a63545b240790dcdba|double_chance|No Draw|None|None",
@@ -427,8 +449,8 @@
     "sharp_prob": 0.8054,
     "prob": 0.797,
     "books": 24,
-    "result": "pending",
-    "score": null,
+    "result": "hit",
+    "score": "2-0",
     "model_prob": 0.7571,
     "support": 2,
     "signals": 3,
@@ -503,7 +525,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+    "espn": {
+     "s": "soccer",
+     "l": "ita.1",
+     "id": "401874975",
+     "sw": false
+    },
+    "live": {
+     "state": "post",
+     "detail": "FT",
+     "score": "2-0"
+    }
    },
    {
     "id": "d9b748c2294aa4a1c25edef3545c3dc1|double_chance|Leeds United|None|None",
@@ -522,8 +555,8 @@
     "sharp_prob": 0.8693,
     "prob": 0.8682,
     "books": 24,
-    "result": "pending",
-    "score": null,
+    "result": "hit",
+    "score": "2-1",
     "model_prob": 0.8853,
     "support": 6,
     "signals": 6,
@@ -600,7 +633,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+    "espn": {
+     "s": "soccer",
+     "l": "eng.1",
+     "id": "401879211",
+     "sw": false
+    },
+    "live": {
+     "state": "post",
+     "detail": "FT",
+     "score": "2-1"
+    }
    },
    {
     "id": "c1b32a69a95876364c09e6c6fbae8a18|double_chance|Aston Villa|None|None",
@@ -619,8 +663,8 @@
     "sharp_prob": 0.8046,
     "prob": 0.8024,
     "books": 24,
-    "result": "pending",
-    "score": null,
+    "result": "hit",
+    "score": "3-3",
     "model_prob": 0.808,
     "support": 5,
     "signals": 6,
@@ -698,7 +742,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+    "espn": {
+     "s": "soccer",
+     "l": "eng.1",
+     "id": "401879215",
+     "sw": false
+    },
+    "live": {
+     "state": "post",
+     "detail": "FT",
+     "score": "3-3"
+    }
    },
    {
     "id": "fead8c029f933d58e55e0bd36236e87e|double_chance|No Draw|None|None",
@@ -717,8 +772,8 @@
     "sharp_prob": 0.7967,
     "prob": 0.7927,
     "books": 24,
-    "result": "pending",
-    "score": null,
+    "result": "hit",
+    "score": "3-1",
     "model_prob": 0.7661,
     "support": 2,
     "signals": 3,
@@ -793,7 +848,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+    "espn": {
+     "s": "soccer",
+     "l": "eng.1",
+     "id": "401879210",
+     "sw": false
+    },
+    "live": {
+     "state": "post",
+     "detail": "FT",
+     "score": "3-1"
+    }
    },
    {
     "id": "188e30796d25595e117480df1cfb19b8|double_chance|Rayo Vallecano|None|None",
@@ -812,8 +878,8 @@
     "sharp_prob": 0.7927,
     "prob": 0.7892,
     "books": 20,
-    "result": "pending",
-    "score": null,
+    "result": "hit",
+    "score": "2-1",
     "model_prob": 0.8,
     "support": 5,
     "signals": 6,
@@ -891,7 +957,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+    "espn": {
+     "s": "soccer",
+     "l": "esp.1",
+     "id": "401882779",
+     "sw": false
+    },
+    "live": {
+     "state": "post",
+     "detail": "FT",
+     "score": "2-1"
+    }
    },
    {
     "id": "11e1b8546651036ec5c70eb8e91bb622|double_chance|No Draw|None|None",
@@ -985,7 +1062,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+    "espn": {
+     "s": "soccer",
+     "l": "ita.1",
+     "id": "401875023",
+     "sw": false
+    },
+    "live": {
+     "state": "in",
+     "detail": "90'+4'",
+     "score": "4-4"
+    }
    },
    {
     "id": "dfaf905afe62b3d0dbfe1757da362f21|double_chance|No Draw|None|None",
@@ -1079,7 +1167,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+    "espn": {
+     "s": "soccer",
+     "l": "eng.1",
+     "id": "401878747",
+     "sw": false
+    },
+    "live": {
+     "state": "in",
+     "detail": "67'",
+     "score": "0-0"
+    }
    },
    {
     "id": "7d32e6e9bbd769e7d505467971c4d7ca|double_chance|Napoli|None|None",
@@ -3652,8 +3751,8 @@
     "sharp_prob": 0.804,
     "prob": 0.8185,
     "books": 16,
-    "result": "pending",
-    "score": null,
+    "result": "hit",
+    "score": "1-3",
     "model_prob": 0.8915,
     "support": 3,
     "signals": 3,
@@ -3727,7 +3826,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+    "espn": {
+     "s": "soccer",
+     "l": "ger.1",
+     "id": "401884717",
+     "sw": false
+    },
+    "live": {
+     "state": "post",
+     "detail": "FT",
+     "score": "1-3"
+    }
    },
    {
     "id": "2d1c66b6eb335336d2dd0739e090ed37|double_chance|No Draw|None|None",
@@ -3746,8 +3856,8 @@
     "sharp_prob": 0.7546,
     "prob": 0.7628,
     "books": 16,
-    "result": "pending",
-    "score": null,
+    "result": "miss",
+    "score": "1-1",
     "model_prob": 0.8028,
     "support": 3,
     "signals": 3,
@@ -3821,7 +3931,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+    "espn": {
+     "s": "soccer",
+     "l": "ger.1",
+     "id": "401884715",
+     "sw": false
+    },
+    "live": {
+     "state": "post",
+     "detail": "FT",
+     "score": "1-1"
+    }
    },
    {
     "id": "a7ef7acc0225e0ff03816f515299f248|double_chance|No Draw|None|None",
@@ -3840,8 +3961,8 @@
     "sharp_prob": 0.8531,
     "prob": 0.852,
     "books": 15,
-    "result": "pending",
-    "score": null,
+    "result": "hit",
+    "score": "3-1",
     "model_prob": 0.8619,
     "support": 3,
     "signals": 3,
@@ -3915,7 +4036,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+    "espn": {
+     "s": "soccer",
+     "l": "ger.1",
+     "id": "401884716",
+     "sw": false
+    },
+    "live": {
+     "state": "post",
+     "detail": "FT",
+     "score": "3-1"
+    }
    },
    {
     "id": "08bc048e18105e5b3e41fae5d67a0500|double_chance|No Draw|None|None",
@@ -3934,8 +4066,8 @@
     "sharp_prob": 0.732,
     "prob": 0.7335,
     "books": 16,
-    "result": "pending",
-    "score": null,
+    "result": "hit",
+    "score": "1-2",
     "model_prob": 0.7523,
     "support": 3,
     "signals": 3,
@@ -4009,7 +4141,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+    "espn": {
+     "s": "soccer",
+     "l": "ger.1",
+     "id": "401884712",
+     "sw": false
+    },
+    "live": {
+     "state": "post",
+     "detail": "FT",
+     "score": "1-2"
+    }
    },
    {
     "id": "378d4432ce400c83859123281c1189de|double_chance|No Draw|None|None",
@@ -4103,7 +4246,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+    "espn": {
+     "s": "soccer",
+     "l": "esp.1",
+     "id": "401882777",
+     "sw": false
+    },
+    "live": {
+     "state": "in",
+     "detail": "68'",
+     "score": "2-0"
+    }
    },
    {
     "id": "7b643abf36a551631acaae1f1a8e01f6|double_chance|No Draw|None|None",
