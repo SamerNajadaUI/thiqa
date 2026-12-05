@@ -129,8 +129,8 @@
     "sharp_prob": 0.7505,
     "prob": 0.7198,
     "books": 21,
-    "result": "pending",
-    "score": null,
+    "result": "hit",
+    "score": "122-129",
     "model_prob": null,
     "support": 1,
     "signals": 1,
@@ -203,8 +203,19 @@
       "score": 0.268
      }
     },
-    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png"
+    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+    "espn": {
+     "s": "basketball",
+     "l": "nba",
+     "id": "401909451",
+     "sw": false
+    },
+    "live": {
+     "state": "post",
+     "detail": "Final",
+     "score": "122-129"
+    }
    },
    {
     "id": "04d179c8e39e54b01cb2a4477a92b5f5|double_chance|No Draw|None|None",
