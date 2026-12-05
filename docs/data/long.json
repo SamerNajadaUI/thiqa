@@ -22,8 +22,8 @@
     "sharp_prob": 0.7312,
     "prob": 0.7247,
     "books": 20,
-    "result": "pending",
-    "score": null,
+    "result": "miss",
+    "score": "2-2",
     "movement": 0.0006,
     "model_prob": 0.704,
     "support": 2,
@@ -99,7 +99,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+    "espn": {
+     "s": "soccer",
+     "l": "esp.1",
+     "id": "401882786",
+     "sw": false
+    },
+    "live": {
+     "state": "post",
+     "detail": "FT",
+     "score": "2-2"
+    }
    },
    {
     "id": "efc7c7c4a8de1f77ebb8ecd5d7282038|h2h|San Antonio Spurs|None|None",
@@ -1926,7 +1937,7 @@
   "prob": 0.004966,
   "fair_odds": 201.4,
   "reached": true,
-  "result": "pending"
+  "result": "lost"
  },
  "monthly": {
   "kind": "monthly",
@@ -3523,8 +3534,8 @@
     "sharp_prob": 0.7776,
     "prob": 0.7896,
     "books": 20,
-    "result": "pending",
-    "score": null,
+    "result": "miss",
+    "score": "1-0",
     "model_prob": 0.8655,
     "support": 5,
     "signals": 5,
@@ -3600,7 +3611,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+    "espn": {
+     "s": "soccer",
+     "l": "ita.1",
+     "id": "401874984",
+     "sw": false
+    },
+    "live": {
+     "state": "post",
+     "detail": "FT",
+     "score": "1-0"
+    }
    },
    {
     "id": "cd71180a378c01105112f52d2764b922|double_chance|No Draw|None|None",

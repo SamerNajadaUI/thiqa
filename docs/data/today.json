@@ -1,7 +1,7 @@
 {
  "date": "2026-12-04",
  "generated_at": "2026-12-04T04:07:33Z",
- "updated_at": "2026-12-04T18:18:05Z",
+ "updated_at": "2026-12-05T01:17:55Z",
  "demo": false,
  "coupons": [
   {
@@ -124,8 +124,8 @@
      "sharp_prob": 0.8092,
      "prob": 0.8156,
      "books": 24,
-     "result": "pending",
-     "score": null,
+     "result": "miss",
+     "score": "1-0",
      "movement": -0.0024,
      "model_prob": 0.8746,
      "support": 6,
@@ -211,9 +211,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
      "live": {
-      "state": "pre",
-      "detail": "Scheduled",
-      "score": null
+      "state": "post",
+      "detail": "FT",
+      "score": "1-0"
      }
     },
     {
@@ -233,8 +233,8 @@
      "sharp_prob": 0.7312,
      "prob": 0.7247,
      "books": 20,
-     "result": "pending",
-     "score": null,
+     "result": "miss",
+     "score": "2-2",
      "movement": 0.0006,
      "model_prob": 0.704,
      "support": 2,
@@ -318,15 +318,15 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
      "live": {
-      "state": "pre",
-      "detail": "Scheduled",
-      "score": null
+      "state": "post",
+      "detail": "FT",
+      "score": "2-2"
      }
     }
    ],
    "prob": 0.5059,
    "fair_odds": 1.98,
-   "result": "pending"
+   "result": "lost"
   },
   {
    "kind": "risky",
@@ -448,8 +448,8 @@
    "sharp_prob": 0.8092,
    "prob": 0.8156,
    "books": 24,
-   "result": "pending",
-   "score": null,
+   "result": "miss",
+   "score": "1-0",
    "movement": -0.0024,
    "model_prob": 0.8746,
    "support": 6,
@@ -536,9 +536,9 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
    "live": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "score": null
+    "state": "post",
+    "detail": "FT",
+    "score": "1-0"
    }
   },
   {
@@ -558,8 +558,8 @@
    "sharp_prob": 0.7312,
    "prob": 0.7247,
    "books": 20,
-   "result": "pending",
-   "score": null,
+   "result": "miss",
+   "score": "2-2",
    "movement": 0.0006,
    "model_prob": 0.704,
    "support": 2,
@@ -644,9 +644,9 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
    "live": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "score": null
+    "state": "post",
+    "detail": "FT",
+    "score": "2-2"
    }
   },
   {
