@@ -1488,7 +1488,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
+    "espn": {
+     "s": "soccer",
+     "l": "ita.1",
+     "id": "401875017",
+     "sw": false
+    },
+    "live": {
+     "state": "in",
+     "detail": "12'",
+     "score": "0-0"
+    }
    },
    {
     "id": "b8725d38e30dcd0b3f19e689a65387d9|double_chance|Everton|None|None",
