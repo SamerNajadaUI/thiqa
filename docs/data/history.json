@@ -24457,66 +24457,6 @@
      ],
      "eligible": true,
      "prob_raw": 0.7943,
-     "panel": {
-      "p": [
-       {
-        "k": "fan",
-        "v": 1,
-        "c": 0.914,
-        "t": "⁨Tottenham Hotspur⁩ ما في منه! فورمة ⁨Tottenham Hotspur⁩ بآخر 5: 4 فوز و0 تعادل و1.2 خسارة، مقابل 1 فوز لـ⁨Fulham⁩. يا عمي ⁨Tottenham Hotspur⁩ ما بيخسر مضمونة، أنا بعطيها 91%."
-       },
-       {
-        "k": "pessimist",
-        "v": -1,
-        "c": 0.206,
-        "t": "دايماً في مشكلة: ⁨Tottenham Hotspur⁩ جايب 2.4 نقطة بالمباراة بآخر 5، أعلى من معدله بالموسم (1.5). الفورمة العالية عادة ما بتدوم، والفرق بترجع لمستواها. وفوق هيك، احتمال إنها تخيب 21%، يعني تقريباً مرة من كل 5."
-       },
-       {
-        "k": "dreamer",
-        "v": -1,
-        "c": 0.206,
-        "t": "شو بدي بـ«⁨Tottenham Hotspur⁩ ما بيخسر» وأودزها 1.26؟ أنا رايح على «فوز ⁨Fulham⁩» بأودز 4.86. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
-       },
-       {
-        "k": "careful",
-        "v": 1,
-        "c": 0.794,
-        "t": "79% وكل الإشارات متفقة. هاي من النوع اللي بنام عليه وأنا مرتاح."
-       },
-       {
-        "k": "logic",
-        "v": 0,
-        "c": 0.794,
-        "t": "بالأرقام: 5 من 7 إشارات معه. نموذج الأهداف بيعطيه 77% والسوق 80%. فورمة ⁨Tottenham Hotspur⁩ بآخر 5: 4 فوز و0 تعادل و1.2 خسارة، مقابل 1 فوز لـ⁨Fulham⁩. بس انتبهوا: الفورمة الأخيرة أعلى من مستوى الفريق الحقيقي، وهاي عادة ما بتدوم."
-       }
-      ],
-      "j": [
-       {
-        "k": "evidence",
-        "v": 0,
-        "best": "logic",
-        "t": "الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة."
-       },
-       {
-        "k": "risk",
-        "v": -1,
-        "best": "careful",
-        "t": "المخاطرة عالية: احتمال الخيبة 21% وفي 2 تحذيرات."
-       },
-       {
-        "k": "market",
-        "v": 1,
-        "best": "logic",
-        "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
-       }
-      ],
-      "q": {
-       "v": 0,
-       "best": "logic",
-       "t": "الصافي: بحذر. ⁨Tottenham Hotspur⁩ ما بيخسر باحتمال 79%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
-       "score": 0.004
-      }
-     },
      "rank": 1,
      "espn": {
       "s": "soccer",
@@ -24565,66 +24505,6 @@
      ],
      "eligible": true,
      "prob_raw": 0.771,
-     "panel": {
-      "p": [
-       {
-        "k": "fan",
-        "v": 1,
-        "c": 0.864,
-        "t": "⁨Real Madrid⁩ ما في منه! 19 شركة أودز بتعطيه بالمتوسط 76% بعد ما شلنا هامشها. يا عمي فوز ⁨Real Madrid⁩ مضمونة، أنا بعطيها 86%."
-       },
-       {
-        "k": "pessimist",
-        "v": -1,
-        "c": 0.256,
-        "t": "دايماً في مشكلة: سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 3.6%. وفوق هيك، احتمال إنها تخيب 26%، يعني تقريباً مرة من كل 4."
-       },
-       {
-        "k": "dreamer",
-        "v": -1,
-        "c": 0.256,
-        "t": "شو بدي بـ«فوز ⁨Real Madrid⁩» وأودزها 1.34؟ أنا رايح على «فوز ⁨FC Barcelona Bàsquet⁩» بأودز 3.90. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
-       },
-       {
-        "k": "careful",
-        "v": 0,
-        "c": 0.744,
-        "t": "احتمالها 74%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
-       },
-       {
-        "k": "logic",
-        "v": 1,
-        "c": 0.744,
-        "t": "بالأرقام: 2 من 2 إشارات معه. السوق بيعطيه 76%، والشركات الأدق 78%."
-       }
-      ],
-      "j": [
-       {
-        "k": "evidence",
-        "v": 1,
-        "best": "logic",
-        "t": "الأرقام بتدعم التوقع، وأقوى كلام كان كلام المنطقي لأنه مبني على إحصائيات مش على عواطف."
-       },
-       {
-        "k": "risk",
-        "v": 0,
-        "best": "careful",
-        "t": "المخاطرة متوسطة: احتمال الخيبة 26%. المتحفظ والمتشائم معهم حق يحذّروا."
-       },
-       {
-        "k": "market",
-        "v": 1,
-        "best": "logic",
-        "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق وحركة الأودز مع التوقع."
-       }
-      ],
-      "q": {
-       "v": 1,
-       "best": "logic",
-       "t": "الصافي: مع. فوز ⁨Real Madrid⁩ باحتمال 74%. أقنعني كلام المنطقي، والحكام متفقين إنه التوقع مسنود.",
-       "score": 0.714
-      }
-     },
      "rank": 2
     },
     {
@@ -24659,66 +24539,6 @@
      ],
      "eligible": true,
      "prob_raw": 0.7217,
-     "panel": {
-      "p": [
-       {
-        "k": "fan",
-        "v": 1,
-        "c": 0.816,
-        "t": "⁨Fenerbahce SK⁩ ما في منه! 20 شركة أودز بتعطيه بالمتوسط 72% بعد ما شلنا هامشها. يا عمي فوز ⁨Fenerbahce SK⁩ مضمونة، أنا بعطيها 82%."
-       },
-       {
-        "k": "pessimist",
-        "v": -1,
-        "c": 0.304,
-        "t": "دايماً في مشكلة: سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 3.6%. وفوق هيك، احتمال إنها تخيب 30%، يعني تقريباً مرة من كل 3."
-       },
-       {
-        "k": "dreamer",
-        "v": -1,
-        "c": 0.304,
-        "t": "شو بدي بـ«فوز ⁨Fenerbahce SK⁩» وأودزها 1.44؟ أنا رايح على «فوز ⁨KK Crvena zvezda⁩» بأودز 3.29. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
-       },
-       {
-        "k": "careful",
-        "v": 0,
-        "c": 0.696,
-        "t": "احتمالها 70%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
-       },
-       {
-        "k": "logic",
-        "v": 0,
-        "c": 0.696,
-        "t": "بالأرقام: 1 من 1 إشارات معه. السوق بيعطيه 72%، والشركات الأدق 72%."
-       }
-      ],
-      "j": [
-       {
-        "k": "evidence",
-        "v": 0,
-        "best": "logic",
-        "t": "الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة."
-       },
-       {
-        "k": "risk",
-        "v": 0,
-        "best": "careful",
-        "t": "المخاطرة متوسطة: احتمال الخيبة 30%. المتحفظ والمتشائم معهم حق يحذّروا."
-       },
-       {
-        "k": "market",
-        "v": 0,
-        "best": "logic",
-        "t": "الفلوس مقسومة: 1 من 1 مع التوقع."
-       }
-      ],
-      "q": {
-       "v": 0,
-       "best": "logic",
-       "t": "الصافي: بحذر. فوز ⁨Fenerbahce SK⁩ باحتمال 70%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
-       "score": -0.032
-      }
-     },
      "rank": 3
     },
     {
@@ -24753,66 +24573,6 @@
      ],
      "eligible": true,
      "prob_raw": 0.711,
-     "panel": {
-      "p": [
-       {
-        "k": "fan",
-        "v": 1,
-        "c": 0.806,
-        "t": "⁨Hapoel Tel Aviv⁩ ما في منه! 19 شركة أودز بتعطيه بالمتوسط 70% بعد ما شلنا هامشها. يا عمي فوز ⁨Hapoel Tel Aviv⁩ مضمونة، أنا بعطيها 81%."
-       },
-       {
-        "k": "pessimist",
-        "v": -1,
-        "c": 0.314,
-        "t": "دايماً في مشكلة: سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 3.6%. وفوق هيك، احتمال إنها تخيب 31%، يعني تقريباً مرة من كل 3."
-       },
-       {
-        "k": "dreamer",
-        "v": -1,
-        "c": 0.314,
-        "t": "شو بدي بـ«فوز ⁨Hapoel Tel Aviv⁩» وأودزها 1.46؟ أنا رايح على «فوز ⁨Pallacanestro Olimpia Milano⁩» بأودز 3.18. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
-       },
-       {
-        "k": "careful",
-        "v": 0,
-        "c": 0.686,
-        "t": "احتمالها 69%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
-       },
-       {
-        "k": "logic",
-        "v": 0,
-        "c": 0.686,
-        "t": "بالأرقام: 1 من 1 إشارات معه. السوق بيعطيه 70%، والشركات الأدق 72%."
-       }
-      ],
-      "j": [
-       {
-        "k": "evidence",
-        "v": 0,
-        "best": "logic",
-        "t": "الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة."
-       },
-       {
-        "k": "risk",
-        "v": 0,
-        "best": "careful",
-        "t": "المخاطرة متوسطة: احتمال الخيبة 31%. المتحفظ والمتشائم معهم حق يحذّروا."
-       },
-       {
-        "k": "market",
-        "v": 0,
-        "best": "logic",
-        "t": "الفلوس مقسومة: 1 من 1 مع التوقع."
-       }
-      ],
-      "q": {
-       "v": 0,
-       "best": "logic",
-       "t": "الصافي: بحذر. فوز ⁨Hapoel Tel Aviv⁩ باحتمال 69%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
-       "score": -0.032
-      }
-     },
      "rank": 4
     }
    ],
@@ -25616,8 +25376,8 @@
      "sharp_prob": 0.9431,
      "prob": 0.9325,
      "books": 20,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "4-1",
      "movement": -0.0032,
      "model_prob": 0.9098,
      "support": 6,
@@ -25706,9 +25466,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
      "live": {
-      "state": "pre",
-      "detail": "Scheduled",
-      "score": null
+      "state": "post",
+      "detail": "FT",
+      "score": "4-1"
      }
     },
     {
@@ -25728,8 +25488,8 @@
      "sharp_prob": 0.9199,
      "prob": 0.9089,
      "books": 21,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "2-1",
      "model_prob": 0.8619,
      "support": 5,
      "signals": 6,
@@ -25816,9 +25576,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
      "live": {
-      "state": "pre",
-      "detail": "Scheduled",
-      "score": null
+      "state": "post",
+      "detail": "FT",
+      "score": "2-1"
      }
     },
     {
@@ -26167,8 +25927,8 @@
      "sharp_prob": 0.863,
      "prob": 0.8628,
      "books": 21,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "0-0",
      "model_prob": 0.8729,
      "support": 5,
      "signals": 5,
@@ -26253,9 +26013,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
      "live": {
-      "state": "pre",
-      "detail": "Scheduled",
-      "score": null
+      "state": "post",
+      "detail": "FT",
+      "score": "0-0"
      }
     },
     {
@@ -26385,8 +26145,8 @@
      "sharp_prob": 0.8342,
      "prob": 0.827,
      "books": 21,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "0-1",
      "model_prob": 0.7967,
      "support": 2,
      "signals": 3,
@@ -26470,9 +26230,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
      "live": {
-      "state": "pre",
-      "detail": "Scheduled",
-      "score": null
+      "state": "post",
+      "detail": "FT",
+      "score": "0-1"
      }
     },
     {
@@ -26492,8 +26252,8 @@
      "sharp_prob": 0.8338,
      "prob": 0.8205,
      "books": 24,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "0-1",
      "movement": -0.0003,
      "model_prob": 0.7578,
      "support": 2,
@@ -26578,9 +26338,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
      "live": {
-      "state": "pre",
-      "detail": "Scheduled",
-      "score": null
+      "state": "post",
+      "detail": "FT",
+      "score": "0-1"
      }
     },
     {
@@ -26600,8 +26360,8 @@
      "sharp_prob": 0.8191,
      "prob": 0.8149,
      "books": 23,
-     "result": "pending",
-     "score": null,
+     "result": "miss",
+     "score": "4-4",
      "movement": -0.0003,
      "model_prob": 0.7934,
      "support": 3,
@@ -26685,8 +26445,8 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
      "live": {
-      "state": "in",
-      "detail": "90'+4'",
+      "state": "post",
+      "detail": "FT",
       "score": "4-4"
      }
     }
@@ -26929,8 +26689,8 @@
        "sharp_prob": 0.9431,
        "prob": 0.9325,
        "books": 20,
-       "result": "pending",
-       "score": null,
+       "result": "hit",
+       "score": "4-1",
        "movement": -0.0032,
        "model_prob": 0.9098,
        "support": 6,
@@ -27018,15 +26778,15 @@
        "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
        "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
        "live": {
-        "state": "pre",
-        "detail": "Scheduled",
-        "score": null
+        "state": "post",
+        "detail": "FT",
+        "score": "4-1"
        }
       }
      ],
      "prob": 0.7254,
      "fair_odds": 1.38,
-     "result": "pending"
+     "result": "won"
     },
     {
      "kind": "medium",
@@ -27266,8 +27026,8 @@
        "sharp_prob": 0.8191,
        "prob": 0.8149,
        "books": 23,
-       "result": "pending",
-       "score": null,
+       "result": "miss",
+       "score": "4-4",
        "movement": -0.0003,
        "model_prob": 0.7934,
        "support": 3,
@@ -27350,8 +27110,8 @@
        "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
        "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
        "live": {
-        "state": "in",
-        "detail": "90'+4'",
+        "state": "post",
+        "detail": "FT",
         "score": "4-4"
        }
       },
@@ -27372,8 +27132,8 @@
        "sharp_prob": 0.863,
        "prob": 0.8628,
        "books": 21,
-       "result": "pending",
-       "score": null,
+       "result": "hit",
+       "score": "0-0",
        "model_prob": 0.8729,
        "support": 5,
        "signals": 5,
@@ -27457,9 +27217,9 @@
        "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
        "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
        "live": {
-        "state": "pre",
-        "detail": "Scheduled",
-        "score": null
+        "state": "post",
+        "detail": "FT",
+        "score": "0-0"
        }
       }
      ],
@@ -27797,8 +27557,8 @@
        "sharp_prob": null,
        "prob": 0.653,
        "books": 2,
-       "result": "pending",
-       "score": null,
+       "result": "miss",
+       "score": "0-1",
        "model_prob": 0.7163,
        "support": 2,
        "signals": 2,
@@ -27883,9 +27643,9 @@
        "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
        "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
        "live": {
-        "state": "pre",
-        "detail": "Scheduled",
-        "score": null
+        "state": "post",
+        "detail": "FT",
+        "score": "0-1"
        }
       },
       {
@@ -27905,8 +27665,8 @@
        "sharp_prob": 0.7328,
        "prob": 0.7281,
        "books": 21,
-       "result": "pending",
-       "score": null,
+       "result": "miss",
+       "score": "0-2",
        "model_prob": 0.7076,
        "support": 3,
        "signals": 5,
@@ -27991,9 +27751,9 @@
        "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
        "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
        "live": {
-        "state": "pre",
-        "detail": "Scheduled",
-        "score": null
+        "state": "post",
+        "detail": "FT",
+        "score": "0-2"
        }
       }
      ],
