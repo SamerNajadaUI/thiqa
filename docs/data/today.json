@@ -1,7 +1,7 @@
 {
  "date": "2026-12-09",
  "generated_at": "2026-12-09T06:04:17Z",
- "updated_at": "2026-12-09T06:04:17Z",
+ "updated_at": "2026-12-09T21:36:49Z",
  "demo": false,
  "coupons": [
   {
@@ -129,9 +129,9 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
    "live": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "score": null
+    "state": "in",
+    "detail": "78'",
+    "score": "1-0"
    }
   },
   {
@@ -151,8 +151,8 @@
    "sharp_prob": 0.8158,
    "prob": 0.7945,
    "books": 23,
-   "result": "pending",
-   "score": null,
+   "result": "hit",
+   "score": "0-3",
    "movement": 0.0014,
    "model_prob": 0.7747,
    "support": 2,
@@ -239,9 +239,9 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
    "live": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "score": null
+    "state": "post",
+    "detail": "FT",
+    "score": "0-3"
    }
   },
   {
@@ -349,9 +349,9 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
    "live": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "score": null
+    "state": "in",
+    "detail": "76'",
+    "score": "0-1"
    }
   },
   {
@@ -459,9 +459,9 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
    "live": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "score": null
+    "state": "in",
+    "detail": "78'",
+    "score": "4-0"
    }
   },
   {
@@ -569,9 +569,9 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
    "live": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "score": null
+    "state": "in",
+    "detail": "80'",
+    "score": "0-1"
    }
   },
   {
@@ -679,9 +679,9 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
    "live": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "score": null
+    "state": "in",
+    "detail": "79'",
+    "score": "1-2"
    }
   },
   {
@@ -701,8 +701,8 @@
    "sharp_prob": 0.7483,
    "prob": 0.7404,
    "books": 23,
-   "result": "pending",
-   "score": null,
+   "result": "miss",
+   "score": "0-0",
    "movement": -0.0009,
    "model_prob": 0.8031,
    "support": 3,
@@ -789,9 +789,9 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
    "live": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "score": null
+    "state": "post",
+    "detail": "FT",
+    "score": "0-0"
    }
   },
   {
@@ -900,9 +900,9 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
    "live": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "score": null
+    "state": "in",
+    "detail": "76'",
+    "score": "2-4"
    }
   },
   {
@@ -1010,9 +1010,9 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
    "live": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "score": null
+    "state": "in",
+    "detail": "75'",
+    "score": "1-1"
    }
   }
  ],
