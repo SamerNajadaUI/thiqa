@@ -103,7 +103,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+    "espn": {
+     "s": "soccer",
+     "l": "esp.1",
+     "id": "401882773",
+     "sw": false
+    },
+    "live": {
+     "state": "in",
+     "detail": "59'",
+     "score": "0-0"
+    }
    },
    {
     "id": "719efb642d4e7a8c77f8eb9bd37e0039|double_chance|No Draw|None|None",
