@@ -678,8 +678,8 @@
     "sharp_prob": 0.7311,
     "prob": 0.7216,
     "books": 25,
-    "result": "pending",
-    "score": null,
+    "result": "hit",
+    "score": "2-1",
     "model_prob": 0.7623,
     "support": 3,
     "signals": 3,
@@ -755,7 +755,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+    "espn": {
+     "s": "soccer",
+     "l": "ita.1",
+     "id": "401875007",
+     "sw": false
+    },
+    "live": {
+     "state": "post",
+     "detail": "FT",
+     "score": "2-1"
+    }
    },
    {
     "id": "4ca33aecfb8b326b3972b8d72f3ee179|double_chance|Brighton and Hove Albion|None|None",
@@ -774,8 +785,8 @@
     "sharp_prob": 0.8055,
     "prob": 0.8074,
     "books": 25,
-    "result": "pending",
-    "score": null,
+    "result": "hit",
+    "score": "2-1",
     "model_prob": 0.9204,
     "support": 5,
     "signals": 5,
@@ -854,7 +865,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+    "espn": {
+     "s": "soccer",
+     "l": "eng.1",
+     "id": "401878745",
+     "sw": false
+    },
+    "live": {
+     "state": "post",
+     "detail": "FT",
+     "score": "2-1"
+    }
    },
    {
     "id": "2c8e89da011b4cea07b855999e1af51d|double_chance|No Draw|None|None",
@@ -873,8 +895,8 @@
     "sharp_prob": 0.7636,
     "prob": 0.7478,
     "books": 25,
-    "result": "pending",
-    "score": null,
+    "result": "hit",
+    "score": "4-1",
     "model_prob": 0.7613,
     "support": 2,
     "signals": 3,
@@ -950,7 +972,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+    "espn": {
+     "s": "soccer",
+     "l": "eng.1",
+     "id": "401878746",
+     "sw": false
+    },
+    "live": {
+     "state": "post",
+     "detail": "FT",
+     "score": "4-1"
+    }
    },
    {
     "id": "fa2083aa036ed501e5e8290041f38046|double_chance|Athletic Bilbao|None|None",
@@ -969,8 +1002,8 @@
     "sharp_prob": 0.7211,
     "prob": 0.7084,
     "books": 21,
-    "result": "pending",
-    "score": null,
+    "result": "hit",
+    "score": "1-1",
     "model_prob": 0.7636,
     "support": 5,
     "signals": 5,
@@ -1048,7 +1081,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+    "espn": {
+     "s": "soccer",
+     "l": "esp.1",
+     "id": "401882774",
+     "sw": false
+    },
+    "live": {
+     "state": "post",
+     "detail": "FT",
+     "score": "1-1"
+    }
    },
    {
     "id": "df7807df6be2c01cc46b590122c1cd7c|double_chance|No Draw|None|None",
@@ -1144,7 +1188,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+    "espn": {
+     "s": "soccer",
+     "l": "eng.1",
+     "id": "401879208",
+     "sw": false
+    },
+    "live": {
+     "state": "in",
+     "detail": "HT",
+     "score": "0-2"
+    }
    },
    {
     "id": "f6f4ca507cfce97686f1805091e6e4d2|double_chance|No Draw|None|None",
@@ -1240,7 +1295,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+    "espn": {
+     "s": "soccer",
+     "l": "ita.1",
+     "id": "401874761",
+     "sw": false
+    },
+    "live": {
+     "state": "in",
+     "detail": "28'",
+     "score": "0-0"
+    }
    },
    {
     "id": "547d4be26857a5298eebdcb3e90b2ffa|double_chance|No Draw|None|None",
