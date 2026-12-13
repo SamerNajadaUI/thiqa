@@ -350,8 +350,8 @@
     "sharp_prob": 0.7158,
     "prob": 0.7074,
     "books": 25,
-    "result": "pending",
-    "score": null,
+    "result": "hit",
+    "score": "0-1",
     "movement": -0.0004,
     "model_prob": 0.7474,
     "support": 3,
@@ -436,8 +436,8 @@
      "sw": false
     },
     "live": {
-     "state": "in",
-     "detail": "HT",
+     "state": "post",
+     "detail": "FT",
      "score": "0-1"
     }
    },
@@ -458,8 +458,8 @@
     "sharp_prob": null,
     "prob": 0.7865,
     "books": 2,
-    "result": "pending",
-    "score": null,
+    "result": "hit",
+    "score": "0-6",
     "movement": -0.006,
     "model_prob": 0.9154,
     "support": 2,
@@ -545,9 +545,9 @@
      "sw": false
     },
     "live": {
-     "state": "in",
-     "detail": "27'",
-     "score": "0-1"
+     "state": "post",
+     "detail": "FT",
+     "score": "0-6"
     }
    },
    {
@@ -567,8 +567,8 @@
     "sharp_prob": 0.8049,
     "prob": 0.7829,
     "books": 25,
-    "result": "pending",
-    "score": null,
+    "result": "hit",
+    "score": "3-3",
     "movement": -0.0055,
     "model_prob": 0.7761,
     "support": 5,
@@ -656,9 +656,9 @@
      "sw": false
     },
     "live": {
-     "state": "in",
-     "detail": "28'",
-     "score": "0-1"
+     "state": "post",
+     "detail": "FT",
+     "score": "3-3"
     }
    },
    {
