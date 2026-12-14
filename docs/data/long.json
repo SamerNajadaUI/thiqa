@@ -1724,7 +1724,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+    "espn": {
+     "s": "soccer",
+     "l": "ita.1",
+     "id": "401875032",
+     "sw": false
+    },
+    "live": {
+     "state": "in",
+     "detail": "70'",
+     "score": "2-0"
+    }
    },
    {
     "id": "69e8360e54f526b39c6a48eb5082592d|double_chance|No Draw|None|None",

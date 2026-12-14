@@ -34357,9 +34357,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
      "live": {
-      "state": "pre",
-      "detail": "Scheduled",
-      "score": null
+      "state": "in",
+      "detail": "70'",
+      "score": "2-0"
      }
     },
     {
@@ -35009,9 +35009,9 @@
        "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
        "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
        "live": {
-        "state": "pre",
-        "detail": "Scheduled",
-        "score": null
+        "state": "in",
+        "detail": "70'",
+        "score": "2-0"
        }
       },
       {
