@@ -1,7 +1,7 @@
 {
  "date": "2026-12-17",
  "generated_at": "2026-12-17T09:39:02Z",
- "updated_at": "2026-12-17T16:53:32Z",
+ "updated_at": "2026-12-17T21:28:03Z",
  "demo": false,
  "coupons": [
   {
@@ -442,8 +442,8 @@
    "sharp_prob": 0.9527,
    "prob": 0.9361,
    "books": 12,
-   "result": "pending",
-   "score": null,
+   "result": "hit",
+   "score": "1-0",
    "movement": 0.0051,
    "model_prob": null,
    "support": 1,
@@ -525,9 +525,9 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21833.png",
    "live": {
-    "state": "in",
-    "detail": "HT",
-    "score": "0-0"
+    "state": "post",
+    "detail": "FT",
+    "score": "1-0"
    }
   },
   {
