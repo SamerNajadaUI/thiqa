@@ -33579,9 +33579,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
      "live": {
-      "state": "pre",
-      "detail": "12/17 - 7:00 PM EST",
-      "score": null
+      "state": "in",
+      "detail": "3:02 - 2nd",
+      "score": "45-48"
      }
     },
     {
@@ -34090,9 +34090,9 @@
        "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
        "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
        "live": {
-        "state": "pre",
-        "detail": "12/17 - 7:00 PM EST",
-        "score": null
+        "state": "in",
+        "detail": "3:02 - 2nd",
+        "score": "45-48"
        }
       }
      ],
