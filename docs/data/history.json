@@ -33813,8 +33813,8 @@
      "sharp_prob": 0.8412,
      "prob": 0.8039,
      "books": 24,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "144-129",
      "model_prob": null,
      "support": 1,
      "signals": 1,
@@ -33897,9 +33897,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
      "live": {
-      "state": "in",
-      "detail": "8:24 - 4th",
-      "score": "129-99"
+      "state": "post",
+      "detail": "Final",
+      "score": "144-129"
      }
     },
     {
@@ -33919,8 +33919,8 @@
      "sharp_prob": 0.8333,
      "prob": 0.7973,
      "books": 24,
-     "result": "pending",
-     "score": null,
+     "result": "miss",
+     "score": "107-111",
      "model_prob": null,
      "support": 1,
      "signals": 1,
@@ -34003,9 +34003,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
      "live": {
-      "state": "in",
-      "detail": "8:20 - 3rd",
-      "score": "54-54"
+      "state": "post",
+      "detail": "Final",
+      "score": "107-111"
      }
     },
     {
@@ -34025,8 +34025,8 @@
      "sharp_prob": 0.8247,
      "prob": 0.7883,
      "books": 21,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "113-73",
      "movement": 0.0883,
      "model_prob": null,
      "support": 2,
@@ -34120,8 +34120,8 @@
      "sharp_prob": 0.8235,
      "prob": 0.7841,
      "books": 21,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "80-71",
      "movement": -0.0089,
      "model_prob": null,
      "support": 1,
@@ -34321,8 +34321,8 @@
      "sharp_prob": 0.7829,
      "prob": 0.7558,
      "books": 24,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "117-106",
      "model_prob": null,
      "support": 1,
      "signals": 1,
@@ -34405,9 +34405,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
      "live": {
-      "state": "in",
-      "detail": "7:19 - 3rd",
-      "score": "74-60"
+      "state": "post",
+      "detail": "Final",
+      "score": "117-106"
      }
     },
     {
@@ -34427,8 +34427,8 @@
      "sharp_prob": 0.7341,
      "prob": 0.7075,
      "books": 24,
-     "result": "pending",
-     "score": null,
+     "result": "miss",
+     "score": "112-123",
      "model_prob": null,
      "support": 1,
      "signals": 1,
@@ -34511,9 +34511,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
      "live": {
-      "state": "in",
-      "detail": "7:19 - 3rd",
-      "score": "66-74"
+      "state": "post",
+      "detail": "Final",
+      "score": "112-123"
      }
     },
     {
@@ -34639,8 +34639,8 @@
      "sharp_prob": 0.6813,
      "prob": 0.6564,
      "books": 24,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "113-119",
      "model_prob": null,
      "support": 1,
      "signals": 1,
@@ -34723,9 +34723,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
      "live": {
-      "state": "in",
-      "detail": "5:18 - 3rd",
-      "score": "65-79"
+      "state": "post",
+      "detail": "Final",
+      "score": "113-119"
      }
     }
    ],
@@ -34750,8 +34750,8 @@
        "sharp_prob": 0.8247,
        "prob": 0.7883,
        "books": 21,
-       "result": "pending",
-       "score": null,
+       "result": "hit",
+       "score": "113-73",
        "movement": 0.0883,
        "model_prob": null,
        "support": 2,
@@ -34936,7 +34936,7 @@
      ],
      "prob": 0.6642,
      "fair_odds": 1.51,
-     "result": "pending"
+     "result": "won"
     },
     {
      "kind": "medium",
@@ -35064,8 +35064,8 @@
        "sharp_prob": 0.8235,
        "prob": 0.7841,
        "books": 21,
-       "result": "pending",
-       "score": null,
+       "result": "hit",
+       "score": "80-71",
        "movement": -0.0089,
        "model_prob": null,
        "support": 1,
@@ -35157,8 +35157,8 @@
        "sharp_prob": 0.8412,
        "prob": 0.8039,
        "books": 24,
-       "result": "pending",
-       "score": null,
+       "result": "hit",
+       "score": "144-129",
        "model_prob": null,
        "support": 1,
        "signals": 1,
@@ -35240,9 +35240,9 @@
        "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
        "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
        "live": {
-        "state": "in",
-        "detail": "8:24 - 4th",
-        "score": "129-99"
+        "state": "post",
+        "detail": "Final",
+        "score": "144-129"
        }
       },
       {
@@ -35262,8 +35262,8 @@
        "sharp_prob": 0.8333,
        "prob": 0.7973,
        "books": 24,
-       "result": "pending",
-       "score": null,
+       "result": "miss",
+       "score": "107-111",
        "model_prob": null,
        "support": 1,
        "signals": 1,
@@ -35345,15 +35345,15 @@
        "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
        "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
        "live": {
-        "state": "in",
-        "detail": "8:20 - 3rd",
-        "score": "54-54"
+        "state": "post",
+        "detail": "Final",
+        "score": "107-111"
        }
       }
      ],
      "prob": 0.3835,
      "fair_odds": 2.61,
-     "result": "pending"
+     "result": "lost"
     },
     {
      "kind": "risky",
@@ -35361,6 +35361,2316 @@
      "prob": null,
      "fair_odds": null,
      "result": "none"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "top": [
+    {
+     "id": "c12d606772a0fb6a8391f1fb99b89f91|double_chance|Barcelona|None|None",
+     "event_id": "c12d606772a0fb6a8391f1fb99b89f91",
+     "sport_key": "soccer_spain_la_liga",
+     "group": "soccer",
+     "league": "La Liga - Spain",
+     "home": "Barcelona",
+     "away": "Real Sociedad",
+     "commence_time": "2026-12-19T20:00:00Z",
+     "market": "double_chance",
+     "name": "Barcelona",
+     "point": null,
+     "description": null,
+     "market_prob": 0.934,
+     "sharp_prob": 0.9416,
+     "prob": 0.9356,
+     "books": 21,
+     "result": "pending",
+     "score": null,
+     "movement": -0.0105,
+     "model_prob": 0.922,
+     "support": 5,
+     "signals": 8,
+     "reasons": [
+      "21 شركة أودز بتعطيه بالمتوسط 93% بعد ما شلنا هامشها",
+      "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 94%",
+      "نموذجنا الإحصائي بيعطيه 92% (متوقع 4.4 أهداف لـ⁨Barcelona⁩ و1.6 لـ⁨Real Sociedad⁩)",
+      "فورمة ⁨Barcelona⁩ بآخر 5: 5 فوز و0 تعادل و0.6 خسارة، مقابل 1 فوز لـ⁨Real Sociedad⁩",
+      "⁨Barcelona⁩ على أرضه هالموسم: فاز 8 من 9 وخسر 1 بس",
+      "⁨Barcelona⁩ بالمركز 1 (48 نقطة)، و⁨Real Sociedad⁩ بالمركز 6 (25 نقطة)"
+     ],
+     "warnings": [
+      "احتماله نزل 1.1 نقطة خلال آخر 24 ساعة، والسوق بيتحرك ضده",
+      "⁨Real Sociedad⁩ نتائجه الأخيرة (0.6 نقطة بالمباراة) أقل من مستواه الحقيقي (1.5)، وممكن يرجع لمستواه بهالمباراة",
+      "⁨Real Sociedad⁩ قوي برّا أرضه: فاز 3 من 8"
+     ],
+     "eligible": true,
+     "prob_raw": 0.9356,
+     "panel": {
+      "p": [
+       {
+        "k": "fan",
+        "v": 1,
+        "c": 0.99,
+        "t": "⁨Barcelona⁩ ما في منه! فورمة ⁨Barcelona⁩ بآخر 5: 5 فوز و0 تعادل و0.6 خسارة، مقابل 1 فوز لـ⁨Real Sociedad⁩. يا عمي ⁨Barcelona⁩ ما بيخسر مضمونة، أنا بعطيها 99%."
+       },
+       {
+        "k": "pessimist",
+        "v": 0,
+        "c": 0.064,
+        "t": "دايماً في مشكلة: احتماله نزل 1.1 نقطة خلال آخر 24 ساعة، والسوق بيتحرك ضده. وفوق هيك، احتمال إنها تخيب 6%، يعني تقريباً مرة من كل 16."
+       },
+       {
+        "k": "dreamer",
+        "v": -1,
+        "c": 0.064,
+        "t": "شو بدي بـ«⁨Barcelona⁩ ما بيخسر» وأودزها 1.07؟ أنا رايح على «فوز ⁨Real Sociedad⁩» بأودز 15.53. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+       },
+       {
+        "k": "careful",
+        "v": 0,
+        "c": 0.936,
+        "t": "احتمالها 94%، مش سيئة بس مش مريحة. وكمان في إشارة ضدها. بحطها بس بقسيمة صغيرة."
+       },
+       {
+        "k": "logic",
+        "v": 1,
+        "c": 0.936,
+        "t": "بالأرقام: 5 من 8 إشارات معه. نموذج الأهداف بيعطيه 92% والسوق 93%. فورمة ⁨Barcelona⁩ بآخر 5: 5 فوز و0 تعادل و0.6 خسارة، مقابل 1 فوز لـ⁨Real Sociedad⁩. والخصم نتائجه الأخيرة أقل من مستواه، وممكن يرجع."
+       }
+      ],
+      "j": [
+       {
+        "k": "evidence",
+        "v": 1,
+        "best": "logic",
+        "t": "الأرقام بتدعم التوقع، وأقوى كلام كان كلام المنطقي لأنه مبني على إحصائيات مش على عواطف."
+       },
+       {
+        "k": "risk",
+        "v": -1,
+        "best": "careful",
+        "t": "المخاطرة عالية: احتمال الخيبة 6% وفي 3 تحذيرات."
+       },
+       {
+        "k": "market",
+        "v": 0,
+        "best": "logic",
+        "t": "الفلوس مقسومة: 1 من 2 مع التوقع."
+       }
+      ],
+      "q": {
+       "v": 0,
+       "best": "logic",
+       "t": "الصافي: بحذر. ⁨Barcelona⁩ ما بيخسر باحتمال 94%، بس مش للقسيمة الآمنة. المخاطرة عالية: احتمال الخيبة 6% وفي 3 تحذيرات.",
+       "score": 0.148
+      }
+     },
+     "rank": 1,
+     "espn": {
+      "s": "soccer",
+      "l": "esp.1",
+      "id": "401882762",
+      "sw": false
+     },
+     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+     "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+     "live": {
+      "state": "pre",
+      "detail": "Scheduled",
+      "score": null
+     }
+    },
+    {
+     "id": "f5e520d67f4c776f3b24ba967e835d4c|double_chance|Bournemouth|None|None",
+     "event_id": "f5e520d67f4c776f3b24ba967e835d4c",
+     "sport_key": "soccer_epl",
+     "group": "soccer",
+     "league": "EPL",
+     "home": "Bournemouth",
+     "away": "Coventry City",
+     "commence_time": "2026-12-19T15:00:00Z",
+     "market": "double_chance",
+     "name": "Bournemouth",
+     "point": null,
+     "description": null,
+     "market_prob": 0.8724,
+     "sharp_prob": 0.8816,
+     "prob": 0.8766,
+     "books": 25,
+     "result": "pending",
+     "score": null,
+     "movement": -0.0068,
+     "model_prob": 0.8741,
+     "support": 5,
+     "signals": 5,
+     "reasons": [
+      "25 شركة أودز بتعطيه بالمتوسط 87% بعد ما شلنا هامشها",
+      "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 88%",
+      "نموذجنا الإحصائي بيعطيه 87% (متوقع 1.7 أهداف لـ⁨Bournemouth⁩ و0.6 لـ⁨Coventry City⁩)",
+      "⁨Bournemouth⁩ على أرضه هالموسم: فاز 3 من 8 وخسر 2 بس",
+      "⁨Coventry City⁩ برّا أرضه: فاز 1 من 7 بس",
+      "⁨Bournemouth⁩ بالمركز 11 (22 نقطة)، و⁨Coventry City⁩ بالمركز 15 (15 نقطة)"
+     ],
+     "warnings": [],
+     "eligible": true,
+     "prob_raw": 0.8766,
+     "panel": {
+      "p": [
+       {
+        "k": "fan",
+        "v": 1,
+        "c": 0.99,
+        "t": "⁨Bournemouth⁩ ما في منه! ⁨Bournemouth⁩ على أرضه هالموسم: فاز 3 من 8 وخسر 2 بس. يا عمي ⁨Bournemouth⁩ ما بيخسر مضمونة، أنا بعطيها 99%."
+       },
+       {
+        "k": "pessimist",
+        "v": 0,
+        "c": 0.123,
+        "t": "ماشي، كل شي شكله تمام. بس احتمال إنها تخيب 12%، يعني مرة من كل 8، وأنا دايماً بطلع بهديك المرة."
+       },
+       {
+        "k": "dreamer",
+        "v": -1,
+        "c": 0.123,
+        "t": "شو بدي بـ«⁨Bournemouth⁩ ما بيخسر» وأودزها 1.14؟ أنا رايح على «فوز ⁨Coventry City⁩» بأودز 8.10. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+       },
+       {
+        "k": "careful",
+        "v": 1,
+        "c": 0.877,
+        "t": "88% وكل الإشارات متفقة. هاي من النوع اللي بنام عليه وأنا مرتاح."
+       },
+       {
+        "k": "logic",
+        "v": 1,
+        "c": 0.877,
+        "t": "بالأرقام: 5 من 5 إشارات معه. نموذج الأهداف بيعطيه 87% والسوق 87%. ⁨Bournemouth⁩ على أرضه هالموسم: فاز 3 من 8 وخسر 2 بس."
+       }
+      ],
+      "j": [
+       {
+        "k": "evidence",
+        "v": 1,
+        "best": "logic",
+        "t": "الأرقام بتدعم التوقع، وأقوى كلام كان كلام المنطقي لأنه مبني على إحصائيات مش على عواطف."
+       },
+       {
+        "k": "risk",
+        "v": 1,
+        "best": "careful",
+        "t": "المخاطرة قليلة: احتمال الخيبة 12% بس، وما في تحذيرات."
+       },
+       {
+        "k": "market",
+        "v": 1,
+        "best": "logic",
+        "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+       }
+      ],
+      "q": {
+       "v": 1,
+       "best": "logic",
+       "t": "الصافي: مع. ⁨Bournemouth⁩ ما بيخسر باحتمال 88%. أقنعني كلام المنطقي، والحكام متفقين إنه التوقع مسنود.",
+       "score": 1.099
+      }
+     },
+     "rank": 2,
+     "espn": {
+      "s": "soccer",
+      "l": "eng.1",
+      "id": "401878740",
+      "sw": false
+     },
+     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+     "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+     "live": {
+      "state": "pre",
+      "detail": "Scheduled",
+      "score": null
+     }
+    },
+    {
+     "id": "4e063d889e9d5d8bc623315204500961|double_chance|Sevilla|None|None",
+     "event_id": "4e063d889e9d5d8bc623315204500961",
+     "sport_key": "soccer_spain_la_liga",
+     "group": "soccer",
+     "league": "La Liga - Spain",
+     "home": "Sevilla",
+     "away": "Real Racing Club de Santander",
+     "commence_time": "2026-12-19T13:00:00Z",
+     "market": "double_chance",
+     "name": "Sevilla",
+     "point": null,
+     "description": null,
+     "market_prob": 0.8471,
+     "sharp_prob": 0.8654,
+     "prob": 0.8545,
+     "books": 21,
+     "result": "pending",
+     "score": null,
+     "movement": 0.0233,
+     "model_prob": 0.8445,
+     "support": 6,
+     "signals": 6,
+     "reasons": [
+      "21 شركة أودز بتعطيه بالمتوسط 85% بعد ما شلنا هامشها",
+      "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 87%",
+      "احتماله ارتفع 2.3 نقطة خلال آخر 24 ساعة، يعني في فلوس كبيرة دخلت عليه",
+      "نموذجنا الإحصائي بيعطيه 84% (متوقع 2.4 أهداف لـ⁨Sevilla⁩ و1.1 لـ⁨Real Racing Club de Santander⁩)",
+      "⁨Sevilla⁩ على أرضه هالموسم: فاز 4 من 8 وخسر 2 بس",
+      "⁨Real Racing Club de Santander⁩ برّا أرضه: فاز 2 من 8 بس",
+      "⁨Sevilla⁩ بالمركز 5 (26 نقطة)، و⁨Real Racing Club de Santander⁩ بالمركز 10 (21 نقطة)"
+     ],
+     "warnings": [],
+     "eligible": true,
+     "prob_raw": 0.8545,
+     "panel": {
+      "p": [
+       {
+        "k": "fan",
+        "v": 1,
+        "c": 0.975,
+        "t": "⁨Sevilla⁩ ما في منه! ⁨Sevilla⁩ على أرضه هالموسم: فاز 4 من 8 وخسر 2 بس. يا عمي ⁨Sevilla⁩ ما بيخسر مضمونة، أنا بعطيها 97%."
+       },
+       {
+        "k": "pessimist",
+        "v": 0,
+        "c": 0.145,
+        "t": "ماشي، كل شي شكله تمام. بس احتمال إنها تخيب 15%، يعني مرة من كل 7، وأنا دايماً بطلع بهديك المرة."
+       },
+       {
+        "k": "dreamer",
+        "v": -1,
+        "c": 0.145,
+        "t": "شو بدي بـ«⁨Sevilla⁩ ما بيخسر» وأودزها 1.17؟ أنا رايح على «فوز ⁨Real Racing Club de Santander⁩» بأودز 6.87. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+       },
+       {
+        "k": "careful",
+        "v": 1,
+        "c": 0.855,
+        "t": "85% وكل الإشارات متفقة. هاي من النوع اللي بنام عليه وأنا مرتاح."
+       },
+       {
+        "k": "logic",
+        "v": 1,
+        "c": 0.855,
+        "t": "بالأرقام: 6 من 6 إشارات معه. نموذج الأهداف بيعطيه 84% والسوق 85%. ⁨Sevilla⁩ على أرضه هالموسم: فاز 4 من 8 وخسر 2 بس."
+       }
+      ],
+      "j": [
+       {
+        "k": "evidence",
+        "v": 1,
+        "best": "logic",
+        "t": "الأرقام بتدعم التوقع، وأقوى كلام كان كلام المنطقي لأنه مبني على إحصائيات مش على عواطف."
+       },
+       {
+        "k": "risk",
+        "v": 1,
+        "best": "careful",
+        "t": "المخاطرة قليلة: احتمال الخيبة 15% بس، وما في تحذيرات."
+       },
+       {
+        "k": "market",
+        "v": 1,
+        "best": "logic",
+        "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق وحركة الأودز مع التوقع."
+       }
+      ],
+      "q": {
+       "v": 1,
+       "best": "logic",
+       "t": "الصافي: مع. ⁨Sevilla⁩ ما بيخسر باحتمال 85%. أقنعني كلام المنطقي، والحكام متفقين إنه التوقع مسنود.",
+       "score": 1.099
+      }
+     },
+     "rank": 3,
+     "espn": {
+      "s": "soccer",
+      "l": "esp.1",
+      "id": "401882758",
+      "sw": false
+     },
+     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+     "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+     "live": {
+      "state": "pre",
+      "detail": "Scheduled",
+      "score": null
+     }
+    },
+    {
+     "id": "66284619d2539becc21eabc92bcfdc67|double_chance|Leeds United|None|None",
+     "event_id": "66284619d2539becc21eabc92bcfdc67",
+     "sport_key": "soccer_epl",
+     "group": "soccer",
+     "league": "EPL",
+     "home": "Leeds United",
+     "away": "Fulham",
+     "commence_time": "2026-12-19T15:00:00Z",
+     "market": "double_chance",
+     "name": "Leeds United",
+     "point": null,
+     "description": null,
+     "market_prob": 0.7819,
+     "sharp_prob": 0.7883,
+     "prob": 0.7915,
+     "books": 25,
+     "result": "pending",
+     "score": null,
+     "movement": -0.0031,
+     "model_prob": 0.8253,
+     "support": 6,
+     "signals": 6,
+     "reasons": [
+      "25 شركة أودز بتعطيه بالمتوسط 78% بعد ما شلنا هامشها",
+      "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 79%",
+      "نموذجنا الإحصائي بيعطيه 83% (متوقع 1.3 أهداف لـ⁨Leeds United⁩ و0.7 لـ⁨Fulham⁩)",
+      "فورمة ⁨Leeds United⁩ بآخر 5: 3 فوز و1 تعادل و0.6 خسارة، مقابل 0 فوز لـ⁨Fulham⁩",
+      "⁨Leeds United⁩ على أرضه هالموسم: فاز 4 من 7 وخسر 0 بس",
+      "⁨Fulham⁩ برّا أرضه: فاز 1 من 8 بس",
+      "⁨Leeds United⁩ بالمركز 7 (24 نقطة)، و⁨Fulham⁩ بالمركز 16 (13 نقطة)"
+     ],
+     "warnings": [],
+     "eligible": true,
+     "prob_raw": 0.7915,
+     "panel": {
+      "p": [
+       {
+        "k": "fan",
+        "v": 1,
+        "c": 0.911,
+        "t": "⁨Leeds United⁩ ما في منه! فورمة ⁨Leeds United⁩ بآخر 5: 3 فوز و1 تعادل و0.6 خسارة، مقابل 0 فوز لـ⁨Fulham⁩. يا عمي ⁨Leeds United⁩ ما بيخسر مضمونة، أنا بعطيها 91%."
+       },
+       {
+        "k": "pessimist",
+        "v": 0,
+        "c": 0.209,
+        "t": "ماشي، كل شي شكله تمام. بس احتمال إنها تخيب 21%، يعني مرة من كل 5، وأنا دايماً بطلع بهديك المرة."
+       },
+       {
+        "k": "dreamer",
+        "v": -1,
+        "c": 0.209,
+        "t": "شو بدي بـ«⁨Leeds United⁩ ما بيخسر» وأودزها 1.26؟ أنا رايح على «فوز ⁨Fulham⁩» بأودز 4.80. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+       },
+       {
+        "k": "careful",
+        "v": 1,
+        "c": 0.791,
+        "t": "79% وكل الإشارات متفقة. هاي من النوع اللي بنام عليه وأنا مرتاح."
+       },
+       {
+        "k": "logic",
+        "v": 1,
+        "c": 0.791,
+        "t": "بالأرقام: 6 من 6 إشارات معه. نموذج الأهداف بيعطيه 83% والسوق 78%. فورمة ⁨Leeds United⁩ بآخر 5: 3 فوز و1 تعادل و0.6 خسارة، مقابل 0 فوز لـ⁨Fulham⁩."
+       }
+      ],
+      "j": [
+       {
+        "k": "evidence",
+        "v": 1,
+        "best": "logic",
+        "t": "الأرقام بتدعم التوقع، وأقوى كلام كان كلام المنطقي لأنه مبني على إحصائيات مش على عواطف."
+       },
+       {
+        "k": "risk",
+        "v": 0,
+        "best": "careful",
+        "t": "المخاطرة متوسطة: احتمال الخيبة 21%. المتحفظ والمتشائم معهم حق يحذّروا."
+       },
+       {
+        "k": "market",
+        "v": 1,
+        "best": "logic",
+        "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+       }
+      ],
+      "q": {
+       "v": 1,
+       "best": "logic",
+       "t": "الصافي: مع. ⁨Leeds United⁩ ما بيخسر باحتمال 79%. أقنعني كلام المنطقي، والحكام متفقين إنه التوقع مسنود.",
+       "score": 0.799
+      }
+     },
+     "rank": 4,
+     "espn": {
+      "s": "soccer",
+      "l": "eng.1",
+      "id": "401879201",
+      "sw": false
+     },
+     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+     "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+     "live": {
+      "state": "pre",
+      "detail": "Scheduled",
+      "score": null
+     }
+    },
+    {
+     "id": "609b2e14389497dc5d19d823b8afba64|double_chance|AS Roma|None|None",
+     "event_id": "609b2e14389497dc5d19d823b8afba64",
+     "sport_key": "soccer_italy_serie_a",
+     "group": "soccer",
+     "league": "Serie A - Italy",
+     "home": "AS Roma",
+     "away": "Juventus",
+     "commence_time": "2026-12-19T19:45:00Z",
+     "market": "double_chance",
+     "name": "AS Roma",
+     "point": null,
+     "description": null,
+     "market_prob": 0.7427,
+     "sharp_prob": 0.7443,
+     "prob": 0.7721,
+     "books": 25,
+     "result": "pending",
+     "score": null,
+     "movement": -0.0167,
+     "model_prob": 0.8912,
+     "support": 5,
+     "signals": 6,
+     "reasons": [
+      "25 شركة أودز بتعطيه بالمتوسط 74% بعد ما شلنا هامشها",
+      "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 74%",
+      "نموذجنا الإحصائي بيعطيه 89% (متوقع 2.5 أهداف لـ⁨AS Roma⁩ و0.9 لـ⁨Juventus⁩)",
+      "⁨AS Roma⁩ على أرضه هالموسم: فاز 6 من 7 وخسر 0 بس",
+      "⁨Juventus⁩ برّا أرضه: فاز 2 من 7 بس",
+      "⁨AS Roma⁩ بالمركز 4 (33 نقطة)، و⁨Juventus⁩ بالمركز 7 (24 نقطة)"
+     ],
+     "warnings": [
+      "احتماله نزل 1.7 نقطة خلال آخر 24 ساعة، والسوق بيتحرك ضده"
+     ],
+     "eligible": true,
+     "prob_raw": 0.7721,
+     "panel": {
+      "p": [
+       {
+        "k": "fan",
+        "v": 1,
+        "c": 0.892,
+        "t": "⁨AS Roma⁩ ما في منه! ⁨AS Roma⁩ على أرضه هالموسم: فاز 6 من 7 وخسر 0 بس. يا عمي ⁨AS Roma⁩ ما بيخسر مضمونة، أنا بعطيها 89%."
+       },
+       {
+        "k": "pessimist",
+        "v": -1,
+        "c": 0.228,
+        "t": "دايماً في مشكلة: احتماله نزل 1.7 نقطة خلال آخر 24 ساعة، والسوق بيتحرك ضده. وفوق هيك، احتمال إنها تخيب 23%، يعني تقريباً مرة من كل 4."
+       },
+       {
+        "k": "dreamer",
+        "v": -1,
+        "c": 0.228,
+        "t": "شو بدي بـ«⁨AS Roma⁩ ما بيخسر» وأودزها 1.30؟ أنا رايح على «فوز ⁨Juventus⁩» بأودز 4.39. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+       },
+       {
+        "k": "careful",
+        "v": 0,
+        "c": 0.772,
+        "t": "احتمالها 77%، مش سيئة بس مش مريحة. وكمان في إشارة ضدها. بحطها بس بقسيمة صغيرة."
+       },
+       {
+        "k": "logic",
+        "v": 1,
+        "c": 0.772,
+        "t": "بالأرقام: 5 من 6 إشارات معه. نموذج الأهداف بيعطيه 89% والسوق 74%. ⁨AS Roma⁩ على أرضه هالموسم: فاز 6 من 7 وخسر 0 بس."
+       }
+      ],
+      "j": [
+       {
+        "k": "evidence",
+        "v": 1,
+        "best": "logic",
+        "t": "الأرقام بتدعم التوقع، وأقوى كلام كان كلام المنطقي لأنه مبني على إحصائيات مش على عواطف."
+       },
+       {
+        "k": "risk",
+        "v": 0,
+        "best": "careful",
+        "t": "المخاطرة متوسطة: احتمال الخيبة 23%. المتحفظ والمتشائم معهم حق يحذّروا."
+       },
+       {
+        "k": "market",
+        "v": 0,
+        "best": "logic",
+        "t": "الفلوس مقسومة: 1 من 2 مع التوقع."
+       }
+      ],
+      "q": {
+       "v": 0,
+       "best": "logic",
+       "t": "الصافي: بحذر. ⁨AS Roma⁩ ما بيخسر باحتمال 77%، بس مش للقسيمة الآمنة. المخاطرة متوسطة: احتمال الخيبة 23%. المتحفظ والمتشائم معهم حق يحذّروا.",
+       "score": 0.408
+      }
+     },
+     "rank": 5,
+     "espn": {
+      "s": "soccer",
+      "l": "ita.1",
+      "id": "401874813",
+      "sw": false
+     },
+     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+     "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+     "live": {
+      "state": "pre",
+      "detail": "Scheduled",
+      "score": null
+     }
+    },
+    {
+     "id": "6a21bda9a4928a268d1cf1c325cc4c2e|double_chance|Liverpool|None|None",
+     "event_id": "6a21bda9a4928a268d1cf1c325cc4c2e",
+     "sport_key": "soccer_epl",
+     "group": "soccer",
+     "league": "EPL",
+     "home": "Liverpool",
+     "away": "Tottenham Hotspur",
+     "commence_time": "2026-12-19T17:30:00Z",
+     "market": "double_chance",
+     "name": "Liverpool",
+     "point": null,
+     "description": null,
+     "market_prob": 0.7527,
+     "sharp_prob": 0.7571,
+     "prob": 0.7551,
+     "books": 25,
+     "result": "pending",
+     "score": null,
+     "movement": -0.0076,
+     "model_prob": 0.7564,
+     "support": 5,
+     "signals": 5,
+     "reasons": [
+      "25 شركة أودز بتعطيه بالمتوسط 75% بعد ما شلنا هامشها",
+      "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 76%",
+      "نموذجنا الإحصائي بيعطيه 76% (متوقع 1.0 أهداف لـ⁨Liverpool⁩ و0.7 لـ⁨Tottenham Hotspur⁩)",
+      "⁨Liverpool⁩ على أرضه هالموسم: فاز 3 من 8 وخسر 2 بس",
+      "⁨Tottenham Hotspur⁩ برّا أرضه: فاز 2 من 7 بس",
+      "⁨Liverpool⁩ بالمركز 4 (26 نقطة)، و⁨Tottenham Hotspur⁩ بالمركز 12 (20 نقطة)"
+     ],
+     "warnings": [],
+     "eligible": true,
+     "prob_raw": 0.7551,
+     "panel": {
+      "p": [
+       {
+        "k": "fan",
+        "v": 1,
+        "c": 0.875,
+        "t": "⁨Liverpool⁩ ما في منه! ⁨Liverpool⁩ على أرضه هالموسم: فاز 3 من 8 وخسر 2 بس. يا عمي ⁨Liverpool⁩ ما بيخسر مضمونة، أنا بعطيها 88%."
+       },
+       {
+        "k": "pessimist",
+        "v": 0,
+        "c": 0.245,
+        "t": "ماشي، كل شي شكله تمام. بس احتمال إنها تخيب 24%، يعني مرة من كل 4، وأنا دايماً بطلع بهديك المرة."
+       },
+       {
+        "k": "dreamer",
+        "v": -1,
+        "c": 0.245,
+        "t": "شو بدي بـ«⁨Liverpool⁩ ما بيخسر» وأودزها 1.32؟ أنا رايح على «فوز ⁨Tottenham Hotspur⁩» بأودز 4.08. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+       },
+       {
+        "k": "careful",
+        "v": 0,
+        "c": 0.755,
+        "t": "احتمالها 76%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
+       },
+       {
+        "k": "logic",
+        "v": 1,
+        "c": 0.755,
+        "t": "بالأرقام: 5 من 5 إشارات معه. نموذج الأهداف بيعطيه 76% والسوق 75%. ⁨Liverpool⁩ على أرضه هالموسم: فاز 3 من 8 وخسر 2 بس."
+       }
+      ],
+      "j": [
+       {
+        "k": "evidence",
+        "v": 1,
+        "best": "logic",
+        "t": "الأرقام بتدعم التوقع، وأقوى كلام كان كلام المنطقي لأنه مبني على إحصائيات مش على عواطف."
+       },
+       {
+        "k": "risk",
+        "v": 0,
+        "best": "careful",
+        "t": "المخاطرة متوسطة: احتمال الخيبة 24%. المتحفظ والمتشائم معهم حق يحذّروا."
+       },
+       {
+        "k": "market",
+        "v": 1,
+        "best": "logic",
+        "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+       }
+      ],
+      "q": {
+       "v": 1,
+       "best": "logic",
+       "t": "الصافي: مع. ⁨Liverpool⁩ ما بيخسر باحتمال 76%. أقنعني كلام المنطقي، والحكام متفقين إنه التوقع مسنود.",
+       "score": 0.758
+      }
+     },
+     "rank": 6,
+     "espn": {
+      "s": "soccer",
+      "l": "eng.1",
+      "id": "401879200",
+      "sw": false
+     },
+     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+     "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+     "live": {
+      "state": "pre",
+      "detail": "Scheduled",
+      "score": null
+     }
+    },
+    {
+     "id": "fc73f0c76cc7c7d2a4c371486578dddd|double_chance|Brentford|None|None",
+     "event_id": "fc73f0c76cc7c7d2a4c371486578dddd",
+     "sport_key": "soccer_epl",
+     "group": "soccer",
+     "league": "EPL",
+     "home": "Brentford",
+     "away": "Newcastle United",
+     "commence_time": "2026-12-19T12:30:00Z",
+     "market": "double_chance",
+     "name": "Brentford",
+     "point": null,
+     "description": null,
+     "market_prob": 0.733,
+     "sharp_prob": 0.7382,
+     "prob": 0.7454,
+     "books": 25,
+     "result": "pending",
+     "score": null,
+     "movement": -0.0047,
+     "model_prob": 0.7962,
+     "support": 4,
+     "signals": 5,
+     "reasons": [
+      "25 شركة أودز بتعطيه بالمتوسط 73% بعد ما شلنا هامشها",
+      "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 74%",
+      "نموذجنا الإحصائي بيعطيه 80% (متوقع 1.7 أهداف لـ⁨Brentford⁩ و0.9 لـ⁨Newcastle United⁩)",
+      "⁨Brentford⁩ على أرضه هالموسم: فاز 4 من 8 وخسر 1 بس",
+      "⁨Brentford⁩ بالمركز 5 (25 نقطة)، و⁨Newcastle United⁩ بالمركز 10 (22 نقطة)"
+     ],
+     "warnings": [
+      "⁨Newcastle United⁩ قوي برّا أرضه: فاز 4 من 7"
+     ],
+     "eligible": true,
+     "prob_raw": 0.7454,
+     "panel": {
+      "p": [
+       {
+        "k": "fan",
+        "v": 1,
+        "c": 0.865,
+        "t": "⁨Brentford⁩ ما في منه! ⁨Brentford⁩ على أرضه هالموسم: فاز 4 من 8 وخسر 1 بس. يا عمي ⁨Brentford⁩ ما بيخسر مضمونة، أنا بعطيها 87%."
+       },
+       {
+        "k": "pessimist",
+        "v": -1,
+        "c": 0.255,
+        "t": "دايماً في مشكلة: ⁨Newcastle United⁩ قوي برّا أرضه: فاز 4 من 7. وفوق هيك، احتمال إنها تخيب 25%، يعني تقريباً مرة من كل 4."
+       },
+       {
+        "k": "dreamer",
+        "v": -1,
+        "c": 0.255,
+        "t": "شو بدي بـ«⁨Brentford⁩ ما بيخسر» وأودزها 1.34؟ أنا رايح على «فوز ⁨Newcastle United⁩» بأودز 3.93. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+       },
+       {
+        "k": "careful",
+        "v": 0,
+        "c": 0.745,
+        "t": "احتمالها 75%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
+       },
+       {
+        "k": "logic",
+        "v": 1,
+        "c": 0.745,
+        "t": "بالأرقام: 4 من 5 إشارات معه. نموذج الأهداف بيعطيه 80% والسوق 73%. ⁨Brentford⁩ على أرضه هالموسم: فاز 4 من 8 وخسر 1 بس."
+       }
+      ],
+      "j": [
+       {
+        "k": "evidence",
+        "v": 1,
+        "best": "logic",
+        "t": "الأرقام بتدعم التوقع، وأقوى كلام كان كلام المنطقي لأنه مبني على إحصائيات مش على عواطف."
+       },
+       {
+        "k": "risk",
+        "v": 0,
+        "best": "careful",
+        "t": "المخاطرة متوسطة: احتمال الخيبة 25%. المتحفظ والمتشائم معهم حق يحذّروا."
+       },
+       {
+        "k": "market",
+        "v": 1,
+        "best": "logic",
+        "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+       }
+      ],
+      "q": {
+       "v": 1,
+       "best": "logic",
+       "t": "الصافي: مع. ⁨Brentford⁩ ما بيخسر باحتمال 75%. أقنعني كلام المنطقي، والحكام متفقين إنه التوقع مسنود.",
+       "score": 0.714
+      }
+     },
+     "rank": 7,
+     "espn": {
+      "s": "soccer",
+      "l": "eng.1",
+      "id": "401879203",
+      "sw": false
+     },
+     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+     "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+     "live": {
+      "state": "pre",
+      "detail": "Scheduled",
+      "score": null
+     }
+    },
+    {
+     "id": "b857ec611e5bcede079ed808e01ddc22|double_chance|No Draw|None|None",
+     "event_id": "b857ec611e5bcede079ed808e01ddc22",
+     "sport_key": "soccer_italy_serie_a",
+     "group": "soccer",
+     "league": "Serie A - Italy",
+     "home": "Sassuolo",
+     "away": "Parma",
+     "commence_time": "2026-12-19T14:00:00Z",
+     "market": "double_chance",
+     "name": "No Draw",
+     "point": null,
+     "description": null,
+     "market_prob": 0.7402,
+     "sharp_prob": 0.7414,
+     "prob": 0.7398,
+     "books": 25,
+     "result": "pending",
+     "score": null,
+     "movement": -0.0003,
+     "model_prob": 0.7343,
+     "support": 3,
+     "signals": 3,
+     "reasons": [
+      "25 شركة أودز بتعطيه بالمتوسط 74% بعد ما شلنا هامشها",
+      "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 74%",
+      "نموذجنا الإحصائي بيعطيه 73% (متوقع 1.6 أهداف لـ⁨Sassuolo⁩ و1.3 لـ⁨Parma⁩)",
+      "التعادل قليل عند الفريقين: 5 تعادلات من 30 مباراة"
+     ],
+     "warnings": [],
+     "eligible": true,
+     "prob_raw": 0.7398,
+     "panel": {
+      "p": [
+       {
+        "k": "fan",
+        "v": 1,
+        "c": 0.86,
+        "t": "هاي المباراة رح تولّع! ما في تعادل أكيد. التعادل قليل عند الفريقين: 5 تعادلات من 30 مباراة."
+       },
+       {
+        "k": "pessimist",
+        "v": 0,
+        "c": 0.26,
+        "t": "ماشي، كل شي شكله تمام. بس احتمال إنها تخيب 26%، يعني مرة من كل 4، وأنا دايماً بطلع بهديك المرة."
+       },
+       {
+        "k": "dreamer",
+        "v": -1,
+        "c": 0.26,
+        "t": "شو بدي بـ«ما في تعادل» وأودزها 1.35؟ أنا رايح على «تعادل» بأودز 3.84. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+       },
+       {
+        "k": "careful",
+        "v": 0,
+        "c": 0.74,
+        "t": "احتمالها 74%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
+       },
+       {
+        "k": "logic",
+        "v": 1,
+        "c": 0.74,
+        "t": "بالأرقام: 3 من 3 إشارات معه. نموذج الأهداف بيعطيه 73% والسوق 74%. التعادل قليل عند الفريقين: 5 تعادلات من 30 مباراة."
+       }
+      ],
+      "j": [
+       {
+        "k": "evidence",
+        "v": 1,
+        "best": "logic",
+        "t": "الأرقام بتدعم التوقع، وأقوى كلام كان كلام المنطقي لأنه مبني على إحصائيات مش على عواطف."
+       },
+       {
+        "k": "risk",
+        "v": 0,
+        "best": "careful",
+        "t": "المخاطرة متوسطة: احتمال الخيبة 26%. المتحفظ والمتشائم معهم حق يحذّروا."
+       },
+       {
+        "k": "market",
+        "v": 1,
+        "best": "logic",
+        "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+       }
+      ],
+      "q": {
+       "v": 1,
+       "best": "logic",
+       "t": "الصافي: مع. ما في تعادل باحتمال 74%. أقنعني كلام المنطقي، والحكام متفقين إنه التوقع مسنود.",
+       "score": 0.758
+      }
+     },
+     "rank": 8,
+     "espn": {
+      "s": "soccer",
+      "l": "ita.1",
+      "id": "401874973",
+      "sw": false
+     },
+     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+     "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
+     "live": {
+      "state": "pre",
+      "detail": "Scheduled",
+      "score": null
+     }
+    },
+    {
+     "id": "63ec986b44f57f7b3ac8236fcb1f5436|double_chance|No Draw|None|None",
+     "event_id": "63ec986b44f57f7b3ac8236fcb1f5436",
+     "sport_key": "soccer_italy_serie_a",
+     "group": "soccer",
+     "league": "Serie A - Italy",
+     "home": "AC Milan",
+     "away": "Como",
+     "commence_time": "2026-12-19T17:00:00Z",
+     "market": "double_chance",
+     "name": "No Draw",
+     "point": null,
+     "description": null,
+     "market_prob": 0.7274,
+     "sharp_prob": 0.7271,
+     "prob": 0.734,
+     "books": 25,
+     "result": "pending",
+     "score": null,
+     "movement": 0.0,
+     "model_prob": 0.7702,
+     "support": 3,
+     "signals": 3,
+     "reasons": [
+      "25 شركة أودز بتعطيه بالمتوسط 73% بعد ما شلنا هامشها",
+      "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 73%",
+      "نموذجنا الإحصائي بيعطيه 77% (متوقع 2.0 أهداف لـ⁨AC Milan⁩ و1.3 لـ⁨Como⁩)",
+      "التعادل قليل عند الفريقين: 6 تعادلات من 30 مباراة"
+     ],
+     "warnings": [],
+     "eligible": true,
+     "prob_raw": 0.734,
+     "panel": {
+      "p": [
+       {
+        "k": "fan",
+        "v": 1,
+        "c": 0.854,
+        "t": "هاي المباراة رح تولّع! ما في تعادل أكيد. التعادل قليل عند الفريقين: 6 تعادلات من 30 مباراة."
+       },
+       {
+        "k": "pessimist",
+        "v": 0,
+        "c": 0.266,
+        "t": "ماشي، كل شي شكله تمام. بس احتمال إنها تخيب 27%، يعني مرة من كل 4، وأنا دايماً بطلع بهديك المرة."
+       },
+       {
+        "k": "dreamer",
+        "v": -1,
+        "c": 0.266,
+        "t": "شو بدي بـ«ما في تعادل» وأودزها 1.36؟ أنا رايح على «تعادل» بأودز 3.76. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+       },
+       {
+        "k": "careful",
+        "v": 0,
+        "c": 0.734,
+        "t": "احتمالها 73%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
+       },
+       {
+        "k": "logic",
+        "v": 1,
+        "c": 0.734,
+        "t": "بالأرقام: 3 من 3 إشارات معه. نموذج الأهداف بيعطيه 77% والسوق 73%. التعادل قليل عند الفريقين: 6 تعادلات من 30 مباراة."
+       }
+      ],
+      "j": [
+       {
+        "k": "evidence",
+        "v": 1,
+        "best": "logic",
+        "t": "الأرقام بتدعم التوقع، وأقوى كلام كان كلام المنطقي لأنه مبني على إحصائيات مش على عواطف."
+       },
+       {
+        "k": "risk",
+        "v": 0,
+        "best": "careful",
+        "t": "المخاطرة متوسطة: احتمال الخيبة 27%. المتحفظ والمتشائم معهم حق يحذّروا."
+       },
+       {
+        "k": "market",
+        "v": 1,
+        "best": "logic",
+        "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+       }
+      ],
+      "q": {
+       "v": 1,
+       "best": "logic",
+       "t": "الصافي: مع. ما في تعادل باحتمال 73%. أقنعني كلام المنطقي، والحكام متفقين إنه التوقع مسنود.",
+       "score": 0.758
+      }
+     },
+     "rank": 9,
+     "espn": {
+      "s": "soccer",
+      "l": "ita.1",
+      "id": "401875044",
+      "sw": false
+     },
+     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+     "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+     "live": {
+      "state": "pre",
+      "detail": "Scheduled",
+      "score": null
+     }
+    },
+    {
+     "id": "031ed5df797e224f00ff459e454c7013|double_chance|No Draw|None|None",
+     "event_id": "031ed5df797e224f00ff459e454c7013",
+     "sport_key": "soccer_spain_la_liga",
+     "group": "soccer",
+     "league": "La Liga - Spain",
+     "home": "CA Osasuna",
+     "away": "Villarreal",
+     "commence_time": "2026-12-19T17:30:00Z",
+     "market": "double_chance",
+     "name": "No Draw",
+     "point": null,
+     "description": null,
+     "market_prob": 0.7343,
+     "sharp_prob": 0.7352,
+     "prob": 0.7267,
+     "books": 21,
+     "result": "pending",
+     "score": null,
+     "movement": 0.0012,
+     "model_prob": 0.6782,
+     "support": 2,
+     "signals": 3,
+     "reasons": [
+      "21 شركة أودز بتعطيه بالمتوسط 73% بعد ما شلنا هامشها",
+      "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 74%",
+      "التعادل قليل عند الفريقين: 7 تعادلات من 32 مباراة"
+     ],
+     "warnings": [
+      "نموذجنا الإحصائي أقل تفاؤلاً: 68% (متوقع 1.1 أهداف لـ⁨CA Osasuna⁩ و1.0 لـ⁨Villarreal⁩)"
+     ],
+     "eligible": true,
+     "prob_raw": 0.7267,
+     "panel": {
+      "p": [
+       {
+        "k": "fan",
+        "v": 1,
+        "c": 0.847,
+        "t": "هاي المباراة رح تولّع! ما في تعادل أكيد. التعادل قليل عند الفريقين: 7 تعادلات من 32 مباراة."
+       },
+       {
+        "k": "pessimist",
+        "v": -1,
+        "c": 0.273,
+        "t": "دايماً في مشكلة: نموذجنا الإحصائي أقل تفاؤلاً: 68% (متوقع 1.1 أهداف لـ⁨CA Osasuna⁩ و1.0 لـ⁨Villarreal⁩). وفوق هيك، احتمال إنها تخيب 27%، يعني تقريباً مرة من كل 4."
+       },
+       {
+        "k": "dreamer",
+        "v": -1,
+        "c": 0.273,
+        "t": "شو بدي بـ«ما في تعادل» وأودزها 1.38؟ أنا رايح على «تعادل» بأودز 3.66. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+       },
+       {
+        "k": "careful",
+        "v": 0,
+        "c": 0.727,
+        "t": "احتمالها 73%، مش سيئة بس مش مريحة. وكمان في إشارة ضدها. بحطها بس بقسيمة صغيرة."
+       },
+       {
+        "k": "logic",
+        "v": 0,
+        "c": 0.727,
+        "t": "بالأرقام: 2 من 3 إشارات معه. نموذج الأهداف بيعطيه 68% والسوق 73%. التعادل قليل عند الفريقين: 7 تعادلات من 32 مباراة."
+       }
+      ],
+      "j": [
+       {
+        "k": "evidence",
+        "v": 0,
+        "best": "logic",
+        "t": "الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة."
+       },
+       {
+        "k": "risk",
+        "v": 0,
+        "best": "careful",
+        "t": "المخاطرة متوسطة: احتمال الخيبة 27%. المتحفظ والمتشائم معهم حق يحذّروا."
+       },
+       {
+        "k": "market",
+        "v": 1,
+        "best": "logic",
+        "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+       }
+      ],
+      "q": {
+       "v": 0,
+       "best": "logic",
+       "t": "الصافي: بحذر. ما في تعادل باحتمال 73%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
+       "score": 0.266
+      }
+     },
+     "rank": 10,
+     "espn": {
+      "s": "soccer",
+      "l": "esp.1",
+      "id": "401882760",
+      "sw": false
+     },
+     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+     "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+     "live": {
+      "state": "pre",
+      "detail": "Scheduled",
+      "score": null
+     }
+    }
+   ],
+   "coupons": [
+    {
+     "kind": "safe",
+     "legs": [
+      {
+       "id": "f5e520d67f4c776f3b24ba967e835d4c|double_chance|Bournemouth|None|None",
+       "event_id": "f5e520d67f4c776f3b24ba967e835d4c",
+       "sport_key": "soccer_epl",
+       "group": "soccer",
+       "league": "EPL",
+       "home": "Bournemouth",
+       "away": "Coventry City",
+       "commence_time": "2026-12-19T15:00:00Z",
+       "market": "double_chance",
+       "name": "Bournemouth",
+       "point": null,
+       "description": null,
+       "market_prob": 0.8724,
+       "sharp_prob": 0.8816,
+       "prob": 0.8766,
+       "books": 25,
+       "result": "pending",
+       "score": null,
+       "movement": -0.0068,
+       "model_prob": 0.8741,
+       "support": 5,
+       "signals": 5,
+       "reasons": [
+        "25 شركة أودز بتعطيه بالمتوسط 87% بعد ما شلنا هامشها",
+        "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 88%",
+        "نموذجنا الإحصائي بيعطيه 87% (متوقع 1.7 أهداف لـ⁨Bournemouth⁩ و0.6 لـ⁨Coventry City⁩)",
+        "⁨Bournemouth⁩ على أرضه هالموسم: فاز 3 من 8 وخسر 2 بس",
+        "⁨Coventry City⁩ برّا أرضه: فاز 1 من 7 بس",
+        "⁨Bournemouth⁩ بالمركز 11 (22 نقطة)، و⁨Coventry City⁩ بالمركز 15 (15 نقطة)"
+       ],
+       "warnings": [],
+       "eligible": true,
+       "prob_raw": 0.8766,
+       "panel": {
+        "p": [
+         {
+          "k": "fan",
+          "v": 1,
+          "c": 0.99,
+          "t": "⁨Bournemouth⁩ ما في منه! ⁨Bournemouth⁩ على أرضه هالموسم: فاز 3 من 8 وخسر 2 بس. يا عمي ⁨Bournemouth⁩ ما بيخسر مضمونة، أنا بعطيها 99%."
+         },
+         {
+          "k": "pessimist",
+          "v": 0,
+          "c": 0.123,
+          "t": "ماشي، كل شي شكله تمام. بس احتمال إنها تخيب 12%، يعني مرة من كل 8، وأنا دايماً بطلع بهديك المرة."
+         },
+         {
+          "k": "dreamer",
+          "v": -1,
+          "c": 0.123,
+          "t": "شو بدي بـ«⁨Bournemouth⁩ ما بيخسر» وأودزها 1.14؟ أنا رايح على «فوز ⁨Coventry City⁩» بأودز 8.10. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+         },
+         {
+          "k": "careful",
+          "v": 1,
+          "c": 0.877,
+          "t": "88% وكل الإشارات متفقة. هاي من النوع اللي بنام عليه وأنا مرتاح."
+         },
+         {
+          "k": "logic",
+          "v": 1,
+          "c": 0.877,
+          "t": "بالأرقام: 5 من 5 إشارات معه. نموذج الأهداف بيعطيه 87% والسوق 87%. ⁨Bournemouth⁩ على أرضه هالموسم: فاز 3 من 8 وخسر 2 بس."
+         }
+        ],
+        "j": [
+         {
+          "k": "evidence",
+          "v": 1,
+          "best": "logic",
+          "t": "الأرقام بتدعم التوقع، وأقوى كلام كان كلام المنطقي لأنه مبني على إحصائيات مش على عواطف."
+         },
+         {
+          "k": "risk",
+          "v": 1,
+          "best": "careful",
+          "t": "المخاطرة قليلة: احتمال الخيبة 12% بس، وما في تحذيرات."
+         },
+         {
+          "k": "market",
+          "v": 1,
+          "best": "logic",
+          "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+         }
+        ],
+        "q": {
+         "v": 1,
+         "best": "logic",
+         "t": "الصافي: مع. ⁨Bournemouth⁩ ما بيخسر باحتمال 88%. أقنعني كلام المنطقي، والحكام متفقين إنه التوقع مسنود.",
+         "score": 1.099
+        }
+       },
+       "espn": {
+        "s": "soccer",
+        "l": "eng.1",
+        "id": "401878740",
+        "sw": false
+       },
+       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+       "live": {
+        "state": "pre",
+        "detail": "Scheduled",
+        "score": null
+       }
+      },
+      {
+       "id": "c12d606772a0fb6a8391f1fb99b89f91|double_chance|No Draw|None|None",
+       "event_id": "c12d606772a0fb6a8391f1fb99b89f91",
+       "sport_key": "soccer_spain_la_liga",
+       "group": "soccer",
+       "league": "La Liga - Spain",
+       "home": "Barcelona",
+       "away": "Real Sociedad",
+       "commence_time": "2026-12-19T20:00:00Z",
+       "market": "double_chance",
+       "name": "No Draw",
+       "point": null,
+       "description": null,
+       "market_prob": 0.9009,
+       "sharp_prob": 0.9137,
+       "prob": 0.9075,
+       "books": 21,
+       "result": "pending",
+       "score": null,
+       "movement": -0.0089,
+       "model_prob": 0.9084,
+       "support": 3,
+       "signals": 3,
+       "reasons": [
+        "21 شركة أودز بتعطيه بالمتوسط 90% بعد ما شلنا هامشها",
+        "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 91%",
+        "نموذجنا الإحصائي بيعطيه 91% (متوقع 4.4 أهداف لـ⁨Barcelona⁩ و1.6 لـ⁨Real Sociedad⁩)",
+        "التعادل قليل عند الفريقين: 1 تعادلات من 34 مباراة"
+       ],
+       "warnings": [],
+       "eligible": true,
+       "prob_raw": 0.9075,
+       "panel": {
+        "p": [
+         {
+          "k": "fan",
+          "v": 1,
+          "c": 0.99,
+          "t": "هاي المباراة رح تولّع! ما في تعادل أكيد. التعادل قليل عند الفريقين: 1 تعادلات من 34 مباراة."
+         },
+         {
+          "k": "pessimist",
+          "v": 0,
+          "c": 0.093,
+          "t": "ماشي، كل شي شكله تمام. بس احتمال إنها تخيب 9%، يعني مرة من كل 11، وأنا دايماً بطلع بهديك المرة."
+         },
+         {
+          "k": "dreamer",
+          "v": -1,
+          "c": 0.093,
+          "t": "شو بدي بـ«ما في تعادل» وأودزها 1.10؟ أنا رايح على «تعادل» بأودز 10.81. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+         },
+         {
+          "k": "careful",
+          "v": 1,
+          "c": 0.907,
+          "t": "91% وكل الإشارات متفقة. هاي من النوع اللي بنام عليه وأنا مرتاح."
+         },
+         {
+          "k": "logic",
+          "v": 1,
+          "c": 0.907,
+          "t": "بالأرقام: 3 من 3 إشارات معه. نموذج الأهداف بيعطيه 91% والسوق 90%. التعادل قليل عند الفريقين: 1 تعادلات من 34 مباراة."
+         }
+        ],
+        "j": [
+         {
+          "k": "evidence",
+          "v": 1,
+          "best": "logic",
+          "t": "الأرقام بتدعم التوقع، وأقوى كلام كان كلام المنطقي لأنه مبني على إحصائيات مش على عواطف."
+         },
+         {
+          "k": "risk",
+          "v": 1,
+          "best": "careful",
+          "t": "المخاطرة قليلة: احتمال الخيبة 9% بس، وما في تحذيرات."
+         },
+         {
+          "k": "market",
+          "v": 1,
+          "best": "logic",
+          "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+         }
+        ],
+        "q": {
+         "v": 1,
+         "best": "logic",
+         "t": "الصافي: مع. ما في تعادل باحتمال 91%. أقنعني كلام المنطقي، والحكام متفقين إنه التوقع مسنود.",
+         "score": 1.099
+        }
+       },
+       "espn": {
+        "s": "soccer",
+        "l": "esp.1",
+        "id": "401882762",
+        "sw": false
+       },
+       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+       "live": {
+        "state": "pre",
+        "detail": "Scheduled",
+        "score": null
+       }
+      }
+     ],
+     "prob": 0.7955,
+     "fair_odds": 1.26,
+     "result": "pending"
+    },
+    {
+     "kind": "medium",
+     "legs": [
+      {
+       "id": "4e063d889e9d5d8bc623315204500961|double_chance|Sevilla|None|None",
+       "event_id": "4e063d889e9d5d8bc623315204500961",
+       "sport_key": "soccer_spain_la_liga",
+       "group": "soccer",
+       "league": "La Liga - Spain",
+       "home": "Sevilla",
+       "away": "Real Racing Club de Santander",
+       "commence_time": "2026-12-19T13:00:00Z",
+       "market": "double_chance",
+       "name": "Sevilla",
+       "point": null,
+       "description": null,
+       "market_prob": 0.8471,
+       "sharp_prob": 0.8654,
+       "prob": 0.8545,
+       "books": 21,
+       "result": "pending",
+       "score": null,
+       "movement": 0.0233,
+       "model_prob": 0.8445,
+       "support": 6,
+       "signals": 6,
+       "reasons": [
+        "21 شركة أودز بتعطيه بالمتوسط 85% بعد ما شلنا هامشها",
+        "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 87%",
+        "احتماله ارتفع 2.3 نقطة خلال آخر 24 ساعة، يعني في فلوس كبيرة دخلت عليه",
+        "نموذجنا الإحصائي بيعطيه 84% (متوقع 2.4 أهداف لـ⁨Sevilla⁩ و1.1 لـ⁨Real Racing Club de Santander⁩)",
+        "⁨Sevilla⁩ على أرضه هالموسم: فاز 4 من 8 وخسر 2 بس",
+        "⁨Real Racing Club de Santander⁩ برّا أرضه: فاز 2 من 8 بس",
+        "⁨Sevilla⁩ بالمركز 5 (26 نقطة)، و⁨Real Racing Club de Santander⁩ بالمركز 10 (21 نقطة)"
+       ],
+       "warnings": [],
+       "eligible": true,
+       "prob_raw": 0.8545,
+       "panel": {
+        "p": [
+         {
+          "k": "fan",
+          "v": 1,
+          "c": 0.975,
+          "t": "⁨Sevilla⁩ ما في منه! ⁨Sevilla⁩ على أرضه هالموسم: فاز 4 من 8 وخسر 2 بس. يا عمي ⁨Sevilla⁩ ما بيخسر مضمونة، أنا بعطيها 97%."
+         },
+         {
+          "k": "pessimist",
+          "v": 0,
+          "c": 0.145,
+          "t": "ماشي، كل شي شكله تمام. بس احتمال إنها تخيب 15%، يعني مرة من كل 7، وأنا دايماً بطلع بهديك المرة."
+         },
+         {
+          "k": "dreamer",
+          "v": -1,
+          "c": 0.145,
+          "t": "شو بدي بـ«⁨Sevilla⁩ ما بيخسر» وأودزها 1.17؟ أنا رايح على «فوز ⁨Real Racing Club de Santander⁩» بأودز 6.87. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+         },
+         {
+          "k": "careful",
+          "v": 1,
+          "c": 0.855,
+          "t": "85% وكل الإشارات متفقة. هاي من النوع اللي بنام عليه وأنا مرتاح."
+         },
+         {
+          "k": "logic",
+          "v": 1,
+          "c": 0.855,
+          "t": "بالأرقام: 6 من 6 إشارات معه. نموذج الأهداف بيعطيه 84% والسوق 85%. ⁨Sevilla⁩ على أرضه هالموسم: فاز 4 من 8 وخسر 2 بس."
+         }
+        ],
+        "j": [
+         {
+          "k": "evidence",
+          "v": 1,
+          "best": "logic",
+          "t": "الأرقام بتدعم التوقع، وأقوى كلام كان كلام المنطقي لأنه مبني على إحصائيات مش على عواطف."
+         },
+         {
+          "k": "risk",
+          "v": 1,
+          "best": "careful",
+          "t": "المخاطرة قليلة: احتمال الخيبة 15% بس، وما في تحذيرات."
+         },
+         {
+          "k": "market",
+          "v": 1,
+          "best": "logic",
+          "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق وحركة الأودز مع التوقع."
+         }
+        ],
+        "q": {
+         "v": 1,
+         "best": "logic",
+         "t": "الصافي: مع. ⁨Sevilla⁩ ما بيخسر باحتمال 85%. أقنعني كلام المنطقي، والحكام متفقين إنه التوقع مسنود.",
+         "score": 1.099
+        }
+       },
+       "espn": {
+        "s": "soccer",
+        "l": "esp.1",
+        "id": "401882758",
+        "sw": false
+       },
+       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+       "live": {
+        "state": "pre",
+        "detail": "Scheduled",
+        "score": null
+       }
+      },
+      {
+       "id": "66284619d2539becc21eabc92bcfdc67|double_chance|Leeds United|None|None",
+       "event_id": "66284619d2539becc21eabc92bcfdc67",
+       "sport_key": "soccer_epl",
+       "group": "soccer",
+       "league": "EPL",
+       "home": "Leeds United",
+       "away": "Fulham",
+       "commence_time": "2026-12-19T15:00:00Z",
+       "market": "double_chance",
+       "name": "Leeds United",
+       "point": null,
+       "description": null,
+       "market_prob": 0.7819,
+       "sharp_prob": 0.7883,
+       "prob": 0.7915,
+       "books": 25,
+       "result": "pending",
+       "score": null,
+       "movement": -0.0031,
+       "model_prob": 0.8253,
+       "support": 6,
+       "signals": 6,
+       "reasons": [
+        "25 شركة أودز بتعطيه بالمتوسط 78% بعد ما شلنا هامشها",
+        "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 79%",
+        "نموذجنا الإحصائي بيعطيه 83% (متوقع 1.3 أهداف لـ⁨Leeds United⁩ و0.7 لـ⁨Fulham⁩)",
+        "فورمة ⁨Leeds United⁩ بآخر 5: 3 فوز و1 تعادل و0.6 خسارة، مقابل 0 فوز لـ⁨Fulham⁩",
+        "⁨Leeds United⁩ على أرضه هالموسم: فاز 4 من 7 وخسر 0 بس",
+        "⁨Fulham⁩ برّا أرضه: فاز 1 من 8 بس",
+        "⁨Leeds United⁩ بالمركز 7 (24 نقطة)، و⁨Fulham⁩ بالمركز 16 (13 نقطة)"
+       ],
+       "warnings": [],
+       "eligible": true,
+       "prob_raw": 0.7915,
+       "panel": {
+        "p": [
+         {
+          "k": "fan",
+          "v": 1,
+          "c": 0.911,
+          "t": "⁨Leeds United⁩ ما في منه! فورمة ⁨Leeds United⁩ بآخر 5: 3 فوز و1 تعادل و0.6 خسارة، مقابل 0 فوز لـ⁨Fulham⁩. يا عمي ⁨Leeds United⁩ ما بيخسر مضمونة، أنا بعطيها 91%."
+         },
+         {
+          "k": "pessimist",
+          "v": 0,
+          "c": 0.209,
+          "t": "ماشي، كل شي شكله تمام. بس احتمال إنها تخيب 21%، يعني مرة من كل 5، وأنا دايماً بطلع بهديك المرة."
+         },
+         {
+          "k": "dreamer",
+          "v": -1,
+          "c": 0.209,
+          "t": "شو بدي بـ«⁨Leeds United⁩ ما بيخسر» وأودزها 1.26؟ أنا رايح على «فوز ⁨Fulham⁩» بأودز 4.80. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+         },
+         {
+          "k": "careful",
+          "v": 1,
+          "c": 0.791,
+          "t": "79% وكل الإشارات متفقة. هاي من النوع اللي بنام عليه وأنا مرتاح."
+         },
+         {
+          "k": "logic",
+          "v": 1,
+          "c": 0.791,
+          "t": "بالأرقام: 6 من 6 إشارات معه. نموذج الأهداف بيعطيه 83% والسوق 78%. فورمة ⁨Leeds United⁩ بآخر 5: 3 فوز و1 تعادل و0.6 خسارة، مقابل 0 فوز لـ⁨Fulham⁩."
+         }
+        ],
+        "j": [
+         {
+          "k": "evidence",
+          "v": 1,
+          "best": "logic",
+          "t": "الأرقام بتدعم التوقع، وأقوى كلام كان كلام المنطقي لأنه مبني على إحصائيات مش على عواطف."
+         },
+         {
+          "k": "risk",
+          "v": 0,
+          "best": "careful",
+          "t": "المخاطرة متوسطة: احتمال الخيبة 21%. المتحفظ والمتشائم معهم حق يحذّروا."
+         },
+         {
+          "k": "market",
+          "v": 1,
+          "best": "logic",
+          "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+         }
+        ],
+        "q": {
+         "v": 1,
+         "best": "logic",
+         "t": "الصافي: مع. ⁨Leeds United⁩ ما بيخسر باحتمال 79%. أقنعني كلام المنطقي، والحكام متفقين إنه التوقع مسنود.",
+         "score": 0.799
+        }
+       },
+       "espn": {
+        "s": "soccer",
+        "l": "eng.1",
+        "id": "401879201",
+        "sw": false
+       },
+       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+       "live": {
+        "state": "pre",
+        "detail": "Scheduled",
+        "score": null
+       }
+      },
+      {
+       "id": "6a21bda9a4928a268d1cf1c325cc4c2e|double_chance|Liverpool|None|None",
+       "event_id": "6a21bda9a4928a268d1cf1c325cc4c2e",
+       "sport_key": "soccer_epl",
+       "group": "soccer",
+       "league": "EPL",
+       "home": "Liverpool",
+       "away": "Tottenham Hotspur",
+       "commence_time": "2026-12-19T17:30:00Z",
+       "market": "double_chance",
+       "name": "Liverpool",
+       "point": null,
+       "description": null,
+       "market_prob": 0.7527,
+       "sharp_prob": 0.7571,
+       "prob": 0.7551,
+       "books": 25,
+       "result": "pending",
+       "score": null,
+       "movement": -0.0076,
+       "model_prob": 0.7564,
+       "support": 5,
+       "signals": 5,
+       "reasons": [
+        "25 شركة أودز بتعطيه بالمتوسط 75% بعد ما شلنا هامشها",
+        "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 76%",
+        "نموذجنا الإحصائي بيعطيه 76% (متوقع 1.0 أهداف لـ⁨Liverpool⁩ و0.7 لـ⁨Tottenham Hotspur⁩)",
+        "⁨Liverpool⁩ على أرضه هالموسم: فاز 3 من 8 وخسر 2 بس",
+        "⁨Tottenham Hotspur⁩ برّا أرضه: فاز 2 من 7 بس",
+        "⁨Liverpool⁩ بالمركز 4 (26 نقطة)، و⁨Tottenham Hotspur⁩ بالمركز 12 (20 نقطة)"
+       ],
+       "warnings": [],
+       "eligible": true,
+       "prob_raw": 0.7551,
+       "panel": {
+        "p": [
+         {
+          "k": "fan",
+          "v": 1,
+          "c": 0.875,
+          "t": "⁨Liverpool⁩ ما في منه! ⁨Liverpool⁩ على أرضه هالموسم: فاز 3 من 8 وخسر 2 بس. يا عمي ⁨Liverpool⁩ ما بيخسر مضمونة، أنا بعطيها 88%."
+         },
+         {
+          "k": "pessimist",
+          "v": 0,
+          "c": 0.245,
+          "t": "ماشي، كل شي شكله تمام. بس احتمال إنها تخيب 24%، يعني مرة من كل 4، وأنا دايماً بطلع بهديك المرة."
+         },
+         {
+          "k": "dreamer",
+          "v": -1,
+          "c": 0.245,
+          "t": "شو بدي بـ«⁨Liverpool⁩ ما بيخسر» وأودزها 1.32؟ أنا رايح على «فوز ⁨Tottenham Hotspur⁩» بأودز 4.08. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+         },
+         {
+          "k": "careful",
+          "v": 0,
+          "c": 0.755,
+          "t": "احتمالها 76%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
+         },
+         {
+          "k": "logic",
+          "v": 1,
+          "c": 0.755,
+          "t": "بالأرقام: 5 من 5 إشارات معه. نموذج الأهداف بيعطيه 76% والسوق 75%. ⁨Liverpool⁩ على أرضه هالموسم: فاز 3 من 8 وخسر 2 بس."
+         }
+        ],
+        "j": [
+         {
+          "k": "evidence",
+          "v": 1,
+          "best": "logic",
+          "t": "الأرقام بتدعم التوقع، وأقوى كلام كان كلام المنطقي لأنه مبني على إحصائيات مش على عواطف."
+         },
+         {
+          "k": "risk",
+          "v": 0,
+          "best": "careful",
+          "t": "المخاطرة متوسطة: احتمال الخيبة 24%. المتحفظ والمتشائم معهم حق يحذّروا."
+         },
+         {
+          "k": "market",
+          "v": 1,
+          "best": "logic",
+          "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+         }
+        ],
+        "q": {
+         "v": 1,
+         "best": "logic",
+         "t": "الصافي: مع. ⁨Liverpool⁩ ما بيخسر باحتمال 76%. أقنعني كلام المنطقي، والحكام متفقين إنه التوقع مسنود.",
+         "score": 0.758
+        }
+       },
+       "espn": {
+        "s": "soccer",
+        "l": "eng.1",
+        "id": "401879200",
+        "sw": false
+       },
+       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+       "live": {
+        "state": "pre",
+        "detail": "Scheduled",
+        "score": null
+       }
+      },
+      {
+       "id": "609b2e14389497dc5d19d823b8afba64|double_chance|AS Roma|None|None",
+       "event_id": "609b2e14389497dc5d19d823b8afba64",
+       "sport_key": "soccer_italy_serie_a",
+       "group": "soccer",
+       "league": "Serie A - Italy",
+       "home": "AS Roma",
+       "away": "Juventus",
+       "commence_time": "2026-12-19T19:45:00Z",
+       "market": "double_chance",
+       "name": "AS Roma",
+       "point": null,
+       "description": null,
+       "market_prob": 0.7427,
+       "sharp_prob": 0.7443,
+       "prob": 0.7721,
+       "books": 25,
+       "result": "pending",
+       "score": null,
+       "movement": -0.0167,
+       "model_prob": 0.8912,
+       "support": 5,
+       "signals": 6,
+       "reasons": [
+        "25 شركة أودز بتعطيه بالمتوسط 74% بعد ما شلنا هامشها",
+        "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 74%",
+        "نموذجنا الإحصائي بيعطيه 89% (متوقع 2.5 أهداف لـ⁨AS Roma⁩ و0.9 لـ⁨Juventus⁩)",
+        "⁨AS Roma⁩ على أرضه هالموسم: فاز 6 من 7 وخسر 0 بس",
+        "⁨Juventus⁩ برّا أرضه: فاز 2 من 7 بس",
+        "⁨AS Roma⁩ بالمركز 4 (33 نقطة)، و⁨Juventus⁩ بالمركز 7 (24 نقطة)"
+       ],
+       "warnings": [
+        "احتماله نزل 1.7 نقطة خلال آخر 24 ساعة، والسوق بيتحرك ضده"
+       ],
+       "eligible": true,
+       "prob_raw": 0.7721,
+       "panel": {
+        "p": [
+         {
+          "k": "fan",
+          "v": 1,
+          "c": 0.892,
+          "t": "⁨AS Roma⁩ ما في منه! ⁨AS Roma⁩ على أرضه هالموسم: فاز 6 من 7 وخسر 0 بس. يا عمي ⁨AS Roma⁩ ما بيخسر مضمونة، أنا بعطيها 89%."
+         },
+         {
+          "k": "pessimist",
+          "v": -1,
+          "c": 0.228,
+          "t": "دايماً في مشكلة: احتماله نزل 1.7 نقطة خلال آخر 24 ساعة، والسوق بيتحرك ضده. وفوق هيك، احتمال إنها تخيب 23%، يعني تقريباً مرة من كل 4."
+         },
+         {
+          "k": "dreamer",
+          "v": -1,
+          "c": 0.228,
+          "t": "شو بدي بـ«⁨AS Roma⁩ ما بيخسر» وأودزها 1.30؟ أنا رايح على «فوز ⁨Juventus⁩» بأودز 4.39. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+         },
+         {
+          "k": "careful",
+          "v": 0,
+          "c": 0.772,
+          "t": "احتمالها 77%، مش سيئة بس مش مريحة. وكمان في إشارة ضدها. بحطها بس بقسيمة صغيرة."
+         },
+         {
+          "k": "logic",
+          "v": 1,
+          "c": 0.772,
+          "t": "بالأرقام: 5 من 6 إشارات معه. نموذج الأهداف بيعطيه 89% والسوق 74%. ⁨AS Roma⁩ على أرضه هالموسم: فاز 6 من 7 وخسر 0 بس."
+         }
+        ],
+        "j": [
+         {
+          "k": "evidence",
+          "v": 1,
+          "best": "logic",
+          "t": "الأرقام بتدعم التوقع، وأقوى كلام كان كلام المنطقي لأنه مبني على إحصائيات مش على عواطف."
+         },
+         {
+          "k": "risk",
+          "v": 0,
+          "best": "careful",
+          "t": "المخاطرة متوسطة: احتمال الخيبة 23%. المتحفظ والمتشائم معهم حق يحذّروا."
+         },
+         {
+          "k": "market",
+          "v": 0,
+          "best": "logic",
+          "t": "الفلوس مقسومة: 1 من 2 مع التوقع."
+         }
+        ],
+        "q": {
+         "v": 0,
+         "best": "logic",
+         "t": "الصافي: بحذر. ⁨AS Roma⁩ ما بيخسر باحتمال 77%، بس مش للقسيمة الآمنة. المخاطرة متوسطة: احتمال الخيبة 23%. المتحفظ والمتشائم معهم حق يحذّروا.",
+         "score": 0.408
+        }
+       },
+       "espn": {
+        "s": "soccer",
+        "l": "ita.1",
+        "id": "401874813",
+        "sw": false
+       },
+       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+       "live": {
+        "state": "pre",
+        "detail": "Scheduled",
+        "score": null
+       }
+      }
+     ],
+     "prob": 0.3943,
+     "fair_odds": 2.54,
+     "result": "pending"
+    },
+    {
+     "kind": "risky",
+     "legs": [
+      {
+       "id": "fc73f0c76cc7c7d2a4c371486578dddd|double_chance|Brentford|None|None",
+       "event_id": "fc73f0c76cc7c7d2a4c371486578dddd",
+       "sport_key": "soccer_epl",
+       "group": "soccer",
+       "league": "EPL",
+       "home": "Brentford",
+       "away": "Newcastle United",
+       "commence_time": "2026-12-19T12:30:00Z",
+       "market": "double_chance",
+       "name": "Brentford",
+       "point": null,
+       "description": null,
+       "market_prob": 0.733,
+       "sharp_prob": 0.7382,
+       "prob": 0.7454,
+       "books": 25,
+       "result": "pending",
+       "score": null,
+       "movement": -0.0047,
+       "model_prob": 0.7962,
+       "support": 4,
+       "signals": 5,
+       "reasons": [
+        "25 شركة أودز بتعطيه بالمتوسط 73% بعد ما شلنا هامشها",
+        "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 74%",
+        "نموذجنا الإحصائي بيعطيه 80% (متوقع 1.7 أهداف لـ⁨Brentford⁩ و0.9 لـ⁨Newcastle United⁩)",
+        "⁨Brentford⁩ على أرضه هالموسم: فاز 4 من 8 وخسر 1 بس",
+        "⁨Brentford⁩ بالمركز 5 (25 نقطة)، و⁨Newcastle United⁩ بالمركز 10 (22 نقطة)"
+       ],
+       "warnings": [
+        "⁨Newcastle United⁩ قوي برّا أرضه: فاز 4 من 7"
+       ],
+       "eligible": true,
+       "prob_raw": 0.7454,
+       "panel": {
+        "p": [
+         {
+          "k": "fan",
+          "v": 1,
+          "c": 0.865,
+          "t": "⁨Brentford⁩ ما في منه! ⁨Brentford⁩ على أرضه هالموسم: فاز 4 من 8 وخسر 1 بس. يا عمي ⁨Brentford⁩ ما بيخسر مضمونة، أنا بعطيها 87%."
+         },
+         {
+          "k": "pessimist",
+          "v": -1,
+          "c": 0.255,
+          "t": "دايماً في مشكلة: ⁨Newcastle United⁩ قوي برّا أرضه: فاز 4 من 7. وفوق هيك، احتمال إنها تخيب 25%، يعني تقريباً مرة من كل 4."
+         },
+         {
+          "k": "dreamer",
+          "v": -1,
+          "c": 0.255,
+          "t": "شو بدي بـ«⁨Brentford⁩ ما بيخسر» وأودزها 1.34؟ أنا رايح على «فوز ⁨Newcastle United⁩» بأودز 3.93. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+         },
+         {
+          "k": "careful",
+          "v": 0,
+          "c": 0.745,
+          "t": "احتمالها 75%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
+         },
+         {
+          "k": "logic",
+          "v": 1,
+          "c": 0.745,
+          "t": "بالأرقام: 4 من 5 إشارات معه. نموذج الأهداف بيعطيه 80% والسوق 73%. ⁨Brentford⁩ على أرضه هالموسم: فاز 4 من 8 وخسر 1 بس."
+         }
+        ],
+        "j": [
+         {
+          "k": "evidence",
+          "v": 1,
+          "best": "logic",
+          "t": "الأرقام بتدعم التوقع، وأقوى كلام كان كلام المنطقي لأنه مبني على إحصائيات مش على عواطف."
+         },
+         {
+          "k": "risk",
+          "v": 0,
+          "best": "careful",
+          "t": "المخاطرة متوسطة: احتمال الخيبة 25%. المتحفظ والمتشائم معهم حق يحذّروا."
+         },
+         {
+          "k": "market",
+          "v": 1,
+          "best": "logic",
+          "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+         }
+        ],
+        "q": {
+         "v": 1,
+         "best": "logic",
+         "t": "الصافي: مع. ⁨Brentford⁩ ما بيخسر باحتمال 75%. أقنعني كلام المنطقي، والحكام متفقين إنه التوقع مسنود.",
+         "score": 0.714
+        }
+       },
+       "espn": {
+        "s": "soccer",
+        "l": "eng.1",
+        "id": "401879203",
+        "sw": false
+       },
+       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+       "live": {
+        "state": "pre",
+        "detail": "Scheduled",
+        "score": null
+       }
+      },
+      {
+       "id": "b857ec611e5bcede079ed808e01ddc22|double_chance|No Draw|None|None",
+       "event_id": "b857ec611e5bcede079ed808e01ddc22",
+       "sport_key": "soccer_italy_serie_a",
+       "group": "soccer",
+       "league": "Serie A - Italy",
+       "home": "Sassuolo",
+       "away": "Parma",
+       "commence_time": "2026-12-19T14:00:00Z",
+       "market": "double_chance",
+       "name": "No Draw",
+       "point": null,
+       "description": null,
+       "market_prob": 0.7402,
+       "sharp_prob": 0.7414,
+       "prob": 0.7398,
+       "books": 25,
+       "result": "pending",
+       "score": null,
+       "movement": -0.0003,
+       "model_prob": 0.7343,
+       "support": 3,
+       "signals": 3,
+       "reasons": [
+        "25 شركة أودز بتعطيه بالمتوسط 74% بعد ما شلنا هامشها",
+        "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 74%",
+        "نموذجنا الإحصائي بيعطيه 73% (متوقع 1.6 أهداف لـ⁨Sassuolo⁩ و1.3 لـ⁨Parma⁩)",
+        "التعادل قليل عند الفريقين: 5 تعادلات من 30 مباراة"
+       ],
+       "warnings": [],
+       "eligible": true,
+       "prob_raw": 0.7398,
+       "panel": {
+        "p": [
+         {
+          "k": "fan",
+          "v": 1,
+          "c": 0.86,
+          "t": "هاي المباراة رح تولّع! ما في تعادل أكيد. التعادل قليل عند الفريقين: 5 تعادلات من 30 مباراة."
+         },
+         {
+          "k": "pessimist",
+          "v": 0,
+          "c": 0.26,
+          "t": "ماشي، كل شي شكله تمام. بس احتمال إنها تخيب 26%، يعني مرة من كل 4، وأنا دايماً بطلع بهديك المرة."
+         },
+         {
+          "k": "dreamer",
+          "v": -1,
+          "c": 0.26,
+          "t": "شو بدي بـ«ما في تعادل» وأودزها 1.35؟ أنا رايح على «تعادل» بأودز 3.84. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+         },
+         {
+          "k": "careful",
+          "v": 0,
+          "c": 0.74,
+          "t": "احتمالها 74%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
+         },
+         {
+          "k": "logic",
+          "v": 1,
+          "c": 0.74,
+          "t": "بالأرقام: 3 من 3 إشارات معه. نموذج الأهداف بيعطيه 73% والسوق 74%. التعادل قليل عند الفريقين: 5 تعادلات من 30 مباراة."
+         }
+        ],
+        "j": [
+         {
+          "k": "evidence",
+          "v": 1,
+          "best": "logic",
+          "t": "الأرقام بتدعم التوقع، وأقوى كلام كان كلام المنطقي لأنه مبني على إحصائيات مش على عواطف."
+         },
+         {
+          "k": "risk",
+          "v": 0,
+          "best": "careful",
+          "t": "المخاطرة متوسطة: احتمال الخيبة 26%. المتحفظ والمتشائم معهم حق يحذّروا."
+         },
+         {
+          "k": "market",
+          "v": 1,
+          "best": "logic",
+          "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+         }
+        ],
+        "q": {
+         "v": 1,
+         "best": "logic",
+         "t": "الصافي: مع. ما في تعادل باحتمال 74%. أقنعني كلام المنطقي، والحكام متفقين إنه التوقع مسنود.",
+         "score": 0.758
+        }
+       },
+       "espn": {
+        "s": "soccer",
+        "l": "ita.1",
+        "id": "401874973",
+        "sw": false
+       },
+       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
+       "live": {
+        "state": "pre",
+        "detail": "Scheduled",
+        "score": null
+       }
+      },
+      {
+       "id": "3e1b08cd98612c721defb58a375b1920|double_chance|No Draw|None|None",
+       "event_id": "3e1b08cd98612c721defb58a375b1920",
+       "sport_key": "soccer_spain_la_liga",
+       "group": "soccer",
+       "league": "La Liga - Spain",
+       "home": "Valencia",
+       "away": "Espanyol",
+       "commence_time": "2026-12-19T15:15:00Z",
+       "market": "double_chance",
+       "name": "No Draw",
+       "point": null,
+       "description": null,
+       "market_prob": 0.7122,
+       "sharp_prob": 0.7079,
+       "prob": 0.7114,
+       "books": 21,
+       "result": "pending",
+       "score": null,
+       "movement": -0.0023,
+       "model_prob": 0.7192,
+       "support": 2,
+       "signals": 3,
+       "reasons": [
+        "21 شركة أودز بتعطيه بالمتوسط 71% بعد ما شلنا هامشها",
+        "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 71%",
+        "نموذجنا الإحصائي بيعطيه 72% (متوقع 0.7 أهداف لـ⁨Valencia⁩ و1.5 لـ⁨Espanyol⁩)"
+       ],
+       "warnings": [
+        "الفريقين بيتعادلوا كثير: 11 من 32"
+       ],
+       "eligible": true,
+       "prob_raw": 0.7114,
+       "panel": {
+        "p": [
+         {
+          "k": "fan",
+          "v": 1,
+          "c": 0.831,
+          "t": "هاي المباراة رح تولّع! ما في تعادل أكيد. 21 شركة أودز بتعطيه بالمتوسط 71% بعد ما شلنا هامشها."
+         },
+         {
+          "k": "pessimist",
+          "v": -1,
+          "c": 0.289,
+          "t": "دايماً في مشكلة: الفريقين بيتعادلوا كثير: 11 من 32. وفوق هيك، احتمال إنها تخيب 29%، يعني تقريباً مرة من كل 3."
+         },
+         {
+          "k": "dreamer",
+          "v": -1,
+          "c": 0.289,
+          "t": "شو بدي بـ«ما في تعادل» وأودزها 1.41؟ أنا رايح على «تعادل» بأودز 3.47. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+         },
+         {
+          "k": "careful",
+          "v": 0,
+          "c": 0.711,
+          "t": "احتمالها 71%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
+         },
+         {
+          "k": "logic",
+          "v": 1,
+          "c": 0.711,
+          "t": "بالأرقام: 2 من 3 إشارات معه. نموذج الأهداف بيعطيه 72% والسوق 71%."
+         }
+        ],
+        "j": [
+         {
+          "k": "evidence",
+          "v": 1,
+          "best": "logic",
+          "t": "الأرقام بتدعم التوقع، وأقوى كلام كان كلام المنطقي لأنه مبني على إحصائيات مش على عواطف."
+         },
+         {
+          "k": "risk",
+          "v": 0,
+          "best": "careful",
+          "t": "المخاطرة متوسطة: احتمال الخيبة 29%. المتحفظ والمتشائم معهم حق يحذّروا."
+         },
+         {
+          "k": "market",
+          "v": 1,
+          "best": "logic",
+          "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+         }
+        ],
+        "q": {
+         "v": 1,
+         "best": "logic",
+         "t": "الصافي: مع. ما في تعادل باحتمال 71%. أقنعني كلام المنطقي، والحكام متفقين إنه التوقع مسنود.",
+         "score": 0.712
+        }
+       },
+       "espn": {
+        "s": "soccer",
+        "l": "esp.1",
+        "id": "401882757",
+        "sw": false
+       },
+       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+       "live": {
+        "state": "pre",
+        "detail": "Scheduled",
+        "score": null
+       }
+      },
+      {
+       "id": "63ec986b44f57f7b3ac8236fcb1f5436|double_chance|No Draw|None|None",
+       "event_id": "63ec986b44f57f7b3ac8236fcb1f5436",
+       "sport_key": "soccer_italy_serie_a",
+       "group": "soccer",
+       "league": "Serie A - Italy",
+       "home": "AC Milan",
+       "away": "Como",
+       "commence_time": "2026-12-19T17:00:00Z",
+       "market": "double_chance",
+       "name": "No Draw",
+       "point": null,
+       "description": null,
+       "market_prob": 0.7274,
+       "sharp_prob": 0.7271,
+       "prob": 0.734,
+       "books": 25,
+       "result": "pending",
+       "score": null,
+       "movement": 0.0,
+       "model_prob": 0.7702,
+       "support": 3,
+       "signals": 3,
+       "reasons": [
+        "25 شركة أودز بتعطيه بالمتوسط 73% بعد ما شلنا هامشها",
+        "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 73%",
+        "نموذجنا الإحصائي بيعطيه 77% (متوقع 2.0 أهداف لـ⁨AC Milan⁩ و1.3 لـ⁨Como⁩)",
+        "التعادل قليل عند الفريقين: 6 تعادلات من 30 مباراة"
+       ],
+       "warnings": [],
+       "eligible": true,
+       "prob_raw": 0.734,
+       "panel": {
+        "p": [
+         {
+          "k": "fan",
+          "v": 1,
+          "c": 0.854,
+          "t": "هاي المباراة رح تولّع! ما في تعادل أكيد. التعادل قليل عند الفريقين: 6 تعادلات من 30 مباراة."
+         },
+         {
+          "k": "pessimist",
+          "v": 0,
+          "c": 0.266,
+          "t": "ماشي، كل شي شكله تمام. بس احتمال إنها تخيب 27%، يعني مرة من كل 4، وأنا دايماً بطلع بهديك المرة."
+         },
+         {
+          "k": "dreamer",
+          "v": -1,
+          "c": 0.266,
+          "t": "شو بدي بـ«ما في تعادل» وأودزها 1.36؟ أنا رايح على «تعادل» بأودز 3.76. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+         },
+         {
+          "k": "careful",
+          "v": 0,
+          "c": 0.734,
+          "t": "احتمالها 73%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
+         },
+         {
+          "k": "logic",
+          "v": 1,
+          "c": 0.734,
+          "t": "بالأرقام: 3 من 3 إشارات معه. نموذج الأهداف بيعطيه 77% والسوق 73%. التعادل قليل عند الفريقين: 6 تعادلات من 30 مباراة."
+         }
+        ],
+        "j": [
+         {
+          "k": "evidence",
+          "v": 1,
+          "best": "logic",
+          "t": "الأرقام بتدعم التوقع، وأقوى كلام كان كلام المنطقي لأنه مبني على إحصائيات مش على عواطف."
+         },
+         {
+          "k": "risk",
+          "v": 0,
+          "best": "careful",
+          "t": "المخاطرة متوسطة: احتمال الخيبة 27%. المتحفظ والمتشائم معهم حق يحذّروا."
+         },
+         {
+          "k": "market",
+          "v": 1,
+          "best": "logic",
+          "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+         }
+        ],
+        "q": {
+         "v": 1,
+         "best": "logic",
+         "t": "الصافي: مع. ما في تعادل باحتمال 73%. أقنعني كلام المنطقي، والحكام متفقين إنه التوقع مسنود.",
+         "score": 0.758
+        }
+       },
+       "espn": {
+        "s": "soccer",
+        "l": "ita.1",
+        "id": "401875044",
+        "sw": false
+       },
+       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+       "live": {
+        "state": "pre",
+        "detail": "Scheduled",
+        "score": null
+       }
+      },
+      {
+       "id": "031ed5df797e224f00ff459e454c7013|double_chance|No Draw|None|None",
+       "event_id": "031ed5df797e224f00ff459e454c7013",
+       "sport_key": "soccer_spain_la_liga",
+       "group": "soccer",
+       "league": "La Liga - Spain",
+       "home": "CA Osasuna",
+       "away": "Villarreal",
+       "commence_time": "2026-12-19T17:30:00Z",
+       "market": "double_chance",
+       "name": "No Draw",
+       "point": null,
+       "description": null,
+       "market_prob": 0.7343,
+       "sharp_prob": 0.7352,
+       "prob": 0.7267,
+       "books": 21,
+       "result": "pending",
+       "score": null,
+       "movement": 0.0012,
+       "model_prob": 0.6782,
+       "support": 2,
+       "signals": 3,
+       "reasons": [
+        "21 شركة أودز بتعطيه بالمتوسط 73% بعد ما شلنا هامشها",
+        "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 74%",
+        "التعادل قليل عند الفريقين: 7 تعادلات من 32 مباراة"
+       ],
+       "warnings": [
+        "نموذجنا الإحصائي أقل تفاؤلاً: 68% (متوقع 1.1 أهداف لـ⁨CA Osasuna⁩ و1.0 لـ⁨Villarreal⁩)"
+       ],
+       "eligible": true,
+       "prob_raw": 0.7267,
+       "panel": {
+        "p": [
+         {
+          "k": "fan",
+          "v": 1,
+          "c": 0.847,
+          "t": "هاي المباراة رح تولّع! ما في تعادل أكيد. التعادل قليل عند الفريقين: 7 تعادلات من 32 مباراة."
+         },
+         {
+          "k": "pessimist",
+          "v": -1,
+          "c": 0.273,
+          "t": "دايماً في مشكلة: نموذجنا الإحصائي أقل تفاؤلاً: 68% (متوقع 1.1 أهداف لـ⁨CA Osasuna⁩ و1.0 لـ⁨Villarreal⁩). وفوق هيك، احتمال إنها تخيب 27%، يعني تقريباً مرة من كل 4."
+         },
+         {
+          "k": "dreamer",
+          "v": -1,
+          "c": 0.273,
+          "t": "شو بدي بـ«ما في تعادل» وأودزها 1.38؟ أنا رايح على «تعادل» بأودز 3.66. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+         },
+         {
+          "k": "careful",
+          "v": 0,
+          "c": 0.727,
+          "t": "احتمالها 73%، مش سيئة بس مش مريحة. وكمان في إشارة ضدها. بحطها بس بقسيمة صغيرة."
+         },
+         {
+          "k": "logic",
+          "v": 0,
+          "c": 0.727,
+          "t": "بالأرقام: 2 من 3 إشارات معه. نموذج الأهداف بيعطيه 68% والسوق 73%. التعادل قليل عند الفريقين: 7 تعادلات من 32 مباراة."
+         }
+        ],
+        "j": [
+         {
+          "k": "evidence",
+          "v": 0,
+          "best": "logic",
+          "t": "الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة."
+         },
+         {
+          "k": "risk",
+          "v": 0,
+          "best": "careful",
+          "t": "المخاطرة متوسطة: احتمال الخيبة 27%. المتحفظ والمتشائم معهم حق يحذّروا."
+         },
+         {
+          "k": "market",
+          "v": 1,
+          "best": "logic",
+          "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+         }
+        ],
+        "q": {
+         "v": 0,
+         "best": "logic",
+         "t": "الصافي: بحذر. ما في تعادل باحتمال 73%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
+         "score": 0.266
+        }
+       },
+       "espn": {
+        "s": "soccer",
+        "l": "esp.1",
+        "id": "401882760",
+        "sw": false
+       },
+       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+       "live": {
+        "state": "pre",
+        "detail": "Scheduled",
+        "score": null
+       }
+      }
+     ],
+     "prob": 0.2093,
+     "fair_odds": 4.78,
+     "result": "pending"
     }
    ]
   }
