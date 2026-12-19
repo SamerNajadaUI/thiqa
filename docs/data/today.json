@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "generated_at": "2026-12-18T07:07:19Z",
- "updated_at": "2026-12-18T23:01:42Z",
+ "updated_at": "2026-12-19T02:34:00Z",
  "demo": false,
  "coupons": [
   {
@@ -514,9 +514,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
      "live": {
-      "state": "pre",
-      "detail": "12/18 - 7:30 PM EST",
-      "score": null
+      "state": "in",
+      "detail": "8:24 - 4th",
+      "score": "129-99"
      }
     },
     {
@@ -619,9 +619,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
      "live": {
-      "state": "pre",
-      "detail": "12/18 - 8:00 PM EST",
-      "score": null
+      "state": "in",
+      "detail": "8:20 - 3rd",
+      "score": "54-54"
      }
     }
    ],
@@ -850,9 +850,9 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
    "live": {
-    "state": "pre",
-    "detail": "12/18 - 7:30 PM EST",
-    "score": null
+    "state": "in",
+    "detail": "8:24 - 4th",
+    "score": "129-99"
    }
   },
   {
@@ -956,9 +956,9 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
    "live": {
-    "state": "pre",
-    "detail": "12/18 - 8:00 PM EST",
-    "score": null
+    "state": "in",
+    "detail": "8:20 - 3rd",
+    "score": "54-54"
    }
   },
   {
@@ -1358,9 +1358,9 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
    "live": {
-    "state": "pre",
-    "detail": "12/18 - 8:00 PM EST",
-    "score": null
+    "state": "in",
+    "detail": "7:19 - 3rd",
+    "score": "74-60"
    }
   },
   {
@@ -1464,9 +1464,9 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
    "live": {
-    "state": "pre",
-    "detail": "12/18 - 8:00 PM EST",
-    "score": null
+    "state": "in",
+    "detail": "7:19 - 3rd",
+    "score": "66-74"
    }
   },
   {
@@ -1486,8 +1486,8 @@
    "sharp_prob": 0.6944,
    "prob": 0.6693,
    "books": 24,
-   "result": "pending",
-   "score": null,
+   "result": "miss",
+   "score": "108-105",
    "model_prob": null,
    "support": 1,
    "signals": 1,
@@ -1570,9 +1570,9 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
    "live": {
-    "state": "pre",
-    "detail": "12/18 - 7:00 PM EST",
-    "score": null
+    "state": "post",
+    "detail": "Final",
+    "score": "108-105"
    }
   },
   {
@@ -1676,9 +1676,9 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
    "live": {
-    "state": "pre",
-    "detail": "12/18 - 8:00 PM EST",
-    "score": null
+    "state": "in",
+    "detail": "5:18 - 3rd",
+    "score": "65-79"
    }
   }
  ],
