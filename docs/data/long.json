@@ -561,8 +561,8 @@
     "sharp_prob": 0.7271,
     "prob": 0.734,
     "books": 25,
-    "result": "pending",
-    "score": null,
+    "result": "miss",
+    "score": "1-1",
     "movement": 0.0,
     "model_prob": 0.7702,
     "support": 3,
@@ -645,8 +645,8 @@
      "sw": false
     },
     "live": {
-     "state": "in",
-     "detail": "83'",
+     "state": "post",
+     "detail": "FT",
      "score": "1-1"
     }
    },
@@ -667,8 +667,8 @@
     "sharp_prob": 0.7571,
     "prob": 0.7551,
     "books": 25,
-    "result": "pending",
-    "score": null,
+    "result": "hit",
+    "score": "2-1",
     "movement": -0.0076,
     "model_prob": 0.7564,
     "support": 5,
@@ -753,9 +753,9 @@
      "sw": false
     },
     "live": {
-     "state": "in",
-     "detail": "59'",
-     "score": "1-1"
+     "state": "post",
+     "detail": "FT",
+     "score": "2-1"
     }
    },
    {
@@ -775,8 +775,8 @@
     "sharp_prob": 0.7305,
     "prob": 0.7476,
     "books": 25,
-    "result": "pending",
-    "score": null,
+    "result": "hit",
+    "score": "0-3",
     "movement": 0.0008,
     "model_prob": 0.8226,
     "support": 3,
@@ -851,7 +851,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+    "espn": {
+     "s": "soccer",
+     "l": "ita.1",
+     "id": "401874813",
+     "sw": false
+    },
+    "live": {
+     "state": "post",
+     "detail": "FT",
+     "score": "0-3"
+    }
    },
    {
     "id": "c12d606772a0fb6a8391f1fb99b89f91|double_chance|No Draw|None|None",
@@ -870,8 +881,8 @@
     "sharp_prob": 0.9137,
     "prob": 0.9075,
     "books": 21,
-    "result": "pending",
-    "score": null,
+    "result": "hit",
+    "score": "3-0",
     "movement": -0.0089,
     "model_prob": 0.9084,
     "support": 3,
@@ -946,7 +957,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+    "espn": {
+     "s": "soccer",
+     "l": "esp.1",
+     "id": "401882762",
+     "sw": false
+    },
+    "live": {
+     "state": "post",
+     "detail": "FT",
+     "score": "3-0"
+    }
    },
    {
     "id": "14c4687a6704cdfd2e1fbec6e1830d9d|double_chance|No Draw|None|None",
