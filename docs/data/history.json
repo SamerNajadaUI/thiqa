@@ -36528,8 +36528,8 @@
      "sharp_prob": 0.8401,
      "prob": 0.8013,
      "books": 24,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "119-107",
      "model_prob": null,
      "support": 1,
      "signals": 1,
@@ -36612,9 +36612,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
      "live": {
-      "state": "pre",
-      "detail": "12/20 - 6:00 PM EST",
-      "score": null
+      "state": "post",
+      "detail": "Final",
+      "score": "119-107"
      }
     },
     {
@@ -37176,8 +37176,8 @@
      "sharp_prob": 0.7863,
      "prob": 0.7502,
      "books": 24,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "96-109",
      "model_prob": null,
      "support": 1,
      "signals": 1,
@@ -37260,9 +37260,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
      "live": {
-      "state": "pre",
-      "detail": "12/20 - 7:00 PM EST",
-      "score": null
+      "state": "post",
+      "detail": "Final",
+      "score": "96-109"
      }
     }
    ],
@@ -37736,8 +37736,8 @@
        "sharp_prob": 0.8401,
        "prob": 0.8013,
        "books": 24,
-       "result": "pending",
-       "score": null,
+       "result": "hit",
+       "score": "119-107",
        "model_prob": null,
        "support": 1,
        "signals": 1,
@@ -37819,9 +37819,9 @@
        "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
        "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
        "live": {
-        "state": "pre",
-        "detail": "12/20 - 6:00 PM EST",
-        "score": null
+        "state": "post",
+        "detail": "Final",
+        "score": "119-107"
        }
       },
       {
@@ -37841,8 +37841,8 @@
        "sharp_prob": 0.7863,
        "prob": 0.7502,
        "books": 24,
-       "result": "pending",
-       "score": null,
+       "result": "hit",
+       "score": "96-109",
        "model_prob": null,
        "support": 1,
        "signals": 1,
@@ -37924,15 +37924,15 @@
        "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
        "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
        "live": {
-        "state": "pre",
-        "detail": "12/20 - 7:00 PM EST",
-        "score": null
+        "state": "post",
+        "detail": "Final",
+        "score": "96-109"
        }
       }
      ],
      "prob": 0.3957,
      "fair_odds": 2.53,
-     "result": "pending"
+     "result": "won"
     },
     {
      "kind": "risky",
@@ -38272,8 +38272,8 @@
        "sharp_prob": 0.7157,
        "prob": 0.6845,
        "books": 24,
-       "result": "pending",
-       "score": null,
+       "result": "hit",
+       "score": "119-115",
        "model_prob": null,
        "support": 1,
        "signals": 1,
@@ -38355,9 +38355,9 @@
        "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
        "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
        "live": {
-        "state": "pre",
-        "detail": "12/20 - 6:00 PM EST",
-        "score": null
+        "state": "post",
+        "detail": "Final",
+        "score": "119-115"
        }
       },
       {
@@ -38460,9 +38460,9 @@
        "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
        "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
        "live": {
-        "state": "pre",
-        "detail": "12/20 - 8:00 PM EST",
-        "score": null
+        "state": "in",
+        "detail": "8:06 - 3rd",
+        "score": "80-78"
        }
       }
      ],
