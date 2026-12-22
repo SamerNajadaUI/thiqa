@@ -37338,8 +37338,8 @@
      "sharp_prob": 0.872,
      "prob": 0.8383,
      "books": 24,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "118-103",
      "model_prob": null,
      "support": 1,
      "signals": 1,
@@ -37422,9 +37422,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
      "live": {
-      "state": "in",
-      "detail": "8:10 - 2nd",
-      "score": "38-26"
+      "state": "post",
+      "detail": "Final",
+      "score": "118-103"
      }
     },
     {
@@ -37444,8 +37444,8 @@
      "sharp_prob": 0.8013,
      "prob": 0.773,
      "books": 25,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "136-103",
      "model_prob": null,
      "support": 1,
      "signals": 1,
@@ -37528,9 +37528,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
      "live": {
-      "state": "in",
-      "detail": "4:27 - 3rd",
-      "score": "95-68"
+      "state": "post",
+      "detail": "Final",
+      "score": "136-103"
      }
     },
     {
@@ -37871,8 +37871,8 @@
      "sharp_prob": 0.7746,
      "prob": 0.7434,
      "books": 24,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "109-108",
      "model_prob": null,
      "support": 1,
      "signals": 1,
@@ -37955,9 +37955,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
      "live": {
-      "state": "pre",
-      "detail": "12/21 - 10:00 PM EST",
-      "score": null
+      "state": "post",
+      "detail": "Final",
+      "score": "109-108"
      }
     },
     {
@@ -37977,8 +37977,8 @@
      "sharp_prob": 0.7519,
      "prob": 0.7207,
      "books": 25,
-     "result": "pending",
-     "score": null,
+     "result": "miss",
+     "score": "113-119",
      "model_prob": null,
      "support": 1,
      "signals": 1,
@@ -38061,9 +38061,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
      "live": {
-      "state": "in",
-      "detail": "7:59 - 2nd",
-      "score": "36-45"
+      "state": "post",
+      "detail": "Final",
+      "score": "113-119"
      }
     },
     {
@@ -38083,8 +38083,8 @@
      "sharp_prob": 0.751,
      "prob": 0.7185,
      "books": 24,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "88-126",
      "model_prob": null,
      "support": 1,
      "signals": 1,
@@ -38167,9 +38167,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
      "live": {
-      "state": "pre",
-      "detail": "12/21 - 10:30 PM EST",
-      "score": null
+      "state": "post",
+      "detail": "Final",
+      "score": "88-126"
      }
     },
     {
@@ -38189,8 +38189,8 @@
      "sharp_prob": 0.7187,
      "prob": 0.6949,
      "books": 25,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "128-122",
      "model_prob": null,
      "support": 1,
      "signals": 1,
@@ -38273,9 +38273,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
      "live": {
-      "state": "in",
-      "detail": "Halftime",
-      "score": "65-53"
+      "state": "post",
+      "detail": "Final",
+      "score": "128-122"
      }
     }
    ],
@@ -38625,8 +38625,8 @@
        "sharp_prob": 0.872,
        "prob": 0.8383,
        "books": 24,
-       "result": "pending",
-       "score": null,
+       "result": "hit",
+       "score": "118-103",
        "model_prob": null,
        "support": 1,
        "signals": 1,
@@ -38708,15 +38708,233 @@
        "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
        "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
        "live": {
-        "state": "in",
-        "detail": "8:10 - 2nd",
-        "score": "38-26"
+        "state": "post",
+        "detail": "Final",
+        "score": "118-103"
        }
       }
      ],
      "prob": 0.4038,
      "fair_odds": 2.48,
      "result": "lost"
+    },
+    {
+     "kind": "risky",
+     "legs": [],
+     "prob": null,
+     "fair_odds": null,
+     "result": "none"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "top": [
+    {
+     "id": "fefcc68daf077b1c22ba86778802d7a4|h2h|Olympiacos|None|None",
+     "event_id": "fefcc68daf077b1c22ba86778802d7a4",
+     "sport_key": "basketball_euroleague",
+     "group": "basketball",
+     "league": "Basketball Euroleague",
+     "home": "FC Bayern München",
+     "away": "Olympiacos",
+     "commence_time": "2026-12-22T19:00:00Z",
+     "market": "h2h",
+     "name": "Olympiacos",
+     "point": null,
+     "description": null,
+     "market_prob": 0.7056,
+     "sharp_prob": 0.7203,
+     "prob": 0.6896,
+     "books": 20,
+     "result": "pending",
+     "score": null,
+     "movement": 0.0121,
+     "model_prob": null,
+     "support": 2,
+     "signals": 2,
+     "reasons": [
+      "20 شركة أودز بتعطيه بالمتوسط 71% بعد ما شلنا هامشها",
+      "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 72%",
+      "احتماله ارتفع 1.2 نقطة خلال آخر 24 ساعة، يعني في فلوس كبيرة دخلت عليه"
+     ],
+     "warnings": [
+      "سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 3.3%"
+     ],
+     "eligible": true,
+     "prob_raw": 0.7129,
+     "panel": {
+      "p": [
+       {
+        "k": "fan",
+        "v": 1,
+        "c": 0.81,
+        "t": "⁨Olympiacos⁩ ما في منه! 20 شركة أودز بتعطيه بالمتوسط 71% بعد ما شلنا هامشها. يا عمي فوز ⁨Olympiacos⁩ مضمونة، أنا بعطيها 81%."
+       },
+       {
+        "k": "pessimist",
+        "v": -1,
+        "c": 0.31,
+        "t": "دايماً في مشكلة: سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 3.3%. وفوق هيك، احتمال إنها تخيب 31%، يعني تقريباً مرة من كل 3."
+       },
+       {
+        "k": "dreamer",
+        "v": -1,
+        "c": 0.31,
+        "t": "شو بدي بـ«فوز ⁨Olympiacos⁩» وأودزها 1.45؟ أنا رايح على «فوز ⁨FC Bayern München⁩» بأودز 3.22. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+       },
+       {
+        "k": "careful",
+        "v": 0,
+        "c": 0.69,
+        "t": "احتمالها 69%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
+       },
+       {
+        "k": "logic",
+        "v": 0,
+        "c": 0.69,
+        "t": "بالأرقام: 2 من 2 إشارات معه. السوق بيعطيه 71%، والشركات الأدق 72%."
+       }
+      ],
+      "j": [
+       {
+        "k": "evidence",
+        "v": 0,
+        "best": "logic",
+        "t": "الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة."
+       },
+       {
+        "k": "risk",
+        "v": 0,
+        "best": "careful",
+        "t": "المخاطرة متوسطة: احتمال الخيبة 31%. المتحفظ والمتشائم معهم حق يحذّروا."
+       },
+       {
+        "k": "market",
+        "v": 0,
+        "best": "logic",
+        "t": "الفلوس مقسومة: 2 من 2 مع التوقع."
+       }
+      ],
+      "q": {
+       "v": 0,
+       "best": "logic",
+       "t": "الصافي: بحذر. فوز ⁨Olympiacos⁩ باحتمال 69%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
+       "score": -0.032
+      }
+     },
+     "rank": 1
+    },
+    {
+     "id": "7d7ff9b58a987edf730a121291b703f5|h2h|Fenerbahce SK|None|None",
+     "event_id": "7d7ff9b58a987edf730a121291b703f5",
+     "sport_key": "basketball_euroleague",
+     "group": "basketball",
+     "league": "Basketball Euroleague",
+     "home": "Beşiktaş J.K.",
+     "away": "Fenerbahce SK",
+     "commence_time": "2026-12-22T17:00:00Z",
+     "market": "h2h",
+     "name": "Fenerbahce SK",
+     "point": null,
+     "description": null,
+     "market_prob": 0.6835,
+     "sharp_prob": 0.6944,
+     "prob": 0.6664,
+     "books": 21,
+     "result": "pending",
+     "score": null,
+     "movement": 0.1234,
+     "model_prob": null,
+     "support": 2,
+     "signals": 2,
+     "reasons": [
+      "21 شركة أودز بتعطيه بالمتوسط 68% بعد ما شلنا هامشها",
+      "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 69%",
+      "احتماله ارتفع 12.3 نقطة خلال آخر 24 ساعة، يعني في فلوس كبيرة دخلت عليه"
+     ],
+     "warnings": [
+      "سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 3.3%"
+     ],
+     "eligible": true,
+     "prob_raw": 0.6889,
+     "panel": {
+      "p": [
+       {
+        "k": "fan",
+        "v": 1,
+        "c": 0.786,
+        "t": "⁨Fenerbahce SK⁩ ما في منه! 21 شركة أودز بتعطيه بالمتوسط 68% بعد ما شلنا هامشها. يا عمي فوز ⁨Fenerbahce SK⁩ مضمونة، أنا بعطيها 79%."
+       },
+       {
+        "k": "pessimist",
+        "v": -1,
+        "c": 0.334,
+        "t": "دايماً في مشكلة: سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 3.3%. وفوق هيك، احتمال إنها تخيب 33%، يعني تقريباً مرة من كل 3."
+       },
+       {
+        "k": "dreamer",
+        "v": -1,
+        "c": 0.334,
+        "t": "شو بدي بـ«فوز ⁨Fenerbahce SK⁩» وأودزها 1.50؟ أنا رايح على «فوز ⁨Beşiktaş J.K.⁩» بأودز 3.00. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+       },
+       {
+        "k": "careful",
+        "v": 0,
+        "c": 0.666,
+        "t": "احتمالها 67%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
+       },
+       {
+        "k": "logic",
+        "v": 0,
+        "c": 0.666,
+        "t": "بالأرقام: 2 من 2 إشارات معه. السوق بيعطيه 68%، والشركات الأدق 69%."
+       }
+      ],
+      "j": [
+       {
+        "k": "evidence",
+        "v": 0,
+        "best": "logic",
+        "t": "الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة."
+       },
+       {
+        "k": "risk",
+        "v": 0,
+        "best": "careful",
+        "t": "المخاطرة متوسطة: احتمال الخيبة 33%. المتحفظ والمتشائم معهم حق يحذّروا."
+       },
+       {
+        "k": "market",
+        "v": 0,
+        "best": "logic",
+        "t": "الفلوس مقسومة: 2 من 2 مع التوقع."
+       }
+      ],
+      "q": {
+       "v": 0,
+       "best": "logic",
+       "t": "الصافي: بحذر. فوز ⁨Fenerbahce SK⁩ باحتمال 67%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
+       "score": -0.032
+      }
+     },
+     "rank": 2
+    }
+   ],
+   "coupons": [
+    {
+     "kind": "safe",
+     "legs": [],
+     "prob": null,
+     "fair_odds": null,
+     "result": "none"
+    },
+    {
+     "kind": "medium",
+     "legs": [],
+     "prob": null,
+     "fair_odds": null,
+     "result": "none"
     },
     {
      "kind": "risky",
