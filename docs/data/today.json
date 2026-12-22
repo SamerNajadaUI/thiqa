@@ -1,7 +1,7 @@
 {
  "date": "2026-12-21",
  "generated_at": "2026-12-21T09:36:42Z",
- "updated_at": "2026-12-21T19:25:13Z",
+ "updated_at": "2026-12-22T01:49:02Z",
  "demo": false,
  "coupons": [
   {
@@ -242,8 +242,8 @@
      "sharp_prob": 0.7479,
      "prob": 0.7564,
      "books": 25,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "0-2",
      "movement": -0.0033,
      "model_prob": 0.8013,
      "support": 2,
@@ -327,9 +327,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
      "live": {
-      "state": "pre",
-      "detail": "Scheduled",
-      "score": null
+      "state": "post",
+      "detail": "FT",
+      "score": "0-2"
      }
     },
     {
@@ -432,9 +432,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
      "live": {
-      "state": "pre",
-      "detail": "12/21 - 8:00 PM EST",
-      "score": null
+      "state": "in",
+      "detail": "8:10 - 2nd",
+      "score": "38-26"
      }
     }
    ],
@@ -658,9 +658,9 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
    "live": {
-    "state": "pre",
-    "detail": "12/21 - 8:00 PM EST",
-    "score": null
+    "state": "in",
+    "detail": "8:10 - 2nd",
+    "score": "38-26"
    }
   },
   {
@@ -764,9 +764,9 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
    "live": {
-    "state": "pre",
-    "detail": "12/21 - 7:00 PM EST",
-    "score": null
+    "state": "in",
+    "detail": "4:27 - 3rd",
+    "score": "95-68"
    }
   },
   {
@@ -786,8 +786,8 @@
    "sharp_prob": 0.7479,
    "prob": 0.7564,
    "books": 25,
-   "result": "pending",
-   "score": null,
+   "result": "hit",
+   "score": "0-2",
    "movement": -0.0033,
    "model_prob": 0.8013,
    "support": 2,
@@ -872,9 +872,9 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
    "live": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "score": null
+    "state": "post",
+    "detail": "FT",
+    "score": "0-2"
    }
   },
   {
@@ -999,8 +999,8 @@
    "sharp_prob": 0.7527,
    "prob": 0.7505,
    "books": 21,
-   "result": "pending",
-   "score": null,
+   "result": "hit",
+   "score": "2-1",
    "movement": 0.007,
    "model_prob": 0.7382,
    "support": 2,
@@ -1085,9 +1085,9 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
    "live": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "score": null
+    "state": "post",
+    "detail": "FT",
+    "score": "2-1"
    }
   },
   {
@@ -1297,9 +1297,9 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
    "live": {
-    "state": "pre",
-    "detail": "12/21 - 8:00 PM EST",
-    "score": null
+    "state": "in",
+    "detail": "7:59 - 2nd",
+    "score": "36-45"
    }
   },
   {
@@ -1509,9 +1509,9 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
    "live": {
-    "state": "pre",
-    "detail": "12/21 - 7:30 PM EST",
-    "score": null
+    "state": "in",
+    "detail": "Halftime",
+    "score": "65-53"
    }
   }
  ],
