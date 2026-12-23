@@ -1,7 +1,7 @@
 {
- "date": "2026-12-22",
- "generated_at": "2026-12-22T09:29:02Z",
- "updated_at": "2026-12-23T02:51:39Z",
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T09:50:16Z",
+ "updated_at": "2026-12-23T09:50:16Z",
  "demo": false,
  "coupons": [
   {
@@ -13,10 +13,314 @@
   },
   {
    "kind": "medium",
-   "legs": [],
-   "prob": null,
-   "fair_odds": null,
-   "result": "none"
+   "legs": [
+    {
+     "id": "a38517f74a493b79e407dbf89f0bce7c|h2h|KK Crvena zvezda|None|None",
+     "event_id": "a38517f74a493b79e407dbf89f0bce7c",
+     "sport_key": "basketball_euroleague",
+     "group": "basketball",
+     "league": "Basketball Euroleague",
+     "home": "KK Crvena zvezda",
+     "away": "Saski Baskonia",
+     "commence_time": "2026-12-23T19:00:00Z",
+     "market": "h2h",
+     "name": "KK Crvena zvezda",
+     "point": null,
+     "description": null,
+     "market_prob": 0.757,
+     "sharp_prob": 0.7533,
+     "prob": 0.7329,
+     "books": 21,
+     "result": "pending",
+     "score": null,
+     "movement": -0.0003,
+     "model_prob": null,
+     "support": 1,
+     "signals": 1,
+     "reasons": [
+      "21 شركة أودز بتعطيه بالمتوسط 76% بعد ما شلنا هامشها",
+      "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 75%"
+     ],
+     "warnings": [
+      "سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.9%"
+     ],
+     "eligible": true,
+     "prob_raw": 0.7552,
+     "panel": {
+      "p": [
+       {
+        "k": "fan",
+        "v": 1,
+        "c": 0.853,
+        "t": "⁨KK Crvena zvezda⁩ ما في منه! 21 شركة أودز بتعطيه بالمتوسط 76% بعد ما شلنا هامشها. يا عمي فوز ⁨KK Crvena zvezda⁩ مضمونة، أنا بعطيها 85%."
+       },
+       {
+        "k": "pessimist",
+        "v": -1,
+        "c": 0.267,
+        "t": "دايماً في مشكلة: سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.9%. وفوق هيك، احتمال إنها تخيب 27%، يعني تقريباً مرة من كل 4."
+       },
+       {
+        "k": "dreamer",
+        "v": -1,
+        "c": 0.267,
+        "t": "شو بدي بـ«فوز ⁨KK Crvena zvezda⁩» وأودزها 1.36؟ أنا رايح على «فوز ⁨Saski Baskonia⁩» بأودز 3.74. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+       },
+       {
+        "k": "careful",
+        "v": 0,
+        "c": 0.733,
+        "t": "احتمالها 73%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
+       },
+       {
+        "k": "logic",
+        "v": 0,
+        "c": 0.733,
+        "t": "بالأرقام: 1 من 1 إشارات معه. السوق بيعطيه 76%، والشركات الأدق 75%."
+       }
+      ],
+      "j": [
+       {
+        "k": "evidence",
+        "v": 0,
+        "best": "logic",
+        "t": "الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة."
+       },
+       {
+        "k": "risk",
+        "v": 0,
+        "best": "careful",
+        "t": "المخاطرة متوسطة: احتمال الخيبة 27%. المتحفظ والمتشائم معهم حق يحذّروا."
+       },
+       {
+        "k": "market",
+        "v": 1,
+        "best": "logic",
+        "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+       }
+      ],
+      "q": {
+       "v": 0,
+       "best": "logic",
+       "t": "الصافي: بحذر. فوز ⁨KK Crvena zvezda⁩ باحتمال 73%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
+       "score": 0.268
+      }
+     }
+    },
+    {
+     "id": "b1e9a52f3e419403923222a22a6927ad|h2h|San Antonio Spurs|None|None",
+     "event_id": "b1e9a52f3e419403923222a22a6927ad",
+     "sport_key": "basketball_nba",
+     "group": "basketball",
+     "league": "NBA",
+     "home": "Brooklyn Nets",
+     "away": "San Antonio Spurs",
+     "commence_time": "2026-12-24T00:40:00Z",
+     "market": "h2h",
+     "name": "San Antonio Spurs",
+     "point": null,
+     "description": null,
+     "market_prob": 0.8051,
+     "sharp_prob": 0.8223,
+     "prob": 0.7897,
+     "books": 24,
+     "result": "pending",
+     "score": null,
+     "model_prob": null,
+     "support": 1,
+     "signals": 1,
+     "reasons": [
+      "24 شركة أودز بتعطيه بالمتوسط 81% بعد ما شلنا هامشها",
+      "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 82%"
+     ],
+     "warnings": [
+      "سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.9%"
+     ],
+     "eligible": true,
+     "prob_raw": 0.8137,
+     "panel": {
+      "p": [
+       {
+        "k": "fan",
+        "v": 1,
+        "c": 0.91,
+        "t": "⁨San Antonio Spurs⁩ ما في منه! 24 شركة أودز بتعطيه بالمتوسط 81% بعد ما شلنا هامشها. يا عمي فوز ⁨San Antonio Spurs⁩ مضمونة، أنا بعطيها 91%."
+       },
+       {
+        "k": "pessimist",
+        "v": -1,
+        "c": 0.21,
+        "t": "دايماً في مشكلة: سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.9%. وفوق هيك، احتمال إنها تخيب 21%، يعني تقريباً مرة من كل 5."
+       },
+       {
+        "k": "dreamer",
+        "v": -1,
+        "c": 0.21,
+        "t": "شو بدي بـ«فوز ⁨San Antonio Spurs⁩» وأودزها 1.27؟ أنا رايح على «فوز ⁨Brooklyn Nets⁩» بأودز 4.76. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+       },
+       {
+        "k": "careful",
+        "v": 1,
+        "c": 0.79,
+        "t": "79% وكل الإشارات متفقة. هاي من النوع اللي بنام عليه وأنا مرتاح."
+       },
+       {
+        "k": "logic",
+        "v": 0,
+        "c": 0.79,
+        "t": "بالأرقام: 1 من 1 إشارات معه. السوق بيعطيه 81%، والشركات الأدق 82%."
+       }
+      ],
+      "j": [
+       {
+        "k": "evidence",
+        "v": 0,
+        "best": "logic",
+        "t": "الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة."
+       },
+       {
+        "k": "risk",
+        "v": 0,
+        "best": "careful",
+        "t": "المخاطرة متوسطة: احتمال الخيبة 21%. المتحفظ والمتشائم معهم حق يحذّروا."
+       },
+       {
+        "k": "market",
+        "v": 1,
+        "best": "logic",
+        "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+       }
+      ],
+      "q": {
+       "v": 0,
+       "best": "logic",
+       "t": "الصافي: بحذر. فوز ⁨San Antonio Spurs⁩ باحتمال 79%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
+       "score": 0.306
+      }
+     },
+     "espn": {
+      "s": "basketball",
+      "l": "nba",
+      "id": "401910176",
+      "sw": false
+     },
+     "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+     "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+     "live": {
+      "state": "pre",
+      "detail": "12/23 - 7:30 PM EST",
+      "score": null
+     }
+    },
+    {
+     "id": "a215e7359254ae74596ad8c6867202ab|h2h|Minnesota Timberwolves|None|None",
+     "event_id": "a215e7359254ae74596ad8c6867202ab",
+     "sport_key": "basketball_nba",
+     "group": "basketball",
+     "league": "NBA",
+     "home": "Milwaukee Bucks",
+     "away": "Minnesota Timberwolves",
+     "commence_time": "2026-12-24T01:10:00Z",
+     "market": "h2h",
+     "name": "Minnesota Timberwolves",
+     "point": null,
+     "description": null,
+     "market_prob": 0.7867,
+     "sharp_prob": 0.7947,
+     "prob": 0.7674,
+     "books": 24,
+     "result": "pending",
+     "score": null,
+     "model_prob": null,
+     "support": 1,
+     "signals": 1,
+     "reasons": [
+      "24 شركة أودز بتعطيه بالمتوسط 79% بعد ما شلنا هامشها",
+      "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 79%"
+     ],
+     "warnings": [
+      "سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.9%"
+     ],
+     "eligible": true,
+     "prob_raw": 0.7907,
+     "panel": {
+      "p": [
+       {
+        "k": "fan",
+        "v": 1,
+        "c": 0.887,
+        "t": "⁨Minnesota Timberwolves⁩ ما في منه! 24 شركة أودز بتعطيه بالمتوسط 79% بعد ما شلنا هامشها. يا عمي فوز ⁨Minnesota Timberwolves⁩ مضمونة، أنا بعطيها 89%."
+       },
+       {
+        "k": "pessimist",
+        "v": -1,
+        "c": 0.233,
+        "t": "دايماً في مشكلة: سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.9%. وفوق هيك، احتمال إنها تخيب 23%، يعني تقريباً مرة من كل 4."
+       },
+       {
+        "k": "dreamer",
+        "v": -1,
+        "c": 0.233,
+        "t": "شو بدي بـ«فوز ⁨Minnesota Timberwolves⁩» وأودزها 1.30؟ أنا رايح على «فوز ⁨Milwaukee Bucks⁩» بأودز 4.30. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+       },
+       {
+        "k": "careful",
+        "v": 0,
+        "c": 0.767,
+        "t": "احتمالها 77%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
+       },
+       {
+        "k": "logic",
+        "v": 0,
+        "c": 0.767,
+        "t": "بالأرقام: 1 من 1 إشارات معه. السوق بيعطيه 79%، والشركات الأدق 79%."
+       }
+      ],
+      "j": [
+       {
+        "k": "evidence",
+        "v": 0,
+        "best": "logic",
+        "t": "الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة."
+       },
+       {
+        "k": "risk",
+        "v": 0,
+        "best": "careful",
+        "t": "المخاطرة متوسطة: احتمال الخيبة 23%. المتحفظ والمتشائم معهم حق يحذّروا."
+       },
+       {
+        "k": "market",
+        "v": 1,
+        "best": "logic",
+        "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+       }
+      ],
+      "q": {
+       "v": 0,
+       "best": "logic",
+       "t": "الصافي: بحذر. فوز ⁨Minnesota Timberwolves⁩ باحتمال 77%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
+       "score": 0.268
+      }
+     },
+     "espn": {
+      "s": "basketball",
+      "l": "nba",
+      "id": "401910181",
+      "sw": false
+     },
+     "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+     "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+     "live": {
+      "state": "pre",
+      "detail": "12/23 - 8:00 PM EST",
+      "score": null
+     }
+    }
+   ],
+   "prob": 0.4441,
+   "fair_odds": 2.25,
+   "result": "pending"
   },
   {
    "kind": "risky",
@@ -28,69 +332,67 @@
  ],
  "top": [
   {
-   "id": "fefcc68daf077b1c22ba86778802d7a4|h2h|Olympiacos|None|None",
-   "event_id": "fefcc68daf077b1c22ba86778802d7a4",
-   "sport_key": "basketball_euroleague",
+   "id": "b1e9a52f3e419403923222a22a6927ad|h2h|San Antonio Spurs|None|None",
+   "event_id": "b1e9a52f3e419403923222a22a6927ad",
+   "sport_key": "basketball_nba",
    "group": "basketball",
-   "league": "Basketball Euroleague",
-   "home": "FC Bayern München",
-   "away": "Olympiacos",
-   "commence_time": "2026-12-22T19:00:00Z",
+   "league": "NBA",
+   "home": "Brooklyn Nets",
+   "away": "San Antonio Spurs",
+   "commence_time": "2026-12-24T00:40:00Z",
    "market": "h2h",
-   "name": "Olympiacos",
+   "name": "San Antonio Spurs",
    "point": null,
    "description": null,
-   "market_prob": 0.7056,
-   "sharp_prob": 0.7203,
-   "prob": 0.6896,
-   "books": 20,
+   "market_prob": 0.8051,
+   "sharp_prob": 0.8223,
+   "prob": 0.7897,
+   "books": 24,
    "result": "pending",
    "score": null,
-   "movement": 0.0121,
    "model_prob": null,
-   "support": 2,
-   "signals": 2,
+   "support": 1,
+   "signals": 1,
    "reasons": [
-    "20 شركة أودز بتعطيه بالمتوسط 71% بعد ما شلنا هامشها",
-    "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 72%",
-    "احتماله ارتفع 1.2 نقطة خلال آخر 24 ساعة، يعني في فلوس كبيرة دخلت عليه"
+    "24 شركة أودز بتعطيه بالمتوسط 81% بعد ما شلنا هامشها",
+    "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 82%"
    ],
    "warnings": [
-    "سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 3.3%"
+    "سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.9%"
    ],
    "eligible": true,
-   "prob_raw": 0.7129,
+   "prob_raw": 0.8137,
    "panel": {
     "p": [
      {
       "k": "fan",
       "v": 1,
-      "c": 0.81,
-      "t": "⁨Olympiacos⁩ ما في منه! 20 شركة أودز بتعطيه بالمتوسط 71% بعد ما شلنا هامشها. يا عمي فوز ⁨Olympiacos⁩ مضمونة، أنا بعطيها 81%."
+      "c": 0.91,
+      "t": "⁨San Antonio Spurs⁩ ما في منه! 24 شركة أودز بتعطيه بالمتوسط 81% بعد ما شلنا هامشها. يا عمي فوز ⁨San Antonio Spurs⁩ مضمونة، أنا بعطيها 91%."
      },
      {
       "k": "pessimist",
       "v": -1,
-      "c": 0.31,
-      "t": "دايماً في مشكلة: سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 3.3%. وفوق هيك، احتمال إنها تخيب 31%، يعني تقريباً مرة من كل 3."
+      "c": 0.21,
+      "t": "دايماً في مشكلة: سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.9%. وفوق هيك، احتمال إنها تخيب 21%، يعني تقريباً مرة من كل 5."
      },
      {
       "k": "dreamer",
       "v": -1,
-      "c": 0.31,
-      "t": "شو بدي بـ«فوز ⁨Olympiacos⁩» وأودزها 1.45؟ أنا رايح على «فوز ⁨FC Bayern München⁩» بأودز 3.22. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+      "c": 0.21,
+      "t": "شو بدي بـ«فوز ⁨San Antonio Spurs⁩» وأودزها 1.27؟ أنا رايح على «فوز ⁨Brooklyn Nets⁩» بأودز 4.76. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
      },
      {
       "k": "careful",
-      "v": 0,
-      "c": 0.69,
-      "t": "احتمالها 69%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
+      "v": 1,
+      "c": 0.79,
+      "t": "79% وكل الإشارات متفقة. هاي من النوع اللي بنام عليه وأنا مرتاح."
      },
      {
       "k": "logic",
       "v": 0,
-      "c": 0.69,
-      "t": "بالأرقام: 2 من 2 إشارات معه. السوق بيعطيه 71%، والشركات الأدق 72%."
+      "c": 0.79,
+      "t": "بالأرقام: 1 من 1 إشارات معه. السوق بيعطيه 81%، والشركات الأدق 82%."
      }
     ],
     "j": [
@@ -104,88 +406,723 @@
       "k": "risk",
       "v": 0,
       "best": "careful",
-      "t": "المخاطرة متوسطة: احتمال الخيبة 31%. المتحفظ والمتشائم معهم حق يحذّروا."
+      "t": "المخاطرة متوسطة: احتمال الخيبة 21%. المتحفظ والمتشائم معهم حق يحذّروا."
      },
      {
       "k": "market",
-      "v": 0,
+      "v": 1,
       "best": "logic",
-      "t": "الفلوس مقسومة: 2 من 2 مع التوقع."
+      "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
      }
     ],
     "q": {
      "v": 0,
      "best": "logic",
-     "t": "الصافي: بحذر. فوز ⁨Olympiacos⁩ باحتمال 69%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
-     "score": -0.032
+     "t": "الصافي: بحذر. فوز ⁨San Antonio Spurs⁩ باحتمال 79%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
+     "score": 0.306
     }
    },
-   "rank": 1
+   "rank": 1,
+   "espn": {
+    "s": "basketball",
+    "l": "nba",
+    "id": "401910176",
+    "sw": false
+   },
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+   "live": {
+    "state": "pre",
+    "detail": "12/23 - 7:30 PM EST",
+    "score": null
+   }
   },
   {
-   "id": "7d7ff9b58a987edf730a121291b703f5|h2h|Fenerbahce SK|None|None",
-   "event_id": "7d7ff9b58a987edf730a121291b703f5",
-   "sport_key": "basketball_euroleague",
+   "id": "a215e7359254ae74596ad8c6867202ab|h2h|Minnesota Timberwolves|None|None",
+   "event_id": "a215e7359254ae74596ad8c6867202ab",
+   "sport_key": "basketball_nba",
    "group": "basketball",
-   "league": "Basketball Euroleague",
-   "home": "Beşiktaş J.K.",
-   "away": "Fenerbahce SK",
-   "commence_time": "2026-12-22T17:00:00Z",
+   "league": "NBA",
+   "home": "Milwaukee Bucks",
+   "away": "Minnesota Timberwolves",
+   "commence_time": "2026-12-24T01:10:00Z",
    "market": "h2h",
-   "name": "Fenerbahce SK",
+   "name": "Minnesota Timberwolves",
    "point": null,
    "description": null,
-   "market_prob": 0.6835,
-   "sharp_prob": 0.6944,
-   "prob": 0.6664,
-   "books": 21,
+   "market_prob": 0.7867,
+   "sharp_prob": 0.7947,
+   "prob": 0.7674,
+   "books": 24,
    "result": "pending",
    "score": null,
-   "movement": 0.1234,
    "model_prob": null,
-   "support": 2,
-   "signals": 2,
+   "support": 1,
+   "signals": 1,
    "reasons": [
-    "21 شركة أودز بتعطيه بالمتوسط 68% بعد ما شلنا هامشها",
-    "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 69%",
-    "احتماله ارتفع 12.3 نقطة خلال آخر 24 ساعة، يعني في فلوس كبيرة دخلت عليه"
+    "24 شركة أودز بتعطيه بالمتوسط 79% بعد ما شلنا هامشها",
+    "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 79%"
    ],
    "warnings": [
-    "سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 3.3%"
+    "سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.9%"
    ],
    "eligible": true,
-   "prob_raw": 0.6889,
+   "prob_raw": 0.7907,
    "panel": {
     "p": [
      {
       "k": "fan",
       "v": 1,
-      "c": 0.786,
-      "t": "⁨Fenerbahce SK⁩ ما في منه! 21 شركة أودز بتعطيه بالمتوسط 68% بعد ما شلنا هامشها. يا عمي فوز ⁨Fenerbahce SK⁩ مضمونة، أنا بعطيها 79%."
+      "c": 0.887,
+      "t": "⁨Minnesota Timberwolves⁩ ما في منه! 24 شركة أودز بتعطيه بالمتوسط 79% بعد ما شلنا هامشها. يا عمي فوز ⁨Minnesota Timberwolves⁩ مضمونة، أنا بعطيها 89%."
      },
      {
       "k": "pessimist",
       "v": -1,
-      "c": 0.334,
-      "t": "دايماً في مشكلة: سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 3.3%. وفوق هيك، احتمال إنها تخيب 33%، يعني تقريباً مرة من كل 3."
+      "c": 0.233,
+      "t": "دايماً في مشكلة: سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.9%. وفوق هيك، احتمال إنها تخيب 23%، يعني تقريباً مرة من كل 4."
      },
      {
       "k": "dreamer",
       "v": -1,
-      "c": 0.334,
-      "t": "شو بدي بـ«فوز ⁨Fenerbahce SK⁩» وأودزها 1.50؟ أنا رايح على «فوز ⁨Beşiktaş J.K.⁩» بأودز 3.00. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+      "c": 0.233,
+      "t": "شو بدي بـ«فوز ⁨Minnesota Timberwolves⁩» وأودزها 1.30؟ أنا رايح على «فوز ⁨Milwaukee Bucks⁩» بأودز 4.30. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
      },
      {
       "k": "careful",
       "v": 0,
-      "c": 0.666,
+      "c": 0.767,
+      "t": "احتمالها 77%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
+     },
+     {
+      "k": "logic",
+      "v": 0,
+      "c": 0.767,
+      "t": "بالأرقام: 1 من 1 إشارات معه. السوق بيعطيه 79%، والشركات الأدق 79%."
+     }
+    ],
+    "j": [
+     {
+      "k": "evidence",
+      "v": 0,
+      "best": "logic",
+      "t": "الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة."
+     },
+     {
+      "k": "risk",
+      "v": 0,
+      "best": "careful",
+      "t": "المخاطرة متوسطة: احتمال الخيبة 23%. المتحفظ والمتشائم معهم حق يحذّروا."
+     },
+     {
+      "k": "market",
+      "v": 1,
+      "best": "logic",
+      "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+     }
+    ],
+    "q": {
+     "v": 0,
+     "best": "logic",
+     "t": "الصافي: بحذر. فوز ⁨Minnesota Timberwolves⁩ باحتمال 77%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
+     "score": 0.268
+    }
+   },
+   "rank": 2,
+   "espn": {
+    "s": "basketball",
+    "l": "nba",
+    "id": "401910181",
+    "sw": false
+   },
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+   "live": {
+    "state": "pre",
+    "detail": "12/23 - 8:00 PM EST",
+    "score": null
+   }
+  },
+  {
+   "id": "69f628aec5d6e8c8d01f3ed078188c6e|h2h|Boston Celtics|None|None",
+   "event_id": "69f628aec5d6e8c8d01f3ed078188c6e",
+   "sport_key": "basketball_nba",
+   "group": "basketball",
+   "league": "NBA",
+   "home": "Boston Celtics",
+   "away": "Portland Trail Blazers",
+   "commence_time": "2026-12-24T00:40:00Z",
+   "market": "h2h",
+   "name": "Boston Celtics",
+   "point": null,
+   "description": null,
+   "market_prob": 0.7714,
+   "sharp_prob": 0.7812,
+   "prob": 0.7534,
+   "books": 24,
+   "result": "pending",
+   "score": null,
+   "model_prob": null,
+   "support": 1,
+   "signals": 1,
+   "reasons": [
+    "24 شركة أودز بتعطيه بالمتوسط 77% بعد ما شلنا هامشها",
+    "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 78%"
+   ],
+   "warnings": [
+    "سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.9%"
+   ],
+   "eligible": true,
+   "prob_raw": 0.7763,
+   "panel": {
+    "p": [
+     {
+      "k": "fan",
+      "v": 1,
+      "c": 0.873,
+      "t": "⁨Boston Celtics⁩ ما في منه! 24 شركة أودز بتعطيه بالمتوسط 77% بعد ما شلنا هامشها. يا عمي فوز ⁨Boston Celtics⁩ مضمونة، أنا بعطيها 87%."
+     },
+     {
+      "k": "pessimist",
+      "v": -1,
+      "c": 0.247,
+      "t": "دايماً في مشكلة: سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.9%. وفوق هيك، احتمال إنها تخيب 25%، يعني تقريباً مرة من كل 4."
+     },
+     {
+      "k": "dreamer",
+      "v": -1,
+      "c": 0.247,
+      "t": "شو بدي بـ«فوز ⁨Boston Celtics⁩» وأودزها 1.33؟ أنا رايح على «فوز ⁨Portland Trail Blazers⁩» بأودز 4.06. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+     },
+     {
+      "k": "careful",
+      "v": 0,
+      "c": 0.753,
+      "t": "احتمالها 75%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
+     },
+     {
+      "k": "logic",
+      "v": 0,
+      "c": 0.753,
+      "t": "بالأرقام: 1 من 1 إشارات معه. السوق بيعطيه 77%، والشركات الأدق 78%."
+     }
+    ],
+    "j": [
+     {
+      "k": "evidence",
+      "v": 0,
+      "best": "logic",
+      "t": "الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة."
+     },
+     {
+      "k": "risk",
+      "v": 0,
+      "best": "careful",
+      "t": "المخاطرة متوسطة: احتمال الخيبة 25%. المتحفظ والمتشائم معهم حق يحذّروا."
+     },
+     {
+      "k": "market",
+      "v": 1,
+      "best": "logic",
+      "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+     }
+    ],
+    "q": {
+     "v": 0,
+     "best": "logic",
+     "t": "الصافي: بحذر. فوز ⁨Boston Celtics⁩ باحتمال 75%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
+     "score": 0.268
+    }
+   },
+   "rank": 3,
+   "espn": {
+    "s": "basketball",
+    "l": "nba",
+    "id": "401910175",
+    "sw": false
+   },
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+   "live": {
+    "state": "pre",
+    "detail": "12/23 - 7:30 PM EST",
+    "score": null
+   }
+  },
+  {
+   "id": "a38517f74a493b79e407dbf89f0bce7c|h2h|KK Crvena zvezda|None|None",
+   "event_id": "a38517f74a493b79e407dbf89f0bce7c",
+   "sport_key": "basketball_euroleague",
+   "group": "basketball",
+   "league": "Basketball Euroleague",
+   "home": "KK Crvena zvezda",
+   "away": "Saski Baskonia",
+   "commence_time": "2026-12-23T19:00:00Z",
+   "market": "h2h",
+   "name": "KK Crvena zvezda",
+   "point": null,
+   "description": null,
+   "market_prob": 0.757,
+   "sharp_prob": 0.7533,
+   "prob": 0.7329,
+   "books": 21,
+   "result": "pending",
+   "score": null,
+   "movement": -0.0003,
+   "model_prob": null,
+   "support": 1,
+   "signals": 1,
+   "reasons": [
+    "21 شركة أودز بتعطيه بالمتوسط 76% بعد ما شلنا هامشها",
+    "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 75%"
+   ],
+   "warnings": [
+    "سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.9%"
+   ],
+   "eligible": true,
+   "prob_raw": 0.7552,
+   "panel": {
+    "p": [
+     {
+      "k": "fan",
+      "v": 1,
+      "c": 0.853,
+      "t": "⁨KK Crvena zvezda⁩ ما في منه! 21 شركة أودز بتعطيه بالمتوسط 76% بعد ما شلنا هامشها. يا عمي فوز ⁨KK Crvena zvezda⁩ مضمونة، أنا بعطيها 85%."
+     },
+     {
+      "k": "pessimist",
+      "v": -1,
+      "c": 0.267,
+      "t": "دايماً في مشكلة: سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.9%. وفوق هيك، احتمال إنها تخيب 27%، يعني تقريباً مرة من كل 4."
+     },
+     {
+      "k": "dreamer",
+      "v": -1,
+      "c": 0.267,
+      "t": "شو بدي بـ«فوز ⁨KK Crvena zvezda⁩» وأودزها 1.36؟ أنا رايح على «فوز ⁨Saski Baskonia⁩» بأودز 3.74. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+     },
+     {
+      "k": "careful",
+      "v": 0,
+      "c": 0.733,
+      "t": "احتمالها 73%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
+     },
+     {
+      "k": "logic",
+      "v": 0,
+      "c": 0.733,
+      "t": "بالأرقام: 1 من 1 إشارات معه. السوق بيعطيه 76%، والشركات الأدق 75%."
+     }
+    ],
+    "j": [
+     {
+      "k": "evidence",
+      "v": 0,
+      "best": "logic",
+      "t": "الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة."
+     },
+     {
+      "k": "risk",
+      "v": 0,
+      "best": "careful",
+      "t": "المخاطرة متوسطة: احتمال الخيبة 27%. المتحفظ والمتشائم معهم حق يحذّروا."
+     },
+     {
+      "k": "market",
+      "v": 1,
+      "best": "logic",
+      "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+     }
+    ],
+    "q": {
+     "v": 0,
+     "best": "logic",
+     "t": "الصافي: بحذر. فوز ⁨KK Crvena zvezda⁩ باحتمال 73%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
+     "score": 0.268
+    }
+   },
+   "rank": 4
+  },
+  {
+   "id": "affeb76a197c29ca2f630ff87615cc1b|h2h|Miami Heat|None|None",
+   "event_id": "affeb76a197c29ca2f630ff87615cc1b",
+   "sport_key": "basketball_nba",
+   "group": "basketball",
+   "league": "NBA",
+   "home": "Miami Heat",
+   "away": "Chicago Bulls",
+   "commence_time": "2026-12-24T00:40:00Z",
+   "market": "h2h",
+   "name": "Miami Heat",
+   "point": null,
+   "description": null,
+   "market_prob": 0.7438,
+   "sharp_prob": 0.7533,
+   "prob": 0.7265,
+   "books": 24,
+   "result": "pending",
+   "score": null,
+   "model_prob": null,
+   "support": 1,
+   "signals": 1,
+   "reasons": [
+    "24 شركة أودز بتعطيه بالمتوسط 74% بعد ما شلنا هامشها",
+    "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 75%"
+   ],
+   "warnings": [
+    "سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.9%"
+   ],
+   "eligible": true,
+   "prob_raw": 0.7486,
+   "panel": {
+    "p": [
+     {
+      "k": "fan",
+      "v": 1,
+      "c": 0.847,
+      "t": "⁨Miami Heat⁩ ما في منه! 24 شركة أودز بتعطيه بالمتوسط 74% بعد ما شلنا هامشها. يا عمي فوز ⁨Miami Heat⁩ مضمونة، أنا بعطيها 85%."
+     },
+     {
+      "k": "pessimist",
+      "v": -1,
+      "c": 0.273,
+      "t": "دايماً في مشكلة: سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.9%. وفوق هيك، احتمال إنها تخيب 27%، يعني تقريباً مرة من كل 4."
+     },
+     {
+      "k": "dreamer",
+      "v": -1,
+      "c": 0.273,
+      "t": "شو بدي بـ«فوز ⁨Miami Heat⁩» وأودزها 1.38؟ أنا رايح على «فوز ⁨Chicago Bulls⁩» بأودز 3.66. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+     },
+     {
+      "k": "careful",
+      "v": 0,
+      "c": 0.727,
+      "t": "احتمالها 73%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
+     },
+     {
+      "k": "logic",
+      "v": 0,
+      "c": 0.727,
+      "t": "بالأرقام: 1 من 1 إشارات معه. السوق بيعطيه 74%، والشركات الأدق 75%."
+     }
+    ],
+    "j": [
+     {
+      "k": "evidence",
+      "v": 0,
+      "best": "logic",
+      "t": "الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة."
+     },
+     {
+      "k": "risk",
+      "v": 0,
+      "best": "careful",
+      "t": "المخاطرة متوسطة: احتمال الخيبة 27%. المتحفظ والمتشائم معهم حق يحذّروا."
+     },
+     {
+      "k": "market",
+      "v": 1,
+      "best": "logic",
+      "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+     }
+    ],
+    "q": {
+     "v": 0,
+     "best": "logic",
+     "t": "الصافي: بحذر. فوز ⁨Miami Heat⁩ باحتمال 73%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
+     "score": 0.268
+    }
+   },
+   "rank": 5,
+   "espn": {
+    "s": "basketball",
+    "l": "nba",
+    "id": "401910177",
+    "sw": false
+   },
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+   "live": {
+    "state": "pre",
+    "detail": "12/23 - 7:30 PM EST",
+    "score": null
+   }
+  },
+  {
+   "id": "eb98535bebbe883e46240dc1f45a5edb|h2h|Cleveland Cavaliers|None|None",
+   "event_id": "eb98535bebbe883e46240dc1f45a5edb",
+   "sport_key": "basketball_nba",
+   "group": "basketball",
+   "league": "NBA",
+   "home": "Washington Wizards",
+   "away": "Cleveland Cavaliers",
+   "commence_time": "2026-12-24T00:10:00Z",
+   "market": "h2h",
+   "name": "Cleveland Cavaliers",
+   "point": null,
+   "description": null,
+   "market_prob": 0.7263,
+   "sharp_prob": 0.7272,
+   "prob": 0.7053,
+   "books": 23,
+   "result": "pending",
+   "score": null,
+   "model_prob": null,
+   "support": 1,
+   "signals": 1,
+   "reasons": [
+    "23 شركة أودز بتعطيه بالمتوسط 73% بعد ما شلنا هامشها",
+    "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 73%"
+   ],
+   "warnings": [
+    "سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.9%"
+   ],
+   "eligible": true,
+   "prob_raw": 0.7267,
+   "panel": {
+    "p": [
+     {
+      "k": "fan",
+      "v": 1,
+      "c": 0.825,
+      "t": "⁨Cleveland Cavaliers⁩ ما في منه! 23 شركة أودز بتعطيه بالمتوسط 73% بعد ما شلنا هامشها. يا عمي فوز ⁨Cleveland Cavaliers⁩ مضمونة، أنا بعطيها 83%."
+     },
+     {
+      "k": "pessimist",
+      "v": -1,
+      "c": 0.295,
+      "t": "دايماً في مشكلة: سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.9%. وفوق هيك، احتمال إنها تخيب 29%، يعني تقريباً مرة من كل 3."
+     },
+     {
+      "k": "dreamer",
+      "v": -1,
+      "c": 0.295,
+      "t": "شو بدي بـ«فوز ⁨Cleveland Cavaliers⁩» وأودزها 1.42؟ أنا رايح على «فوز ⁨Washington Wizards⁩» بأودز 3.39. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+     },
+     {
+      "k": "careful",
+      "v": 0,
+      "c": 0.705,
+      "t": "احتمالها 71%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
+     },
+     {
+      "k": "logic",
+      "v": 0,
+      "c": 0.705,
+      "t": "بالأرقام: 1 من 1 إشارات معه. السوق بيعطيه 73%، والشركات الأدق 73%."
+     }
+    ],
+    "j": [
+     {
+      "k": "evidence",
+      "v": 0,
+      "best": "logic",
+      "t": "الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة."
+     },
+     {
+      "k": "risk",
+      "v": 0,
+      "best": "careful",
+      "t": "المخاطرة متوسطة: احتمال الخيبة 29%. المتحفظ والمتشائم معهم حق يحذّروا."
+     },
+     {
+      "k": "market",
+      "v": 1,
+      "best": "logic",
+      "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+     }
+    ],
+    "q": {
+     "v": 0,
+     "best": "logic",
+     "t": "الصافي: بحذر. فوز ⁨Cleveland Cavaliers⁩ باحتمال 71%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
+     "score": 0.268
+    }
+   },
+   "rank": 6,
+   "espn": {
+    "s": "basketball",
+    "l": "nba",
+    "id": "401910174",
+    "sw": false
+   },
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+   "live": {
+    "state": "pre",
+    "detail": "12/23 - 7:00 PM EST",
+    "score": null
+   }
+  },
+  {
+   "id": "f1da6293477b9faa2c3a31ffa5fbf3f4|h2h|New York Knicks|None|None",
+   "event_id": "f1da6293477b9faa2c3a31ffa5fbf3f4",
+   "sport_key": "basketball_nba",
+   "group": "basketball",
+   "league": "NBA",
+   "home": "New York Knicks",
+   "away": "Utah Jazz",
+   "commence_time": "2026-12-24T00:40:00Z",
+   "market": "h2h",
+   "name": "New York Knicks",
+   "point": null,
+   "description": null,
+   "market_prob": 0.7203,
+   "sharp_prob": 0.7285,
+   "prob": 0.703,
+   "books": 24,
+   "result": "pending",
+   "score": null,
+   "model_prob": null,
+   "support": 1,
+   "signals": 1,
+   "reasons": [
+    "24 شركة أودز بتعطيه بالمتوسط 72% بعد ما شلنا هامشها",
+    "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 73%"
+   ],
+   "warnings": [
+    "سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.9%"
+   ],
+   "eligible": true,
+   "prob_raw": 0.7244,
+   "panel": {
+    "p": [
+     {
+      "k": "fan",
+      "v": 1,
+      "c": 0.823,
+      "t": "⁨New York Knicks⁩ ما في منه! 24 شركة أودز بتعطيه بالمتوسط 72% بعد ما شلنا هامشها. يا عمي فوز ⁨New York Knicks⁩ مضمونة، أنا بعطيها 82%."
+     },
+     {
+      "k": "pessimist",
+      "v": -1,
+      "c": 0.297,
+      "t": "دايماً في مشكلة: سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.9%. وفوق هيك، احتمال إنها تخيب 30%، يعني تقريباً مرة من كل 3."
+     },
+     {
+      "k": "dreamer",
+      "v": -1,
+      "c": 0.297,
+      "t": "شو بدي بـ«فوز ⁨New York Knicks⁩» وأودزها 1.42؟ أنا رايح على «فوز ⁨Utah Jazz⁩» بأودز 3.37. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+     },
+     {
+      "k": "careful",
+      "v": 0,
+      "c": 0.703,
+      "t": "احتمالها 70%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
+     },
+     {
+      "k": "logic",
+      "v": 0,
+      "c": 0.703,
+      "t": "بالأرقام: 1 من 1 إشارات معه. السوق بيعطيه 72%، والشركات الأدق 73%."
+     }
+    ],
+    "j": [
+     {
+      "k": "evidence",
+      "v": 0,
+      "best": "logic",
+      "t": "الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة."
+     },
+     {
+      "k": "risk",
+      "v": 0,
+      "best": "careful",
+      "t": "المخاطرة متوسطة: احتمال الخيبة 30%. المتحفظ والمتشائم معهم حق يحذّروا."
+     },
+     {
+      "k": "market",
+      "v": 1,
+      "best": "logic",
+      "t": "الفلوس كلها بنفس الاتجاه: الشركات الأدق مع التوقع."
+     }
+    ],
+    "q": {
+     "v": 0,
+     "best": "logic",
+     "t": "الصافي: بحذر. فوز ⁨New York Knicks⁩ باحتمال 70%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
+     "score": 0.268
+    }
+   },
+   "rank": 7,
+   "espn": {
+    "s": "basketball",
+    "l": "nba",
+    "id": "401910178",
+    "sw": false
+   },
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+   "live": {
+    "state": "pre",
+    "detail": "12/23 - 7:30 PM EST",
+    "score": null
+   }
+  },
+  {
+   "id": "f566c9b3cf70295263ff224411c34bfb|h2h|Memphis Grizzlies|None|None",
+   "event_id": "f566c9b3cf70295263ff224411c34bfb",
+   "sport_key": "basketball_nba",
+   "group": "basketball",
+   "league": "NBA",
+   "home": "Memphis Grizzlies",
+   "away": "Toronto Raptors",
+   "commence_time": "2026-12-24T01:10:00Z",
+   "market": "h2h",
+   "name": "Memphis Grizzlies",
+   "point": null,
+   "description": null,
+   "market_prob": 0.6949,
+   "sharp_prob": 0.6911,
+   "prob": 0.6726,
+   "books": 23,
+   "result": "pending",
+   "score": null,
+   "model_prob": null,
+   "support": 1,
+   "signals": 1,
+   "reasons": [
+    "23 شركة أودز بتعطيه بالمتوسط 69% بعد ما شلنا هامشها",
+    "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 69%"
+   ],
+   "warnings": [
+    "سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.9%"
+   ],
+   "eligible": true,
+   "prob_raw": 0.693,
+   "panel": {
+    "p": [
+     {
+      "k": "fan",
+      "v": 1,
+      "c": 0.793,
+      "t": "⁨Memphis Grizzlies⁩ ما في منه! 23 شركة أودز بتعطيه بالمتوسط 69% بعد ما شلنا هامشها. يا عمي فوز ⁨Memphis Grizzlies⁩ مضمونة، أنا بعطيها 79%."
+     },
+     {
+      "k": "pessimist",
+      "v": -1,
+      "c": 0.327,
+      "t": "دايماً في مشكلة: سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.9%. وفوق هيك، احتمال إنها تخيب 33%، يعني تقريباً مرة من كل 3."
+     },
+     {
+      "k": "dreamer",
+      "v": -1,
+      "c": 0.327,
+      "t": "شو بدي بـ«فوز ⁨Memphis Grizzlies⁩» وأودزها 1.49؟ أنا رايح على «فوز ⁨Toronto Raptors⁩» بأودز 3.05. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+     },
+     {
+      "k": "careful",
+      "v": 0,
+      "c": 0.673,
       "t": "احتمالها 67%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
      },
      {
       "k": "logic",
       "v": 0,
-      "c": 0.666,
-      "t": "بالأرقام: 2 من 2 إشارات معه. السوق بيعطيه 68%، والشركات الأدق 69%."
+      "c": 0.673,
+      "t": "بالأرقام: 1 من 1 إشارات معه. السوق بيعطيه 69%، والشركات الأدق 69%."
      }
     ],
     "j": [
@@ -205,23 +1142,142 @@
       "k": "market",
       "v": 0,
       "best": "logic",
-      "t": "الفلوس مقسومة: 2 من 2 مع التوقع."
+      "t": "الفلوس مقسومة: 1 من 1 مع التوقع."
      }
     ],
     "q": {
      "v": 0,
      "best": "logic",
-     "t": "الصافي: بحذر. فوز ⁨Fenerbahce SK⁩ باحتمال 67%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
+     "t": "الصافي: بحذر. فوز ⁨Memphis Grizzlies⁩ باحتمال 67%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
      "score": -0.032
     }
    },
-   "rank": 2
+   "rank": 8,
+   "espn": {
+    "s": "basketball",
+    "l": "nba",
+    "id": "401910180",
+    "sw": false
+   },
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+   "live": {
+    "state": "pre",
+    "detail": "12/23 - 8:00 PM EST",
+    "score": null
+   }
+  },
+  {
+   "id": "f280078e36ae003a2ac61fc8b38f3855|h2h|Houston Rockets|None|None",
+   "event_id": "f280078e36ae003a2ac61fc8b38f3855",
+   "sport_key": "basketball_nba",
+   "group": "basketball",
+   "league": "NBA",
+   "home": "Philadelphia 76ers",
+   "away": "Houston Rockets",
+   "commence_time": "2026-12-24T00:40:00Z",
+   "market": "h2h",
+   "name": "Houston Rockets",
+   "point": null,
+   "description": null,
+   "market_prob": 0.6802,
+   "sharp_prob": 0.6863,
+   "prob": 0.6631,
+   "books": 24,
+   "result": "pending",
+   "score": null,
+   "model_prob": null,
+   "support": 1,
+   "signals": 1,
+   "reasons": [
+    "24 شركة أودز بتعطيه بالمتوسط 68% بعد ما شلنا هامشها",
+    "الشركات الأدق بالعالم (⁨Pinnacle⁩ و⁨Betfair⁩) بتعطيه 69%"
+   ],
+   "warnings": [
+    "سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.9%"
+   ],
+   "eligible": true,
+   "prob_raw": 0.6833,
+   "panel": {
+    "p": [
+     {
+      "k": "fan",
+      "v": 1,
+      "c": 0.783,
+      "t": "⁨Houston Rockets⁩ ما في منه! 24 شركة أودز بتعطيه بالمتوسط 68% بعد ما شلنا هامشها. يا عمي فوز ⁨Houston Rockets⁩ مضمونة، أنا بعطيها 78%."
+     },
+     {
+      "k": "pessimist",
+      "v": -1,
+      "c": 0.337,
+      "t": "دايماً في مشكلة: سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 2.9%. وفوق هيك، احتمال إنها تخيب 34%، يعني تقريباً مرة من كل 3."
+     },
+     {
+      "k": "dreamer",
+      "v": -1,
+      "c": 0.337,
+      "t": "شو بدي بـ«فوز ⁨Houston Rockets⁩» وأودزها 1.51؟ أنا رايح على «فوز ⁨Philadelphia 76ers⁩» بأودز 2.97. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+     },
+     {
+      "k": "careful",
+      "v": 0,
+      "c": 0.663,
+      "t": "احتمالها 66%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
+     },
+     {
+      "k": "logic",
+      "v": 0,
+      "c": 0.663,
+      "t": "بالأرقام: 1 من 1 إشارات معه. السوق بيعطيه 68%، والشركات الأدق 69%."
+     }
+    ],
+    "j": [
+     {
+      "k": "evidence",
+      "v": 0,
+      "best": "logic",
+      "t": "الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة."
+     },
+     {
+      "k": "risk",
+      "v": 0,
+      "best": "careful",
+      "t": "المخاطرة متوسطة: احتمال الخيبة 34%. المتحفظ والمتشائم معهم حق يحذّروا."
+     },
+     {
+      "k": "market",
+      "v": 0,
+      "best": "logic",
+      "t": "الفلوس مقسومة: 1 من 1 مع التوقع."
+     }
+    ],
+    "q": {
+     "v": 0,
+     "best": "logic",
+     "t": "الصافي: بحذر. فوز ⁨Houston Rockets⁩ باحتمال 66%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
+     "score": -0.032
+    }
+   },
+   "rank": 9,
+   "espn": {
+    "s": "basketball",
+    "l": "nba",
+    "id": "401910179",
+    "sw": false
+   },
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+   "live": {
+    "state": "pre",
+    "detail": "12/23 - 7:30 PM EST",
+    "score": null
+   }
   }
  ],
  "stats": {
-  "events": 13,
-  "legs": 186,
-  "deep_events": 4,
+  "events": 20,
+  "legs": 342,
+  "deep_events": 2,
   "markets": [
    "h2h",
    "spreads",
