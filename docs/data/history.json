@@ -37998,6 +37998,349 @@
      "result": "none"
     }
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "top": [
+    {
+     "id": "a6555e8b7252dfb32f1817fc8c59ad83|spreads|New York Knicks|11.5|None",
+     "event_id": "a6555e8b7252dfb32f1817fc8c59ad83",
+     "sport_key": "basketball_nba",
+     "group": "basketball",
+     "league": "NBA",
+     "home": "New York Knicks",
+     "away": "San Antonio Spurs",
+     "commence_time": "2026-12-25T17:00:00Z",
+     "market": "spreads",
+     "name": "New York Knicks",
+     "point": 11.5,
+     "description": null,
+     "market_prob": 0.7307,
+     "sharp_prob": null,
+     "prob": 0.7241,
+     "books": 2,
+     "result": "pending",
+     "score": null,
+     "model_prob": null,
+     "support": 0,
+     "signals": 0,
+     "reasons": [
+      "2 شركة أودز بتعطيه بالمتوسط 73% بعد ما شلنا هامشها"
+     ],
+     "warnings": [
+      "سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 0.9%"
+     ],
+     "eligible": true,
+     "prob_raw": 0.7307,
+     "panel": {
+      "p": [
+       {
+        "k": "fan",
+        "v": 1,
+        "c": 0.844,
+        "t": "⁨New York Knicks⁩ ما في منه! 2 شركة أودز بتعطيه بالمتوسط 73% بعد ما شلنا هامشها. يا عمي ⁨New York Knicks⁩ هانديكاب +11.5 مضمونة، أنا بعطيها 84%."
+       },
+       {
+        "k": "pessimist",
+        "v": -1,
+        "c": 0.276,
+        "t": "دايماً في مشكلة: سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 0.9%. وفوق هيك، احتمال إنها تخيب 28%، يعني تقريباً مرة من كل 4."
+       },
+       {
+        "k": "dreamer",
+        "v": -1,
+        "c": 0.276,
+        "t": "شو بدي بـ«⁨New York Knicks⁩ هانديكاب +11.5» وأودزها 1.38؟ أنا رايح على «⁨San Antonio Spurs⁩ هانديكاب -11.5» بأودز 3.62. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+       },
+       {
+        "k": "careful",
+        "v": 0,
+        "c": 0.724,
+        "t": "احتمالها 72%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
+       },
+       {
+        "k": "logic",
+        "v": 0,
+        "c": 0.724,
+        "t": "ما في إلا رأي السوق لهالمباراة. السوق بيعطيه 73%."
+       }
+      ],
+      "j": [
+       {
+        "k": "evidence",
+        "v": 0,
+        "best": "logic",
+        "t": "الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة."
+       },
+       {
+        "k": "risk",
+        "v": 0,
+        "best": "careful",
+        "t": "المخاطرة متوسطة: احتمال الخيبة 28%. المتحفظ والمتشائم معهم حق يحذّروا."
+       },
+       {
+        "k": "market",
+        "v": 0,
+        "best": "logic",
+        "t": "ما في معلومات كافية عن وين رايحة الفلوس بهالمباراة."
+       }
+      ],
+      "q": {
+       "v": 0,
+       "best": "logic",
+       "t": "الصافي: بحذر. ⁨New York Knicks⁩ هانديكاب +11.5 باحتمال 72%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
+       "score": -0.042
+      }
+     },
+     "rank": 1,
+     "espn": {
+      "s": "basketball",
+      "l": "nba",
+      "id": "401909097",
+      "sw": false
+     },
+     "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+     "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+     "live": {
+      "state": "pre",
+      "detail": "12/25 - 12:00 PM EST",
+      "score": null
+     }
+    },
+    {
+     "id": "2b7218aa25cf98318a40e6f2469a5c5d|spreads|Oklahoma City Thunder|12.5|None",
+     "event_id": "2b7218aa25cf98318a40e6f2469a5c5d",
+     "sport_key": "basketball_nba",
+     "group": "basketball",
+     "league": "NBA",
+     "home": "Minnesota Timberwolves",
+     "away": "Oklahoma City Thunder",
+     "commence_time": "2026-12-26T01:00:00Z",
+     "market": "spreads",
+     "name": "Oklahoma City Thunder",
+     "point": 12.5,
+     "description": null,
+     "market_prob": 0.7307,
+     "sharp_prob": null,
+     "prob": 0.7241,
+     "books": 2,
+     "result": "pending",
+     "score": null,
+     "model_prob": null,
+     "support": 0,
+     "signals": 0,
+     "reasons": [
+      "2 شركة أودز بتعطيه بالمتوسط 73% بعد ما شلنا هامشها"
+     ],
+     "warnings": [
+      "سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 0.9%"
+     ],
+     "eligible": true,
+     "prob_raw": 0.7307,
+     "panel": {
+      "p": [
+       {
+        "k": "fan",
+        "v": 1,
+        "c": 0.844,
+        "t": "⁨Oklahoma City Thunder⁩ ما في منه! 2 شركة أودز بتعطيه بالمتوسط 73% بعد ما شلنا هامشها. يا عمي ⁨Oklahoma City Thunder⁩ هانديكاب +12.5 مضمونة، أنا بعطيها 84%."
+       },
+       {
+        "k": "pessimist",
+        "v": -1,
+        "c": 0.276,
+        "t": "دايماً في مشكلة: سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 0.9%. وفوق هيك، احتمال إنها تخيب 28%، يعني تقريباً مرة من كل 4."
+       },
+       {
+        "k": "dreamer",
+        "v": -1,
+        "c": 0.276,
+        "t": "شو بدي بـ«⁨Oklahoma City Thunder⁩ هانديكاب +12.5» وأودزها 1.38؟ أنا رايح على «⁨Minnesota Timberwolves⁩ هانديكاب -12.5» بأودز 3.62. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+       },
+       {
+        "k": "careful",
+        "v": 0,
+        "c": 0.724,
+        "t": "احتمالها 72%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
+       },
+       {
+        "k": "logic",
+        "v": 0,
+        "c": 0.724,
+        "t": "ما في إلا رأي السوق لهالمباراة. السوق بيعطيه 73%."
+       }
+      ],
+      "j": [
+       {
+        "k": "evidence",
+        "v": 0,
+        "best": "logic",
+        "t": "الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة."
+       },
+       {
+        "k": "risk",
+        "v": 0,
+        "best": "careful",
+        "t": "المخاطرة متوسطة: احتمال الخيبة 28%. المتحفظ والمتشائم معهم حق يحذّروا."
+       },
+       {
+        "k": "market",
+        "v": 0,
+        "best": "logic",
+        "t": "ما في معلومات كافية عن وين رايحة الفلوس بهالمباراة."
+       }
+      ],
+      "q": {
+       "v": 0,
+       "best": "logic",
+       "t": "الصافي: بحذر. ⁨Oklahoma City Thunder⁩ هانديكاب +12.5 باحتمال 72%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
+       "score": -0.042
+      }
+     },
+     "rank": 2,
+     "espn": {
+      "s": "basketball",
+      "l": "nba",
+      "id": "401909100",
+      "sw": false
+     },
+     "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+     "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+     "live": {
+      "state": "pre",
+      "detail": "12/25 - 8:00 PM EST",
+      "score": null
+     }
+    },
+    {
+     "id": "d60e7fc0690e4dff121a086395e24de4|spreads|Miami Heat|14.5|None",
+     "event_id": "d60e7fc0690e4dff121a086395e24de4",
+     "sport_key": "basketball_nba",
+     "group": "basketball",
+     "league": "NBA",
+     "home": "Boston Celtics",
+     "away": "Miami Heat",
+     "commence_time": "2026-12-25T19:30:00Z",
+     "market": "spreads",
+     "name": "Miami Heat",
+     "point": 14.5,
+     "description": null,
+     "market_prob": 0.7096,
+     "sharp_prob": null,
+     "prob": 0.7032,
+     "books": 2,
+     "result": "pending",
+     "score": null,
+     "model_prob": null,
+     "support": 0,
+     "signals": 0,
+     "reasons": [
+      "2 شركة أودز بتعطيه بالمتوسط 71% بعد ما شلنا هامشها"
+     ],
+     "warnings": [
+      "سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 0.9%"
+     ],
+     "eligible": true,
+     "prob_raw": 0.7096,
+     "panel": {
+      "p": [
+       {
+        "k": "fan",
+        "v": 1,
+        "c": 0.823,
+        "t": "⁨Miami Heat⁩ ما في منه! 2 شركة أودز بتعطيه بالمتوسط 71% بعد ما شلنا هامشها. يا عمي ⁨Miami Heat⁩ هانديكاب +14.5 مضمونة، أنا بعطيها 82%."
+       },
+       {
+        "k": "pessimist",
+        "v": -1,
+        "c": 0.297,
+        "t": "دايماً في مشكلة: سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 0.9%. وفوق هيك، احتمال إنها تخيب 30%، يعني تقريباً مرة من كل 3."
+       },
+       {
+        "k": "dreamer",
+        "v": -1,
+        "c": 0.297,
+        "t": "شو بدي بـ«⁨Miami Heat⁩ هانديكاب +14.5» وأودزها 1.42؟ أنا رايح على «⁨Boston Celtics⁩ هانديكاب -14.5» بأودز 3.37. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+       },
+       {
+        "k": "careful",
+        "v": 0,
+        "c": 0.703,
+        "t": "احتمالها 70%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
+       },
+       {
+        "k": "logic",
+        "v": 0,
+        "c": 0.703,
+        "t": "ما في إلا رأي السوق لهالمباراة. السوق بيعطيه 71%."
+       }
+      ],
+      "j": [
+       {
+        "k": "evidence",
+        "v": 0,
+        "best": "logic",
+        "t": "الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة."
+       },
+       {
+        "k": "risk",
+        "v": 0,
+        "best": "careful",
+        "t": "المخاطرة متوسطة: احتمال الخيبة 30%. المتحفظ والمتشائم معهم حق يحذّروا."
+       },
+       {
+        "k": "market",
+        "v": 0,
+        "best": "logic",
+        "t": "ما في معلومات كافية عن وين رايحة الفلوس بهالمباراة."
+       }
+      ],
+      "q": {
+       "v": 0,
+       "best": "logic",
+       "t": "الصافي: بحذر. ⁨Miami Heat⁩ هانديكاب +14.5 باحتمال 70%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
+       "score": -0.042
+      }
+     },
+     "rank": 3,
+     "espn": {
+      "s": "basketball",
+      "l": "nba",
+      "id": "401909098",
+      "sw": false
+     },
+     "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+     "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+     "live": {
+      "state": "pre",
+      "detail": "12/25 - 2:30 PM EST",
+      "score": null
+     }
+    }
+   ],
+   "coupons": [
+    {
+     "kind": "safe",
+     "legs": [],
+     "prob": null,
+     "fair_odds": null,
+     "result": "none"
+    },
+    {
+     "kind": "medium",
+     "legs": [],
+     "prob": null,
+     "fair_odds": null,
+     "result": "none"
+    },
+    {
+     "kind": "risky",
+     "legs": [],
+     "prob": null,
+     "fair_odds": null,
+     "result": "none"
+    }
+   ]
   }
  ]
 }
