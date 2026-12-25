@@ -38019,8 +38019,8 @@
      "sharp_prob": null,
      "prob": 0.7241,
      "books": 2,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "91-93",
      "model_prob": null,
      "support": 0,
      "signals": 0,
@@ -38102,9 +38102,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
      "live": {
-      "state": "pre",
-      "detail": "12/25 - 12:00 PM EST",
-      "score": null
+      "state": "post",
+      "detail": "Final",
+      "score": "91-93"
      }
     },
     {
@@ -38312,9 +38312,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
      "live": {
-      "state": "pre",
-      "detail": "12/25 - 2:30 PM EST",
-      "score": null
+      "state": "in",
+      "detail": "Halftime",
+      "score": "60-41"
      }
     }
    ],
