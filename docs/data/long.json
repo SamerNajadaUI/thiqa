@@ -101,7 +101,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+    "espn": {
+     "s": "soccer",
+     "l": "eng.1",
+     "id": "401879196",
+     "sw": false
+    },
+    "live": {
+     "state": "in",
+     "detail": "HT",
+     "score": "0-0"
+    }
    },
    {
     "id": "e2a2fa09d2bd02cdc67c863c701b4d39|double_chance|Brighton and Hove Albion|None|None",
@@ -201,7 +212,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+    "espn": {
+     "s": "soccer",
+     "l": "eng.1",
+     "id": "401878734",
+     "sw": false
+    },
+    "live": {
+     "state": "in",
+     "detail": "HT",
+     "score": "0-1"
+    }
    },
    {
     "id": "7064340b123ba9c9621fc6e531258efa|double_chance|Everton|None|None",
@@ -302,7 +324,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+    "espn": {
+     "s": "soccer",
+     "l": "eng.1",
+     "id": "401879197",
+     "sw": false
+    },
+    "live": {
+     "state": "in",
+     "detail": "HT",
+     "score": "0-1"
+    }
    },
    {
     "id": "ea74062cacb8d0c5b9267b578f2c63db|double_chance|No Draw|None|None",
