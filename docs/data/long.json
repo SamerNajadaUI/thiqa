@@ -354,8 +354,8 @@
     "sharp_prob": 0.7488,
     "prob": 0.7487,
     "books": 25,
-    "result": "pending",
-    "score": null,
+    "result": "hit",
+    "score": "1-2",
     "movement": -0.0122,
     "model_prob": 0.7414,
     "support": 3,
@@ -440,9 +440,9 @@
      "sw": false
     },
     "live": {
-     "state": "in",
-     "detail": "20'",
-     "score": "0-1"
+     "state": "post",
+     "detail": "FT",
+     "score": "1-2"
     }
    },
    {
