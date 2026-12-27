@@ -778,8 +778,8 @@
     "sharp_prob": 0.8116,
     "prob": 0.8036,
     "books": 25,
-    "result": "pending",
-    "score": null,
+    "result": "miss",
+    "score": "1-1",
     "model_prob": 0.7658,
     "support": 2,
     "signals": 3,
@@ -862,9 +862,9 @@
      "sw": false
     },
     "live": {
-     "state": "in",
-     "detail": "5'",
-     "score": "0-0"
+     "state": "post",
+     "detail": "FT",
+     "score": "1-1"
     }
    },
    {
