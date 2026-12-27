@@ -642,7 +642,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+    "espn": {
+     "s": "soccer",
+     "l": "eng.1",
+     "id": "401878736",
+     "sw": false
+    },
+    "live": {
+     "state": "pre",
+     "detail": "Scheduled",
+     "score": null
+    }
    },
    {
     "id": "5b74cd66d034e40568553b0e702b69f1|double_chance|No Draw|None|None",
