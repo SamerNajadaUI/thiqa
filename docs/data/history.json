@@ -39338,8 +39338,8 @@
      "sharp_prob": 0.7746,
      "prob": 0.7521,
      "books": 24,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "125-102",
      "model_prob": null,
      "support": 1,
      "signals": 1,
@@ -39422,9 +39422,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
      "live": {
-      "state": "in",
-      "detail": "3:52 - 4th",
-      "score": "110-87"
+      "state": "post",
+      "detail": "Final",
+      "score": "125-102"
      }
     },
     {
@@ -39658,8 +39658,8 @@
      "sharp_prob": 0.7412,
      "prob": 0.7253,
      "books": 23,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "117-119",
      "model_prob": null,
      "support": 1,
      "signals": 1,
@@ -39742,9 +39742,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
      "live": {
-      "state": "in",
-      "detail": "Halftime",
-      "score": "58-61"
+      "state": "post",
+      "detail": "Final",
+      "score": "117-119"
      }
     },
     {
