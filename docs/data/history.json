@@ -39019,8 +39019,8 @@
      "sharp_prob": 0.81,
      "prob": 0.7867,
      "books": 24,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "123-104",
      "model_prob": null,
      "support": 1,
      "signals": 1,
@@ -39103,9 +39103,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
      "live": {
-      "state": "in",
-      "detail": "10:19 - 1st",
-      "score": "4-0"
+      "state": "post",
+      "detail": "Final",
+      "score": "123-104"
      }
     },
     {
@@ -39125,8 +39125,8 @@
      "sharp_prob": 0.809,
      "prob": 0.7842,
      "books": 23,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "115-106",
      "model_prob": null,
      "support": 1,
      "signals": 1,
@@ -39209,9 +39209,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
      "live": {
-      "state": "in",
-      "detail": "11:32 - 1st",
-      "score": "2-0"
+      "state": "post",
+      "detail": "Final",
+      "score": "115-106"
      }
     },
     {
@@ -39422,9 +39422,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
      "live": {
-      "state": "pre",
-      "detail": "12/27 - 8:00 PM EST",
-      "score": null
+      "state": "in",
+      "detail": "3:52 - 4th",
+      "score": "110-87"
      }
     },
     {
@@ -39444,8 +39444,8 @@
      "sharp_prob": 0.7706,
      "prob": 0.7483,
      "books": 24,
-     "result": "pending",
-     "score": null,
+     "result": "miss",
+     "score": "123-129",
      "model_prob": null,
      "support": 1,
      "signals": 1,
@@ -39528,9 +39528,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
      "live": {
-      "state": "in",
-      "detail": "11:10 - 1st",
-      "score": "2-0"
+      "state": "post",
+      "detail": "Final",
+      "score": "123-129"
      }
     },
     {
@@ -39742,9 +39742,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
      "live": {
-      "state": "pre",
-      "detail": "12/27 - 9:00 PM EST",
-      "score": null
+      "state": "in",
+      "detail": "Halftime",
+      "score": "58-61"
      }
     },
     {
@@ -39764,8 +39764,8 @@
      "sharp_prob": 0.7339,
      "prob": 0.7096,
      "books": 24,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "113-92",
      "model_prob": null,
      "support": 1,
      "signals": 1,
@@ -39848,9 +39848,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
      "live": {
-      "state": "in",
-      "detail": "10:17 - 1st",
-      "score": "5-6"
+      "state": "post",
+      "detail": "Final",
+      "score": "113-92"
      }
     }
    ],
@@ -40200,8 +40200,8 @@
        "sharp_prob": 0.81,
        "prob": 0.7867,
        "books": 24,
-       "result": "pending",
-       "score": null,
+       "result": "hit",
+       "score": "123-104",
        "model_prob": null,
        "support": 1,
        "signals": 1,
@@ -40283,15 +40283,253 @@
        "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
        "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
        "live": {
-        "state": "in",
-        "detail": "10:19 - 1st",
-        "score": "4-0"
+        "state": "post",
+        "detail": "Final",
+        "score": "123-104"
        }
       }
      ],
      "prob": 0.415,
      "fair_odds": 2.41,
      "result": "lost"
+    },
+    {
+     "kind": "risky",
+     "legs": [],
+     "prob": null,
+     "fair_odds": null,
+     "result": "none"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "top": [
+    {
+     "id": "ceaad85f17bd8cb38c3d891b53f18dc7|spreads|New Orleans Pelicans|14.5|None",
+     "event_id": "ceaad85f17bd8cb38c3d891b53f18dc7",
+     "sport_key": "basketball_nba",
+     "group": "basketball",
+     "league": "NBA",
+     "home": "Toronto Raptors",
+     "away": "New Orleans Pelicans",
+     "commence_time": "2026-12-29T00:40:00Z",
+     "market": "spreads",
+     "name": "New Orleans Pelicans",
+     "point": 14.5,
+     "description": null,
+     "market_prob": 0.7307,
+     "sharp_prob": null,
+     "prob": 0.7207,
+     "books": 2,
+     "result": "pending",
+     "score": null,
+     "model_prob": null,
+     "support": 0,
+     "signals": 0,
+     "reasons": [
+      "2 شركة أودز بتعطيه بالمتوسط 73% بعد ما شلنا هامشها"
+     ],
+     "warnings": [
+      "سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 1.4%"
+     ],
+     "eligible": true,
+     "prob_raw": 0.7307,
+     "panel": {
+      "p": [
+       {
+        "k": "fan",
+        "v": 1,
+        "c": 0.841,
+        "t": "⁨New Orleans Pelicans⁩ ما في منه! 2 شركة أودز بتعطيه بالمتوسط 73% بعد ما شلنا هامشها. يا عمي ⁨New Orleans Pelicans⁩ هانديكاب +14.5 مضمونة، أنا بعطيها 84%."
+       },
+       {
+        "k": "pessimist",
+        "v": -1,
+        "c": 0.279,
+        "t": "دايماً في مشكلة: سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 1.4%. وفوق هيك، احتمال إنها تخيب 28%، يعني تقريباً مرة من كل 4."
+       },
+       {
+        "k": "dreamer",
+        "v": -1,
+        "c": 0.279,
+        "t": "شو بدي بـ«⁨New Orleans Pelicans⁩ هانديكاب +14.5» وأودزها 1.39؟ أنا رايح على «⁨Toronto Raptors⁩ هانديكاب -14.5» بأودز 3.58. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+       },
+       {
+        "k": "careful",
+        "v": 0,
+        "c": 0.721,
+        "t": "احتمالها 72%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
+       },
+       {
+        "k": "logic",
+        "v": 0,
+        "c": 0.721,
+        "t": "ما في إلا رأي السوق لهالمباراة. السوق بيعطيه 73%."
+       }
+      ],
+      "j": [
+       {
+        "k": "evidence",
+        "v": 0,
+        "best": "logic",
+        "t": "الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة."
+       },
+       {
+        "k": "risk",
+        "v": 0,
+        "best": "careful",
+        "t": "المخاطرة متوسطة: احتمال الخيبة 28%. المتحفظ والمتشائم معهم حق يحذّروا."
+       },
+       {
+        "k": "market",
+        "v": 0,
+        "best": "logic",
+        "t": "ما في معلومات كافية عن وين رايحة الفلوس بهالمباراة."
+       }
+      ],
+      "q": {
+       "v": 0,
+       "best": "logic",
+       "t": "الصافي: بحذر. ⁨New Orleans Pelicans⁩ هانديكاب +14.5 باحتمال 72%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
+       "score": -0.042
+      }
+     },
+     "rank": 1,
+     "espn": {
+      "s": "basketball",
+      "l": "nba",
+      "id": "401910207",
+      "sw": false
+     },
+     "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+     "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+     "live": {
+      "state": "pre",
+      "detail": "12/28 - 7:30 PM EST",
+      "score": null
+     }
+    },
+    {
+     "id": "c8af0d9a043ca46ba977a5446546b950|spreads|Boston Celtics|-3.5|None",
+     "event_id": "c8af0d9a043ca46ba977a5446546b950",
+     "sport_key": "basketball_nba",
+     "group": "basketball",
+     "league": "NBA",
+     "home": "Boston Celtics",
+     "away": "Cleveland Cavaliers",
+     "commence_time": "2026-12-29T01:10:00Z",
+     "market": "spreads",
+     "name": "Boston Celtics",
+     "point": -3.5,
+     "description": null,
+     "market_prob": 0.7096,
+     "sharp_prob": null,
+     "prob": 0.6999,
+     "books": 2,
+     "result": "pending",
+     "score": null,
+     "model_prob": null,
+     "support": 0,
+     "signals": 0,
+     "reasons": [
+      "2 شركة أودز بتعطيه بالمتوسط 71% بعد ما شلنا هامشها"
+     ],
+     "warnings": [
+      "سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 1.4%"
+     ],
+     "eligible": true,
+     "prob_raw": 0.7096,
+     "panel": {
+      "p": [
+       {
+        "k": "fan",
+        "v": 1,
+        "c": 0.82,
+        "t": "⁨Boston Celtics⁩ ما في منه! 2 شركة أودز بتعطيه بالمتوسط 71% بعد ما شلنا هامشها. يا عمي ⁨Boston Celtics⁩ هانديكاب -3.5 مضمونة، أنا بعطيها 82%."
+       },
+       {
+        "k": "pessimist",
+        "v": -1,
+        "c": 0.3,
+        "t": "دايماً في مشكلة: سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 1.4%. وفوق هيك، احتمال إنها تخيب 30%، يعني تقريباً مرة من كل 3."
+       },
+       {
+        "k": "dreamer",
+        "v": -1,
+        "c": 0.3,
+        "t": "شو بدي بـ«⁨Boston Celtics⁩ هانديكاب -3.5» وأودزها 1.43؟ أنا رايح على «⁨Cleveland Cavaliers⁩ هانديكاب +3.5» بأودز 3.33. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
+       },
+       {
+        "k": "careful",
+        "v": 0,
+        "c": 0.7,
+        "t": "احتمالها 70%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
+       },
+       {
+        "k": "logic",
+        "v": 0,
+        "c": 0.7,
+        "t": "ما في إلا رأي السوق لهالمباراة. السوق بيعطيه 71%."
+       }
+      ],
+      "j": [
+       {
+        "k": "evidence",
+        "v": 0,
+        "best": "logic",
+        "t": "الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة."
+       },
+       {
+        "k": "risk",
+        "v": 0,
+        "best": "careful",
+        "t": "المخاطرة متوسطة: احتمال الخيبة 30%. المتحفظ والمتشائم معهم حق يحذّروا."
+       },
+       {
+        "k": "market",
+        "v": 0,
+        "best": "logic",
+        "t": "ما في معلومات كافية عن وين رايحة الفلوس بهالمباراة."
+       }
+      ],
+      "q": {
+       "v": 0,
+       "best": "logic",
+       "t": "الصافي: بحذر. ⁨Boston Celtics⁩ هانديكاب -3.5 باحتمال 70%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
+       "score": -0.042
+      }
+     },
+     "rank": 2,
+     "espn": {
+      "s": "basketball",
+      "l": "nba",
+      "id": "401910208",
+      "sw": false
+     },
+     "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+     "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+     "live": {
+      "state": "pre",
+      "detail": "12/28 - 8:00 PM EST",
+      "score": null
+     }
+    }
+   ],
+   "coupons": [
+    {
+     "kind": "safe",
+     "legs": [],
+     "prob": null,
+     "fair_odds": null,
+     "result": "none"
+    },
+    {
+     "kind": "medium",
+     "legs": [],
+     "prob": null,
+     "fair_odds": null,
+     "result": "none"
     },
     {
      "kind": "risky",
