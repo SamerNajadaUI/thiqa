@@ -38775,66 +38775,6 @@
      ],
      "eligible": true,
      "prob_raw": 0.7307,
-     "panel": {
-      "p": [
-       {
-        "k": "fan",
-        "v": 1,
-        "c": 0.841,
-        "t": "⁨New Orleans Pelicans⁩ ما في منه! 2 شركة أودز بتعطيه بالمتوسط 73% بعد ما شلنا هامشها. يا عمي ⁨New Orleans Pelicans⁩ هانديكاب +14.5 مضمونة، أنا بعطيها 84%."
-       },
-       {
-        "k": "pessimist",
-        "v": -1,
-        "c": 0.279,
-        "t": "دايماً في مشكلة: سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 1.4%. وفوق هيك، احتمال إنها تخيب 28%، يعني تقريباً مرة من كل 4."
-       },
-       {
-        "k": "dreamer",
-        "v": -1,
-        "c": 0.279,
-        "t": "شو بدي بـ«⁨New Orleans Pelicans⁩ هانديكاب +14.5» وأودزها 1.39؟ أنا رايح على «⁨Toronto Raptors⁩ هانديكاب -14.5» بأودز 3.58. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
-       },
-       {
-        "k": "careful",
-        "v": 0,
-        "c": 0.721,
-        "t": "احتمالها 72%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
-       },
-       {
-        "k": "logic",
-        "v": 0,
-        "c": 0.721,
-        "t": "ما في إلا رأي السوق لهالمباراة. السوق بيعطيه 73%."
-       }
-      ],
-      "j": [
-       {
-        "k": "evidence",
-        "v": 0,
-        "best": "logic",
-        "t": "الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة."
-       },
-       {
-        "k": "risk",
-        "v": 0,
-        "best": "careful",
-        "t": "المخاطرة متوسطة: احتمال الخيبة 28%. المتحفظ والمتشائم معهم حق يحذّروا."
-       },
-       {
-        "k": "market",
-        "v": 0,
-        "best": "logic",
-        "t": "ما في معلومات كافية عن وين رايحة الفلوس بهالمباراة."
-       }
-      ],
-      "q": {
-       "v": 0,
-       "best": "logic",
-       "t": "الصافي: بحذر. ⁨New Orleans Pelicans⁩ هانديكاب +14.5 باحتمال 72%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
-       "score": -0.042
-      }
-     },
      "rank": 1,
      "espn": {
       "s": "basketball",
@@ -38880,66 +38820,6 @@
      ],
      "eligible": true,
      "prob_raw": 0.7096,
-     "panel": {
-      "p": [
-       {
-        "k": "fan",
-        "v": 1,
-        "c": 0.82,
-        "t": "⁨Boston Celtics⁩ ما في منه! 2 شركة أودز بتعطيه بالمتوسط 71% بعد ما شلنا هامشها. يا عمي ⁨Boston Celtics⁩ هانديكاب -3.5 مضمونة، أنا بعطيها 82%."
-       },
-       {
-        "k": "pessimist",
-        "v": -1,
-        "c": 0.3,
-        "t": "دايماً في مشكلة: سجلنا الفعلي بيقول إنه نسبنا لهالنوع كانت متفائلة، فنزّلناها 1.4%. وفوق هيك، احتمال إنها تخيب 30%، يعني تقريباً مرة من كل 3."
-       },
-       {
-        "k": "dreamer",
-        "v": -1,
-        "c": 0.3,
-        "t": "شو بدي بـ«⁨Boston Celtics⁩ هانديكاب -3.5» وأودزها 1.43؟ أنا رايح على «⁨Cleveland Cavaliers⁩ هانديكاب +3.5» بأودز 3.33. الكورة ما إلها كبير، وكم مرة شفنا المستحيل يصير."
-       },
-       {
-        "k": "careful",
-        "v": 0,
-        "c": 0.7,
-        "t": "احتمالها 70%، مش سيئة بس مش مريحة. بحطها بس بقسيمة صغيرة."
-       },
-       {
-        "k": "logic",
-        "v": 0,
-        "c": 0.7,
-        "t": "ما في إلا رأي السوق لهالمباراة. السوق بيعطيه 71%."
-       }
-      ],
-      "j": [
-       {
-        "k": "evidence",
-        "v": 0,
-        "best": "logic",
-        "t": "الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة."
-       },
-       {
-        "k": "risk",
-        "v": 0,
-        "best": "careful",
-        "t": "المخاطرة متوسطة: احتمال الخيبة 30%. المتحفظ والمتشائم معهم حق يحذّروا."
-       },
-       {
-        "k": "market",
-        "v": 0,
-        "best": "logic",
-        "t": "ما في معلومات كافية عن وين رايحة الفلوس بهالمباراة."
-       }
-      ],
-      "q": {
-       "v": 0,
-       "best": "logic",
-       "t": "الصافي: بحذر. ⁨Boston Celtics⁩ هانديكاب -3.5 باحتمال 70%، بس مش للقسيمة الآمنة. الأدلة مختلطة: في أرقام معه وفي أرقام ضده. كلام المنطقي هو الأقرب للحقيقة.",
-       "score": -0.042
-      }
-     },
      "rank": 2,
      "espn": {
       "s": "basketball",
@@ -40252,8 +40132,8 @@
      "sharp_prob": 0.8622,
      "prob": 0.8539,
      "books": 25,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "1-2",
      "movement": -0.0011,
      "model_prob": 0.8299,
      "support": 6,
@@ -40340,9 +40220,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
      "live": {
-      "state": "pre",
-      "detail": "Scheduled",
-      "score": null
+      "state": "post",
+      "detail": "FT",
+      "score": "1-2"
      }
     },
     {
@@ -40457,8 +40337,8 @@
      "sharp_prob": 0.8197,
      "prob": 0.8059,
      "books": 25,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "0-4",
      "movement": -0.0029,
      "model_prob": 0.7526,
      "support": 4,
@@ -40546,9 +40426,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
      "live": {
-      "state": "pre",
-      "detail": "Scheduled",
-      "score": null
+      "state": "post",
+      "detail": "FT",
+      "score": "0-4"
      }
     },
     {
@@ -40674,8 +40554,8 @@
      "sharp_prob": 0.7927,
      "prob": 0.7934,
      "books": 25,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "1-3",
      "movement": 0.0118,
      "model_prob": 0.8192,
      "support": 5,
@@ -40763,9 +40643,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
      "live": {
-      "state": "pre",
-      "detail": "Scheduled",
-      "score": null
+      "state": "post",
+      "detail": "FT",
+      "score": "1-3"
      }
     },
     {
@@ -40785,8 +40665,8 @@
      "sharp_prob": 0.7752,
      "prob": 0.7745,
      "books": 25,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "2-0",
      "movement": -0.0057,
      "model_prob": 0.7636,
      "support": 2,
@@ -40871,9 +40751,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
      "live": {
-      "state": "pre",
-      "detail": "Scheduled",
-      "score": null
+      "state": "post",
+      "detail": "FT",
+      "score": "2-0"
      }
     },
     {
@@ -40893,8 +40773,8 @@
      "sharp_prob": 0.7349,
      "prob": 0.7433,
      "books": 25,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "0-2",
      "movement": -0.0062,
      "model_prob": 0.7768,
      "support": 2,
@@ -40979,9 +40859,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
      "live": {
-      "state": "pre",
-      "detail": "Scheduled",
-      "score": null
+      "state": "post",
+      "detail": "FT",
+      "score": "0-2"
      }
     },
     {
@@ -41107,8 +40987,8 @@
      "sharp_prob": 0.7419,
      "prob": 0.736,
      "books": 24,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "2-2",
      "movement": 0.0128,
      "model_prob": 0.7209,
      "support": 6,
@@ -41197,9 +41077,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
      "live": {
-      "state": "pre",
-      "detail": "Scheduled",
-      "score": null
+      "state": "post",
+      "detail": "FT",
+      "score": "2-2"
      }
     },
     {
@@ -41424,8 +41304,8 @@
        "sharp_prob": 0.8622,
        "prob": 0.8539,
        "books": 25,
-       "result": "pending",
-       "score": null,
+       "result": "hit",
+       "score": "1-2",
        "movement": -0.0011,
        "model_prob": 0.8299,
        "support": 6,
@@ -41511,9 +41391,9 @@
        "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
        "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
        "live": {
-        "state": "pre",
-        "detail": "Scheduled",
-        "score": null
+        "state": "post",
+        "detail": "FT",
+        "score": "1-2"
        }
       }
      ],
@@ -41541,8 +41421,8 @@
        "sharp_prob": 0.7927,
        "prob": 0.7934,
        "books": 25,
-       "result": "pending",
-       "score": null,
+       "result": "hit",
+       "score": "1-3",
        "movement": 0.0118,
        "model_prob": 0.8192,
        "support": 5,
@@ -41629,9 +41509,9 @@
        "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
        "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
        "live": {
-        "state": "pre",
-        "detail": "Scheduled",
-        "score": null
+        "state": "post",
+        "detail": "FT",
+        "score": "1-3"
        }
       },
       {
@@ -41651,8 +41531,8 @@
        "sharp_prob": 0.8197,
        "prob": 0.8059,
        "books": 25,
-       "result": "pending",
-       "score": null,
+       "result": "hit",
+       "score": "0-4",
        "movement": -0.0029,
        "model_prob": 0.7526,
        "support": 4,
@@ -41739,9 +41619,9 @@
        "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
        "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
        "live": {
-        "state": "pre",
-        "detail": "Scheduled",
-        "score": null
+        "state": "post",
+        "detail": "FT",
+        "score": "0-4"
        }
       },
       {
@@ -42072,8 +41952,8 @@
        "sharp_prob": 0.7314,
        "prob": 0.73,
        "books": 24,
-       "result": "pending",
-       "score": null,
+       "result": "miss",
+       "score": "2-2",
        "movement": -0.0007,
        "model_prob": 0.7243,
        "support": 2,
@@ -42157,9 +42037,9 @@
        "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
        "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
        "live": {
-        "state": "pre",
-        "detail": "Scheduled",
-        "score": null
+        "state": "post",
+        "detail": "FT",
+        "score": "2-2"
        }
       },
       {
@@ -42179,8 +42059,8 @@
        "sharp_prob": 0.7349,
        "prob": 0.7433,
        "books": 25,
-       "result": "pending",
-       "score": null,
+       "result": "hit",
+       "score": "0-2",
        "movement": -0.0062,
        "model_prob": 0.7768,
        "support": 2,
@@ -42264,9 +42144,9 @@
        "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
        "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
        "live": {
-        "state": "pre",
-        "detail": "Scheduled",
-        "score": null
+        "state": "post",
+        "detail": "FT",
+        "score": "0-2"
        }
       },
       {
@@ -42482,7 +42362,7 @@
      ],
      "prob": 0.1731,
      "fair_odds": 5.78,
-     "result": "pending"
+     "result": "lost"
     }
    ]
   }
