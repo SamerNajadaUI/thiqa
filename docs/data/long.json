@@ -1527,8 +1527,8 @@
     "sharp_prob": 0.7534,
     "prob": 0.7508,
     "books": 13,
-    "result": "pending",
-    "score": null,
+    "result": "hit",
+    "score": "2-1",
     "model_prob": null,
     "support": 1,
     "signals": 1,
@@ -1600,7 +1600,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8363.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21827.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21827.png",
+    "espn": {
+     "s": "soccer",
+     "l": "ksa.1",
+     "id": "401900844",
+     "sw": false
+    },
+    "live": {
+     "state": "post",
+     "detail": "FT",
+     "score": "2-1"
+    }
    },
    {
     "id": "dc5c1f7c4ce632bb40e429bbfd4518cc|double_chance|No Draw|None|None",
@@ -1692,7 +1703,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21964.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21964.png",
+    "espn": {
+     "s": "soccer",
+     "l": "ksa.1",
+     "id": "401900842",
+     "sw": false
+    },
+    "live": {
+     "state": "in",
+     "detail": "28'",
+     "score": "0-0"
+    }
    },
    {
     "id": "fa8c1cc558cd781c039dcc755a0e91ae|double_chance|Al-Ittihad|None|None",
