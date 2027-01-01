@@ -1836,8 +1836,8 @@
     "sharp_prob": 0.7342,
     "prob": 0.7314,
     "books": 11,
-    "result": "pending",
-    "score": null,
+    "result": "hit",
+    "score": "2-0",
     "model_prob": null,
     "support": 1,
     "signals": 1,
@@ -1909,7 +1909,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21833.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13033.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13033.png",
+    "espn": {
+     "s": "soccer",
+     "l": "ksa.1",
+     "id": "401900845",
+     "sw": false
+    },
+    "live": {
+     "state": "post",
+     "detail": "FT",
+     "score": "2-0"
+    }
    },
    {
     "id": "56d0998ac0b00bb894d74b92f102a05f|double_chance|No Draw|None|None",
@@ -1928,8 +1939,8 @@
     "sharp_prob": 0.7706,
     "prob": 0.7662,
     "books": 11,
-    "result": "pending",
-    "score": null,
+    "result": "miss",
+    "score": "2-2",
     "model_prob": null,
     "support": 1,
     "signals": 1,
@@ -2001,7 +2012,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/130899.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png",
+    "espn": {
+     "s": "soccer",
+     "l": "ksa.1",
+     "id": "401900838",
+     "sw": false
+    },
+    "live": {
+     "state": "post",
+     "detail": "FT",
+     "score": "2-2"
+    }
    },
    {
     "id": "2187e3c5549d38c194f610bb4bdabc42|double_chance|Al-Hilal|None|None",
@@ -2020,8 +2042,8 @@
     "sharp_prob": 0.7402,
     "prob": 0.738,
     "books": 11,
-    "result": "pending",
-    "score": null,
+    "result": "hit",
+    "score": "0-1",
     "model_prob": null,
     "support": 1,
     "signals": 1,
@@ -2093,7 +2115,18 @@
      }
     },
     "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/817.png",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png"
+    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
+    "espn": {
+     "s": "soccer",
+     "l": "ksa.1",
+     "id": "401900840",
+     "sw": false
+    },
+    "live": {
+     "state": "post",
+     "detail": "FT",
+     "score": "0-1"
+    }
    }
   ],
   "prob": 0.00405,
