@@ -41771,8 +41771,8 @@
      "sharp_prob": 0.8343,
      "prob": 0.8104,
      "books": 24,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "111-116",
      "model_prob": null,
      "support": 1,
      "signals": 1,
@@ -41855,9 +41855,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
      "live": {
-      "state": "in",
-      "detail": "7:03 - 4th",
-      "score": "85-97"
+      "state": "post",
+      "detail": "Final",
+      "score": "111-116"
      }
     },
     {
@@ -42730,8 +42730,8 @@
        "sharp_prob": 0.8343,
        "prob": 0.8104,
        "books": 24,
-       "result": "pending",
-       "score": null,
+       "result": "hit",
+       "score": "111-116",
        "model_prob": null,
        "support": 1,
        "signals": 1,
@@ -42813,15 +42813,15 @@
        "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
        "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
        "live": {
-        "state": "in",
-        "detail": "7:03 - 4th",
-        "score": "85-97"
+        "state": "post",
+        "detail": "Final",
+        "score": "111-116"
        }
       }
      ],
      "prob": 0.402,
      "fair_odds": 2.49,
-     "result": "pending"
+     "result": "won"
     },
     {
      "kind": "risky",
