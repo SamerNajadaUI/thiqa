@@ -1,7 +1,7 @@
 {
  "date": "2027-01-01",
  "generated_at": "2027-01-01T03:09:11Z",
- "updated_at": "2027-01-01T20:23:38Z",
+ "updated_at": "2027-01-02T01:33:41Z",
  "demo": false,
  "coupons": [
   {
@@ -135,8 +135,8 @@
      "sharp_prob": 0.8012,
      "prob": 0.8202,
      "books": 24,
-     "result": "pending",
-     "score": null,
+     "result": "hit",
+     "score": "3-1",
      "movement": 0.0017,
      "model_prob": 0.9105,
      "support": 6,
@@ -222,9 +222,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
      "live": {
-      "state": "in",
-      "detail": "23'",
-      "score": "1-0"
+      "state": "post",
+      "detail": "FT",
+      "score": "3-1"
      }
     },
     {
@@ -327,9 +327,9 @@
      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
      "live": {
-      "state": "pre",
-      "detail": "1/1 - 8:00 PM EST",
-      "score": null
+      "state": "in",
+      "detail": "3:10 - 1st",
+      "score": "17-20"
      }
     },
     {
@@ -574,8 +574,8 @@
    "sharp_prob": 0.8012,
    "prob": 0.8202,
    "books": 24,
-   "result": "pending",
-   "score": null,
+   "result": "hit",
+   "score": "3-1",
    "movement": 0.0017,
    "model_prob": 0.9105,
    "support": 6,
@@ -662,9 +662,9 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
    "live": {
-    "state": "in",
-    "detail": "23'",
-    "score": "1-0"
+    "state": "post",
+    "detail": "FT",
+    "score": "3-1"
    }
   },
   {
@@ -768,9 +768,9 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
    "live": {
-    "state": "pre",
-    "detail": "1/1 - 8:00 PM EST",
-    "score": null
+    "state": "in",
+    "detail": "3:10 - 1st",
+    "score": "17-20"
    }
   },
   {
