@@ -1,7 +1,7 @@
 {
  "date": "2027-01-02",
- "generated_at": "2027-01-02T08:26:29Z",
- "updated_at": "2027-01-02T08:26:29Z",
+ "generated_at": "2027-01-02T10:12:17Z",
+ "updated_at": "2027-01-02T10:12:17Z",
  "demo": false,
  "coupons": [
   {
@@ -2411,8 +2411,8 @@
   }
  ],
  "stats": {
-  "events": 50,
-  "legs": 505,
+  "events": 63,
+  "legs": 606,
   "deep_events": 0,
   "markets": [
    "double_chance",
@@ -2420,7 +2420,7 @@
    "spreads",
    "totals"
   ],
-  "analyzed": 21,
+  "analyzed": 51,
   "crowd": 0
  }
 }
